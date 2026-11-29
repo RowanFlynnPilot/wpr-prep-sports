@@ -6,28 +6,28 @@
     "division": null,
     "rows": [
       {
+        "school_id": "dc-everest",
+        "name": "D.C. Everest",
+        "conference_wins": 0,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 164,
+        "points_against": 148
+      },
+      {
         "school_id": "wausau-west",
         "name": "Wausau West",
         "conference_wins": 0,
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 69,
-        "points_against": 58
-      },
-      {
-        "school_id": "dc-everest",
-        "name": "D.C. Everest",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 87,
-        "points_against": 80
+        "points_for": 129,
+        "points_against": 128
       },
       {
         "school_id": "wausau-east",
@@ -443,11 +443,11 @@
         "conference_wins": 0,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 0,
+        "overall_wins": 1,
         "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 118,
-        "points_against": 135
+        "points_for": 185,
+        "points_against": 187
       }
     ]
   }

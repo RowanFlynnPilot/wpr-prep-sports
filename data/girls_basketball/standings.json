@@ -86,6 +86,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "prentice",
+        "name": "Prentice",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 114,
+        "points_against": 92
+      },
+      {
         "school_id": "marathon",
         "name": "Marathon",
         "conference_wins": 1,
@@ -134,30 +146,6 @@
         "points_against": 143
       },
       {
-        "school_id": "prentice",
-        "name": "Prentice",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 54,
-        "points_against": 38
-      },
-      {
-        "school_id": "rib-lake",
-        "name": "Rib Lake",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 41,
-        "points_against": 22
-      },
-      {
         "school_id": "abbotsford",
         "name": "Abbotsford",
         "conference_wins": 0,
@@ -204,6 +192,18 @@
         "overall_ties": 0,
         "points_for": 0,
         "points_against": 0
+      },
+      {
+        "school_id": "rib-lake",
+        "name": "Rib Lake",
+        "conference_wins": 0,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 95,
+        "points_against": 82
       },
       {
         "school_id": "edgar",
@@ -359,11 +359,11 @@
         "conference_wins": 2,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 2,
+        "overall_wins": 3,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 105,
-        "points_against": 82
+        "points_for": 195,
+        "points_against": 106
       },
       {
         "school_id": "mosinee",
