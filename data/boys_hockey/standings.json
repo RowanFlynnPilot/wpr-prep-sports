@@ -74,6 +74,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "merrill",
+        "name": "Merrill",
+        "conference_wins": 0,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 14,
+        "points_against": 2
+      },
+      {
         "school_id": "northland-pines",
         "name": "Northland Pines",
         "conference_wins": 0,
@@ -116,10 +128,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
+        "points_for": 3,
+        "points_against": 10
       },
       {
         "school_id": "medford",
@@ -132,18 +144,6 @@
         "overall_ties": 0,
         "points_for": 4,
         "points_against": 16
-      },
-      {
-        "school_id": "merrill",
-        "name": "Merrill",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
       },
       {
         "school_id": "lakeland",
