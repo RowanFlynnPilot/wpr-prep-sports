@@ -649,32 +649,6 @@
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Brooke Sutton",
-    "player_year": null,
-    "position": null,
-    "jersey": "5",
-    "stats": {
-      "GP": "4",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "black-river-falls",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Avah Reetz",
     "player_year": null,
     "position": null,
@@ -747,6 +721,32 @@
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "black-river-falls",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Ally Ritter",
+    "player_year": null,
+    "position": null,
+    "jersey": "14",
+    "stats": {
+      "GP": "4",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.25"
     }
   },
   {
@@ -831,6 +831,32 @@
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Brooke Sutton",
+    "player_year": null,
+    "position": null,
+    "jersey": "5",
+    "stats": {
+      "GP": "4",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.25"
+    }
+  },
+  {
+    "school_id": "black-river-falls",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "Jenna  Steele",
     "player_year": null,
     "position": null,
@@ -851,32 +877,6 @@
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.25"
-    }
-  },
-  {
-    "school_id": "black-river-falls",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Ally Ritter",
-    "player_year": null,
-    "position": null,
-    "jersey": "14",
-    "stats": {
-      "GP": "4",
-      "G": "0",
-      "A": "2",
-      "PTS": "2",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.50"
     }
   },
   {
@@ -916,8 +916,8 @@
     "stats": {
       "GP": "4",
       "G": "1",
-      "A": "2",
-      "PTS": "3",
+      "A": "3",
+      "PTS": "4",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -928,7 +928,7 @@
       "PIM": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.75"
+      "AVG PTS": "1.00"
     }
   },
   {
