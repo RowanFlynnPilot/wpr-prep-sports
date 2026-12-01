@@ -18,6 +18,18 @@
         "points_against": 122
       },
       {
+        "school_id": "marshfield",
+        "name": "Marshfield",
+        "conference_wins": 0,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 127,
+        "points_against": 118
+      },
+      {
         "school_id": "spash",
         "name": "SPASH",
         "conference_wins": 0,
@@ -64,18 +76,6 @@
         "overall_ties": 0,
         "points_for": 57,
         "points_against": 103
-      },
-      {
-        "school_id": "marshfield",
-        "name": "Marshfield",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 48,
-        "points_against": 70
       }
     ]
   },
@@ -128,10 +128,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 140,
-        "points_against": 173
+        "points_for": 165,
+        "points_against": 228
       },
       {
         "school_id": "stratford",
