@@ -698,17 +698,15 @@ BEGIN:VEVENT
 UID:boys_basketball-2026-11-30-spencer-at-auburndale@sports.wausaupilotandr
  eview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20261201T010000Z
-DTEND:20261201T023000Z
-SUMMARY:Spencer at Auburndale · Boys Basketball
+DTSTART:20261201T011500Z
+DTEND:20261201T024500Z
+SUMMARY:L 49-64 · Spencer at Auburndale · Boys Basketball
 LOCATION:Auburndale High School\, Auburndale
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2026-11-30-spencer-at-auburndale
- \nTimes come from WIAA school schedules and can change\; this calendar upd
- ates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ \nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-11-30-spencer-at-auburndale
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -717,15 +715,13 @@ UID:girls_basketball-2026-12-01-spencer-at-loyal@sports.wausaupilotandrevie
 DTSTAMP:20260801T000000Z
 DTSTART:20261202T010000Z
 DTEND:20261202T023000Z
-SUMMARY:Spencer at Loyal · Girls Basketball
+SUMMARY:L 23-68 · Spencer at Loyal · Girls Basketball
 LOCATION:Loyal High School\, Loyal
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2026-12-01-spencer-at-loyal\nT
- imes come from WIAA school schedules and can change\; this calendar update
- s when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/girls_basketball/game/girls_basketball-2026-12-01-spencer-at-loyal\nC
+ entral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
  asketball-2026-12-01-spencer-at-loyal
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -922,8 +918,8 @@ BEGIN:VEVENT
 UID:girls_basketball-2026-12-22-spencer-at-edgar@sports.wausaupilotandrevie
  w.com
 DTSTAMP:20260801T000000Z
-DTSTART:20261223T010000Z
-DTEND:20261223T023000Z
+DTSTART:20261223T011500Z
+DTEND:20261223T024500Z
 SUMMARY:Spencer at Edgar · Girls Basketball
 LOCATION:Edgar High School\, Edgar
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
@@ -1147,6 +1143,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:girls_basketball-2027-01-25-athens-at-spencer@sports.wausaupilotandrevi
+ ew.com
+DTSTAMP:20260801T000000Z
+DTSTART:20270125T233000Z
+DTEND:20270126T010000Z
+SUMMARY:Spencer vs Athens · Girls Basketball
+LOCATION:Spencer High School\, Spencer
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_basketball/game/girls_basketball-2027-01-25-athens-at-spencer\n
+ Times come from WIAA school schedules and can change\; this calendar updat
+ es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
+ asketball-2027-01-25-athens-at-spencer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:boys_basketball-2027-01-25-cornell-at-spencer@sports.wausaupilotandrevi
  ew.com
 DTSTAMP:20260801T000000Z
@@ -1160,23 +1173,6 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  s when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2027-01-25-cornell-at-spencer
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:girls_basketball-2027-01-25-athens-at-spencer@sports.wausaupilotandrevi
- ew.com
-DTSTAMP:20260801T000000Z
-DTSTART:20270126T010000Z
-DTEND:20270126T023000Z
-SUMMARY:Spencer vs Athens · Girls Basketball
-LOCATION:Spencer High School\, Spencer
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2027-01-25-athens-at-spencer\n
- Times come from WIAA school schedules and can change\; this calendar updat
- es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2027-01-25-athens-at-spencer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1341,8 +1337,8 @@ BEGIN:VEVENT
 UID:girls_basketball-2027-02-11-abbotsford-at-spencer@sports.wausaupilotand
  review.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270212T010000Z
-DTEND:20270212T023000Z
+DTSTART:20270212T011500Z
+DTEND:20270212T024500Z
 SUMMARY:Spencer vs Abbotsford · Girls Basketball
 LOCATION:Spencer High School\, Spencer
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
@@ -1377,8 +1373,8 @@ BEGIN:VEVENT
 UID:girls_basketball-2027-02-15-spencer-at-marathon@sports.wausaupilotandre
  view.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270216T010000Z
-DTEND:20270216T023000Z
+DTSTART:20270216T011500Z
+DTEND:20270216T024500Z
 SUMMARY:Spencer at Marathon · Girls Basketball
 LOCATION:Marathon High School\, Marathon City
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c

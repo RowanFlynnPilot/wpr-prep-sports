@@ -11,19 +11,20 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:girls_hockey-2026-11-24-spash-at-hayward-co-op@sports.wausaupilotandrev
- iew.com
+UID:girls_hockey-2026-12-01-spash-at-central-wisconsin-storm@sports.wausaup
+ ilotandreview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20261125T000000Z
-DTEND:20261125T023000Z
-SUMMARY:SPASH at Hayward Co-op · Girls Hockey
-LOCATION:Hayward Co-op
+DTSTART:20261202T010000Z
+DTEND:20261202T033000Z
+SUMMARY:SPASH at Central Wisconsin Storm · Girls Hockey
+LOCATION:Central Wisconsin Storm\, Wausau
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_hockey/game/girls_hockey-2026-11-24-spash-at-hayward-co-op\nTim
- es come from WIAA school schedules and can change\; this calendar updates 
- when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/girls_hockey/game/girls_hockey-2026-12-01-spash-at-central-wisconsin-
+ storm\nTimes come from WIAA school schedules and can change\; this calenda
+ r updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & R
+ eview
 URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
- y-2026-11-24-spash-at-hayward-co-op
+ y-2026-12-01-spash-at-central-wisconsin-storm
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -127,6 +128,24 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  tes when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
  y-2027-01-25-spash-at-black-river-falls
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:girls_hockey-2027-02-04-central-wisconsin-storm-at-spash@sports.wausaup
+ ilotandreview.com
+DTSTAMP:20260801T000000Z
+DTSTART:20270205T010000Z
+DTEND:20270205T033000Z
+SUMMARY:SPASH vs Central Wisconsin Storm · Girls Hockey
+LOCATION:Stevens Point Area Senior High\, Stevens Point
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_hockey/game/girls_hockey-2027-02-04-central-wisconsin-storm-at-
+ spash\nTimes come from WIAA school schedules and can change\; this calenda
+ r updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & R
+ eview
+URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
+ y-2027-02-04-central-wisconsin-storm-at-spash
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

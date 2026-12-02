@@ -1230,23 +1230,6 @@ URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_hockey-2026-11-24-spash-at-hayward-co-op@sports.wausaupilotandrev
- iew.com
-DTSTAMP:20250801T000000Z
-DTSTART:20261125T000000Z
-DTEND:20261125T023000Z
-SUMMARY:SPASH at Hayward Co-op · Girls Hockey
-LOCATION:Hayward Co-op
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_hockey/game/girls_hockey-2026-11-24-spash-at-hayward-co-op\nTim
- es come from WIAA school schedules and can change\; this calendar updates 
- when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
- y-2026-11-24-spash-at-hayward-co-op
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:boys_hockey-2026-11-24-brookfield-east-co-op-at-spash@sports.wausaupilo
  tandreview.com
 DTSTAMP:20250801T000000Z
@@ -1267,14 +1250,30 @@ UID:boys_hockey-2026-12-01-kimberly-co-op-at-spash@sports.wausaupilotandrev
 DTSTAMP:20250801T000000Z
 DTSTART:20261202T010000Z
 DTEND:20261202T033000Z
-SUMMARY:SPASH vs Kimberly Co-op · Boys Hockey
+SUMMARY:W 5-3 · SPASH vs Kimberly Co-op · Boys Hockey
 LOCATION:Stevens Point Area Senior High\, Stevens Point
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_hockey/game/boys_hockey-2026-12-01-kimberly-co-op-at-spash\nTime
- s come from WIAA school schedules and can change\; this calendar updates w
- hen they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/boys_hockey/game/boys_hockey-2026-12-01-kimberly-co-op-at-spash\nCent
+ ral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-
  2026-12-01-kimberly-co-op-at-spash
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:girls_hockey-2026-12-01-spash-at-central-wisconsin-storm@sports.wausaup
+ ilotandreview.com
+DTSTAMP:20250801T000000Z
+DTSTART:20261202T010000Z
+DTEND:20261202T033000Z
+SUMMARY:SPASH at Central Wisconsin Storm · Girls Hockey
+LOCATION:Central Wisconsin Storm\, Wausau
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_hockey/game/girls_hockey-2026-12-01-spash-at-central-wisconsin-
+ storm\nTimes come from WIAA school schedules and can change\; this calenda
+ r updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & R
+ eview
+URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
+ y-2026-12-01-spash-at-central-wisconsin-storm
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2187,6 +2186,24 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-
  2027-02-04-marshfield-at-spash
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:girls_hockey-2027-02-04-central-wisconsin-storm-at-spash@sports.wausaup
+ ilotandreview.com
+DTSTAMP:20250801T000000Z
+DTSTART:20270205T010000Z
+DTEND:20270205T033000Z
+SUMMARY:SPASH vs Central Wisconsin Storm · Girls Hockey
+LOCATION:Stevens Point Area Senior High\, Stevens Point
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_hockey/game/girls_hockey-2027-02-04-central-wisconsin-storm-at-
+ spash\nTimes come from WIAA school schedules and can change\; this calenda
+ r updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & R
+ eview
+URL:https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hocke
+ y-2027-02-04-central-wisconsin-storm-at-spash
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
