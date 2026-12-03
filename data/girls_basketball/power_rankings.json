@@ -58,28 +58,28 @@
     },
     {
       "rank": 5,
+      "school_id": "rib-lake",
+      "school_name": "Rib Lake",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.625,
+      "avg_margin_capped": 13.75,
+      "score": 71.25,
+      "movement": null
+    },
+    {
+      "rank": 6,
       "school_id": "prentice",
       "school_name": "Prentice",
       "wins": 4,
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.3333,
+      "sos": 0.3611,
       "avg_margin_capped": 10.75,
-      "score": 69.54,
-      "movement": null
-    },
-    {
-      "rank": 6,
-      "school_id": "rib-lake",
-      "school_name": "Rib Lake",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.6667,
-      "sos": 0.625,
-      "avg_margin_capped": 12.67,
-      "score": 67.38,
+      "score": 70.51,
       "movement": null
     },
     {
@@ -357,6 +357,19 @@
     },
     {
       "rank": 28,
+      "school_id": "owen-withee",
+      "school_name": "Owen-Withee",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.25,
+      "sos": 0.4444,
+      "avg_margin_capped": -11.75,
+      "score": 32.18,
+      "movement": -7
+    },
+    {
+      "rank": 29,
       "school_id": "athens",
       "school_name": "Athens",
       "wins": 1,
@@ -366,20 +379,7 @@
       "sos": 0.425,
       "avg_margin_capped": -12.25,
       "score": 31.25,
-      "movement": -11
-    },
-    {
-      "rank": 29,
-      "school_id": "owen-withee",
-      "school_name": "Owen-Withee",
-      "wins": 1,
-      "losses": 3,
-      "ties": 0,
-      "win_pct": 0.25,
-      "sos": 0.4167,
-      "avg_margin_capped": -11.75,
-      "score": 31.21,
-      "movement": -8
+      "movement": -12
     },
     {
       "rank": 30,
@@ -422,6 +422,19 @@
     },
     {
       "rank": 33,
+      "school_id": "menominee-nation",
+      "school_name": "Menominee Nation",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.5,
+      "avg_margin_capped": -14.0,
+      "score": 23.0,
+      "movement": null
+    },
+    {
+      "rank": 34,
       "school_id": "thorp",
       "school_name": "Thorp",
       "wins": 0,
@@ -434,7 +447,7 @@
       "movement": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 0,
