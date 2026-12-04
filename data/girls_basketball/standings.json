@@ -356,14 +356,14 @@
       {
         "school_id": "northland-pines",
         "name": "Northland Pines",
-        "conference_wins": 2,
+        "conference_wins": 3,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 4,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 195,
-        "points_against": 106
+        "points_for": 245,
+        "points_against": 136
       },
       {
         "school_id": "medford",
@@ -414,18 +414,6 @@
         "points_against": 67
       },
       {
-        "school_id": "antigo",
-        "name": "Antigo",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 41,
-        "points_against": 32
-      },
-      {
         "school_id": "merrill",
         "name": "Merrill",
         "conference_wins": 0,
@@ -436,6 +424,18 @@
         "overall_ties": 0,
         "points_for": 84,
         "points_against": 151
+      },
+      {
+        "school_id": "antigo",
+        "name": "Antigo",
+        "conference_wins": 0,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 71,
+        "points_against": 82
       },
       {
         "school_id": "tomahawk",

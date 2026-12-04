@@ -11,37 +11,18 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:boys_basketball-2026-11-30-unity-at-shell-lake@sports.wausaupilotandrev
- iew.com
-DTSTAMP:20260801T000000Z
-DTSTART:20261201T011500Z
-DTEND:20261201T024500Z
-SUMMARY:Shell Lake vs Unity · Boys Basketball
-LOCATION:Shell Lake High School\, Shell Lake
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_basketball/game/boys_basketball-2026-11-30-unity-at-shell-lake\n
- Times come from WIAA school schedules and can change\; this calendar updat
- es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
- ketball-2026-11-30-unity-at-shell-lake
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:boys_basketball-2026-12-01-unity-at-shell-lake@sports.wausaupilotandrev
  iew.com
 DTSTAMP:20260801T000000Z
 DTSTART:20261202T011500Z
 DTEND:20261202T024500Z
-SUMMARY:Shell Lake vs Unity · Boys Basketball
+SUMMARY:W 69-55 · Shell Lake vs Unity · Boys Basketball
 LOCATION:Shell Lake High School\, Shell Lake
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2026-12-01-unity-at-shell-lake\n
- Times come from WIAA school schedules and can change\; this calendar updat
- es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ Central Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-12-01-unity-at-shell-lake
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -415,20 +396,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:boys_basketball-2027-02-22-saint-croix-falls-at-shell-lake-2@sports.wau
- saupilotandreview.com
+UID:boys_basketball-2027-02-22-saint-croix-falls-at-shell-lake@sports.wausa
+ upilotandreview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270223T011500Z
-DTEND:20270223T024500Z
+DTSTART:20270223T010000Z
+DTEND:20270223T023000Z
 SUMMARY:Shell Lake vs Saint Croix Falls · Boys Basketball
 LOCATION:Shell Lake High School\, Shell Lake
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2027-02-22-saint-croix-falls-at-
- shell-lake-2\nTimes come from WIAA school schedules and can change\; this 
- calendar updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pi
- lot & Review
+ shell-lake\nTimes come from WIAA school schedules and can change\; this ca
+ lendar updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilo
+ t & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
- ketball-2027-02-22-saint-croix-falls-at-shell-lake-2
+ ketball-2027-02-22-saint-croix-falls-at-shell-lake
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
