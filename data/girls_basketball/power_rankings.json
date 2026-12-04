@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-03T21:02:40.379843-06:00",
+  "generated_at": "2026-12-04T02:13:52.842145-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -32,6 +32,19 @@
     },
     {
       "rank": 3,
+      "school_id": "columbus-catholic",
+      "school_name": "Columbus Catholic",
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "win_pct": 1.0,
+      "sos": 0.4667,
+      "avg_margin_capped": 20.33,
+      "score": 79.0,
+      "movement": null
+    },
+    {
+      "rank": 4,
       "school_id": "northland-pines",
       "school_name": "Northland Pines",
       "wins": 3,
@@ -41,10 +54,10 @@
       "sos": 0.5,
       "avg_margin_capped": 16.0,
       "score": 78.0,
-      "movement": 2
+      "movement": 1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "school_id": "menomonie",
       "school_name": "Menomonie",
       "wins": 3,
@@ -54,10 +67,10 @@
       "sos": 0.3333,
       "avg_margin_capped": 24.0,
       "score": 76.17,
-      "movement": -2
+      "movement": -3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "school_id": "rib-lake",
       "school_name": "Rib Lake",
       "wins": 3,
@@ -70,7 +83,7 @@
       "movement": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "school_id": "prentice",
       "school_name": "Prentice",
       "wins": 4,
@@ -83,7 +96,20 @@
       "movement": null
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "school_id": "bruce",
+      "school_name": "Bruce",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.5,
+      "avg_margin_capped": 12.5,
+      "score": 66.25,
+      "movement": null
+    },
+    {
+      "rank": 9,
       "school_id": "superior",
       "school_name": "Superior",
       "wins": 2,
@@ -96,7 +122,20 @@
       "movement": null
     },
     {
-      "rank": 8,
+      "rank": 10,
+      "school_id": "loyal",
+      "school_name": "Loyal",
+      "wins": 4,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.8,
+      "sos": 0.39,
+      "avg_margin_capped": 8.4,
+      "score": 62.35,
+      "movement": -4
+    },
+    {
+      "rank": 11,
       "school_id": "wild-rose",
       "school_name": "Wild Rose",
       "wins": 3,
@@ -109,33 +148,7 @@
       "movement": null
     },
     {
-      "rank": 9,
-      "school_id": "loyal",
-      "school_name": "Loyal",
-      "wins": 4,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.8,
-      "sos": 0.35,
-      "avg_margin_capped": 8.4,
-      "score": 60.95,
-      "movement": -3
-    },
-    {
-      "rank": 10,
-      "school_id": "bruce",
-      "school_name": "Bruce",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.6667,
-      "sos": 0.5,
-      "avg_margin_capped": 8.33,
-      "score": 60.83,
-      "movement": null
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "school_id": "chippewa-falls",
       "school_name": "Chippewa Falls",
       "wins": 2,
@@ -145,10 +158,23 @@
       "sos": 0.7083,
       "avg_margin_capped": 6.75,
       "score": 60.67,
-      "movement": 0
+      "movement": -1
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "school_id": "wittenberg-birnamwood",
+      "school_name": "Wittenberg-Birnamwood",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.6667,
+      "avg_margin_capped": 7.5,
+      "score": 59.58,
+      "movement": -3
+    },
+    {
+      "rank": 14,
       "school_id": "marshfield",
       "school_name": "Marshfield",
       "wins": 1,
@@ -161,7 +187,20 @@
       "movement": null
     },
     {
-      "rank": 13,
+      "rank": 15,
+      "school_id": "dc-everest",
+      "school_name": "D.C. Everest",
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.3333,
+      "sos": 1.0,
+      "avg_margin_capped": -9.67,
+      "score": 56.0,
+      "movement": null
+    },
+    {
+      "rank": 16,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 3,
@@ -171,10 +210,23 @@
       "sos": 0.25,
       "avg_margin_capped": 8.25,
       "score": 55.38,
-      "movement": -9
+      "movement": -12
     },
     {
-      "rank": 14,
+      "rank": 17,
+      "school_id": "pittsville",
+      "school_name": "Pittsville",
+      "wins": 3,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.6,
+      "sos": 0.55,
+      "avg_margin_capped": -2.2,
+      "score": 54.65,
+      "movement": -8
+    },
+    {
+      "rank": 18,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 2,
@@ -187,7 +239,20 @@
       "movement": null
     },
     {
-      "rank": 15,
+      "rank": 19,
+      "school_id": "stratford",
+      "school_name": "Stratford",
+      "wins": 3,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.6,
+      "sos": 0.36,
+      "avg_margin_capped": 4.4,
+      "score": 51.3,
+      "movement": -5
+    },
+    {
+      "rank": 20,
       "school_id": "gilman",
       "school_name": "Gilman",
       "wins": 2,
@@ -197,23 +262,10 @@
       "sos": 0.6,
       "avg_margin_capped": -7.0,
       "score": 50.0,
-      "movement": -7
+      "movement": -12
     },
     {
-      "rank": 16,
-      "school_id": "pittsville",
-      "school_name": "Pittsville",
-      "wins": 3,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.6,
-      "sos": 0.4167,
-      "avg_margin_capped": -2.2,
-      "score": 49.98,
-      "movement": -7
-    },
-    {
-      "rank": 17,
+      "rank": 21,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 2,
@@ -223,36 +275,36 @@
       "sos": 0.5,
       "avg_margin_capped": -0.75,
       "score": 49.62,
-      "movement": -2
+      "movement": -6
     },
     {
-      "rank": 18,
-      "school_id": "stratford",
-      "school_name": "Stratford",
+      "rank": 22,
+      "school_id": "amherst",
+      "school_name": "Amherst",
       "wins": 2,
-      "losses": 2,
+      "losses": 1,
       "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.4,
-      "avg_margin_capped": 1.5,
-      "score": 47.25,
-      "movement": -4
+      "win_pct": 0.6667,
+      "sos": 0.1667,
+      "avg_margin_capped": 8.33,
+      "score": 49.17,
+      "movement": null
     },
     {
-      "rank": 19,
-      "school_id": "wittenberg-birnamwood",
-      "school_name": "Wittenberg-Birnamwood",
-      "wins": 1,
-      "losses": 2,
+      "rank": 23,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 2,
+      "losses": 1,
       "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.5,
-      "avg_margin_capped": 1.67,
-      "score": 44.17,
-      "movement": -9
+      "win_pct": 0.6667,
+      "sos": 0.0,
+      "avg_margin_capped": 15.0,
+      "score": 46.67,
+      "movement": null
     },
     {
-      "rank": 20,
+      "rank": 24,
       "school_id": "iola-scandinavia",
       "school_name": "Iola-Scandinavia",
       "wins": 1,
@@ -262,10 +314,10 @@
       "sos": 0.6,
       "avg_margin_capped": -0.25,
       "score": 43.38,
-      "movement": -13
+      "movement": -17
     },
     {
-      "rank": 21,
+      "rank": 25,
       "school_id": "river-falls",
       "school_name": "River Falls",
       "wins": 1,
@@ -275,23 +327,10 @@
       "sos": 0.5,
       "avg_margin_capped": -0.33,
       "score": 43.17,
-      "movement": -9
+      "movement": -13
     },
     {
-      "rank": 22,
-      "school_id": "black-river-falls",
-      "school_name": "Black River Falls",
-      "wins": 1,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.5,
-      "avg_margin_capped": -1.33,
-      "score": 42.67,
-      "movement": -9
-    },
-    {
-      "rank": 23,
+      "rank": 26,
       "school_id": "colby",
       "school_name": "Colby",
       "wins": 1,
@@ -304,20 +343,20 @@
       "movement": null
     },
     {
-      "rank": 24,
-      "school_id": "dc-everest",
-      "school_name": "D.C. Everest",
+      "rank": 27,
+      "school_id": "black-river-falls",
+      "school_name": "Black River Falls",
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "win_pct": 0.3333,
+      "win_pct": 0.25,
       "sos": 0.5,
-      "avg_margin_capped": -9.67,
-      "score": 38.5,
-      "movement": null
+      "avg_margin_capped": -2.25,
+      "score": 38.88,
+      "movement": -14
     },
     {
-      "rank": 25,
+      "rank": 28,
       "school_id": "wisconsin-rapids",
       "school_name": "Wisconsin Rapids Lincoln",
       "wins": 1,
@@ -327,23 +366,10 @@
       "sos": 0.5,
       "avg_margin_capped": -11.0,
       "score": 37.83,
-      "movement": -9
+      "movement": -12
     },
     {
-      "rank": 26,
-      "school_id": "rosholt",
-      "school_name": "Rosholt",
-      "wins": 0,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 1.0,
-      "avg_margin_capped": -19.5,
-      "score": 37.75,
-      "movement": -6
-    },
-    {
-      "rank": 27,
+      "rank": 29,
       "school_id": "spencer",
       "school_name": "Spencer",
       "wins": 0,
@@ -356,33 +382,59 @@
       "movement": null
     },
     {
-      "rank": 28,
+      "rank": 30,
+      "school_id": "rosholt",
+      "school_name": "Rosholt",
+      "wins": 0,
+      "losses": 4,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.8333,
+      "avg_margin_capped": -19.5,
+      "score": 31.92,
+      "movement": -10
+    },
+    {
+      "rank": 31,
       "school_id": "owen-withee",
       "school_name": "Owen-Withee",
       "wins": 1,
       "losses": 3,
       "ties": 0,
       "win_pct": 0.25,
-      "sos": 0.4444,
+      "sos": 0.4278,
       "avg_margin_capped": -11.75,
-      "score": 32.18,
-      "movement": -7
+      "score": 31.6,
+      "movement": -10
     },
     {
-      "rank": 29,
+      "rank": 32,
       "school_id": "athens",
       "school_name": "Athens",
       "wins": 1,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "win_pct": 0.25,
-      "sos": 0.425,
-      "avg_margin_capped": -12.25,
-      "score": 31.25,
-      "movement": -12
+      "win_pct": 0.2,
+      "sos": 0.4833,
+      "avg_margin_capped": -13.0,
+      "score": 30.92,
+      "movement": -15
     },
     {
-      "rank": 30,
+      "rank": 33,
+      "school_id": "assumption",
+      "school_name": "Assumption",
+      "wins": 0,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.6,
+      "avg_margin_capped": -12.4,
+      "score": 27.3,
+      "movement": -14
+    },
+    {
+      "rank": 34,
       "school_id": "newman-catholic",
       "school_name": "Newman Catholic",
       "wins": 0,
@@ -395,33 +447,33 @@
       "movement": null
     },
     {
-      "rank": 31,
-      "school_id": "assumption",
-      "school_name": "Assumption",
-      "wins": 0,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.55,
-      "avg_margin_capped": -12.4,
-      "score": 25.55,
-      "movement": -12
-    },
-    {
-      "rank": 32,
+      "rank": 35,
       "school_id": "edgar",
       "school_name": "Edgar",
       "wins": 0,
       "losses": 4,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.5556,
+      "sos": 0.5889,
       "avg_margin_capped": -17.25,
-      "score": 23.32,
-      "movement": -14
+      "score": 24.49,
+      "movement": -17
     },
     {
-      "rank": 33,
+      "rank": 36,
+      "school_id": "tri-county",
+      "school_name": "Tri-County",
+      "wins": 0,
+      "losses": 4,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.6667,
+      "avg_margin_capped": -25.0,
+      "score": 23.33,
+      "movement": null
+    },
+    {
+      "rank": 37,
       "school_id": "menominee-nation",
       "school_name": "Menominee Nation",
       "wins": 0,
@@ -434,7 +486,20 @@
       "movement": null
     },
     {
-      "rank": 34,
+      "rank": 38,
+      "school_id": "alma-center-lincoln",
+      "school_name": "Alma Center Lincoln",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.5,
+      "avg_margin_capped": -16.67,
+      "score": 21.67,
+      "movement": null
+    },
+    {
+      "rank": 39,
       "school_id": "thorp",
       "school_name": "Thorp",
       "wins": 0,
@@ -447,7 +512,7 @@
       "movement": null
     },
     {
-      "rank": 35,
+      "rank": 40,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 0,

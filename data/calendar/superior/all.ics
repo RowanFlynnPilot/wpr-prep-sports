@@ -1305,23 +1305,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:boys_hockey-2026-12-12-new-richmond-at-superior@sports.wausaupilotandre
- view.com
-DTSTAMP:20250801T000000Z
-DTSTART:20261212T200000Z
-DTEND:20261212T223000Z
-SUMMARY:Superior vs New Richmond · Boys Hockey
-LOCATION:Superior High School\, Superior
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_hockey/game/boys_hockey-2026-12-12-new-richmond-at-superior\nTim
- es come from WIAA school schedules and can change\; this calendar updates 
- when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-
- 2026-12-12-new-richmond-at-superior
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:girls_basketball-2026-12-12-new-richmond-at-superior-2@sports.wausaupil
  otandreview.com
 DTSTAMP:20250801T000000Z
@@ -1424,6 +1407,23 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  lot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
  asketball-2027-01-05-superior-at-eau-claire-memorial
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boys_basketball-2027-01-11-superior-at-hayward@sports.wausaupilotandrev
+ iew.com
+DTSTAMP:20250801T000000Z
+DTSTART:20270112T010000Z
+DTEND:20270112T023000Z
+SUMMARY:Superior at Hayward · Boys Basketball
+LOCATION:Hayward
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/boys_basketball/game/boys_basketball-2027-01-11-superior-at-hayward\n
+ Times come from WIAA school schedules and can change\; this calendar updat
+ es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
+ ketball-2027-01-11-superior-at-hayward
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

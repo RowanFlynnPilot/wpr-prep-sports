@@ -11,18 +11,18 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:boys_basketball-2026-11-30-phillips-at-bayfield-2@sports.wausaupilotand
- review.com
+UID:boys_basketball-2026-11-30-phillips-at-bayfield@sports.wausaupilotandre
+ view.com
 DTSTAMP:20260801T000000Z
 DTSTART:20261201T011500Z
 DTEND:20261201T024500Z
 SUMMARY:W 87-48 · Phillips at Bayfield · Boys Basketball
 LOCATION:Bayfield
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_basketball/game/boys_basketball-2026-11-30-phillips-at-bayfield-
- 2\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/boys_basketball/game/boys_basketball-2026-11-30-phillips-at-bayfield\
+ nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
- ketball-2026-11-30-phillips-at-bayfield-2
+ ketball-2026-11-30-phillips-at-bayfield
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -117,33 +117,16 @@ BEGIN:VEVENT
 UID:boys_basketball-2026-12-28-phillips-at-ashland@sports.wausaupilotandrev
  iew.com
 DTSTAMP:20260801T000000Z
-DTSTART:20261229T010000Z
-DTEND:20261229T023000Z
+DTSTART:20261229T000000Z
+DTEND:20261229T013000Z
 SUMMARY:Phillips at Ashland · Boys Basketball
-LOCATION:Ashland
+LOCATION:Ashland HS
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2026-12-28-phillips-at-ashland\n
  Times come from WIAA school schedules and can change\; this calendar updat
  es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-12-28-phillips-at-ashland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:boys_basketball-2026-12-29-phillips-at-ashland@sports.wausaupilotandrev
- iew.com
-DTSTAMP:20260801T000000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T023000Z
-SUMMARY:Phillips at Ashland · Boys Basketball
-LOCATION:Ashland
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_basketball/game/boys_basketball-2026-12-29-phillips-at-ashland\n
- Times come from WIAA school schedules and can change\; this calendar updat
- es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
- ketball-2026-12-29-phillips-at-ashland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

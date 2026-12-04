@@ -98,6 +98,18 @@
         "points_against": 183
       },
       {
+        "school_id": "stratford",
+        "name": "Stratford",
+        "conference_wins": 2,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 224,
+        "points_against": 202
+      },
+      {
         "school_id": "marathon",
         "name": "Marathon",
         "conference_wins": 2,
@@ -122,64 +134,52 @@
         "points_against": 111
       },
       {
-        "school_id": "stratford",
-        "name": "Stratford",
+        "school_id": "rib-lake",
+        "name": "Rib Lake",
         "conference_wins": 1,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 2,
+        "overall_wins": 3,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 182,
-        "points_against": 176
+        "points_for": 220,
+        "points_against": 163
+      },
+      {
+        "school_id": "chequamegon",
+        "name": "Chequamegon",
+        "conference_wins": 1,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 93,
+        "points_against": 78
       },
       {
         "school_id": "athens",
         "name": "Athens",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 165,
-        "points_against": 228
+        "points_for": 191,
+        "points_against": 270
       },
       {
         "school_id": "abbotsford",
         "name": "Abbotsford",
         "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
-      },
-      {
-        "school_id": "phillips",
-        "name": "Phillips",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 49,
-        "points_against": 69
-      },
-      {
-        "school_id": "rib-lake",
-        "name": "Rib Lake",
-        "conference_wins": 0,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 2,
+        "overall_wins": 0,
         "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 166,
-        "points_against": 126
+        "points_for": 22,
+        "points_against": 55
       },
       {
         "school_id": "assumption",
@@ -194,16 +194,16 @@
         "points_against": 264
       },
       {
-        "school_id": "chequamegon",
-        "name": "Chequamegon",
+        "school_id": "phillips",
+        "name": "Phillips",
         "conference_wins": 0,
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 1,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 38,
-        "points_against": 56
+        "points_for": 86,
+        "points_against": 123
       },
       {
         "school_id": "edgar",
@@ -240,7 +240,7 @@
       {
         "school_id": "neillsville",
         "name": "Neillsville",
-        "conference_wins": 2,
+        "conference_wins": 1,
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 4,
@@ -291,11 +291,11 @@
         "conference_wins": 0,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 2,
+        "overall_wins": 3,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 114,
-        "points_against": 42
+        "points_for": 183,
+        "points_against": 100
       },
       {
         "school_id": "greenwood",
