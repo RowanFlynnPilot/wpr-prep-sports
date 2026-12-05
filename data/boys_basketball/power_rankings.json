@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-05T07:59:13.267953-06:00",
+  "generated_at": "2026-12-05T11:09:29.076435-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -90,9 +90,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.5,
-      "sos": 0.5,
+      "sos": 0.4,
       "avg_margin_capped": 4.75,
-      "score": 52.37,
+      "score": 48.87,
       "movement": null
     },
     {
@@ -103,26 +103,13 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.5,
-      "sos": 0.5,
+      "sos": 0.4,
       "avg_margin_capped": 2.0,
-      "score": 51.0,
+      "score": 47.5,
       "movement": null
     },
     {
       "rank": 9,
-      "school_id": "menominee-nation",
-      "school_name": "Menominee Nation",
-      "wins": 2,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.5,
-      "avg_margin_capped": -5.25,
-      "score": 47.38,
-      "movement": null
-    },
-    {
-      "rank": 10,
       "school_id": "newman-catholic",
       "school_name": "Newman Catholic",
       "wins": 2,
@@ -135,7 +122,7 @@
       "movement": null
     },
     {
-      "rank": 11,
+      "rank": 10,
       "school_id": "rosholt",
       "school_name": "Rosholt",
       "wins": 1,
@@ -145,6 +132,19 @@
       "sos": 0.5,
       "avg_margin_capped": 1.67,
       "score": 44.17,
+      "movement": null
+    },
+    {
+      "rank": 11,
+      "school_id": "menominee-nation",
+      "school_name": "Menominee Nation",
+      "wins": 2,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.4,
+      "sos": 0.5,
+      "avg_margin_capped": -8.4,
+      "score": 41.8,
       "movement": null
     },
     {
