@@ -48,10 +48,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
+        "points_for": 47,
+        "points_against": 67
       },
       {
         "school_id": "spash",
@@ -366,6 +366,18 @@
         "points_against": 81
       },
       {
+        "school_id": "northland-pines",
+        "name": "Northland Pines",
+        "conference_wins": 1,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 309,
+        "points_against": 273
+      },
+      {
         "school_id": "rhinelander",
         "name": "Rhinelander",
         "conference_wins": 0,
@@ -402,18 +414,6 @@
         "points_against": 77
       },
       {
-        "school_id": "merrill",
-        "name": "Merrill",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
-      },
-      {
         "school_id": "lakeland",
         "name": "Lakeland",
         "conference_wins": 0,
@@ -426,18 +426,6 @@
         "points_against": 0
       },
       {
-        "school_id": "northland-pines",
-        "name": "Northland Pines",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 241,
-        "points_against": 233
-      },
-      {
         "school_id": "tomahawk",
         "name": "Tomahawk",
         "conference_wins": 0,
@@ -448,6 +436,18 @@
         "overall_ties": 0,
         "points_for": 59,
         "points_against": 125
+      },
+      {
+        "school_id": "merrill",
+        "name": "Merrill",
+        "conference_wins": 0,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 0,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 40,
+        "points_against": 68
       }
     ]
   }

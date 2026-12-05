@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-05T11:09:29.076435-06:00",
+  "generated_at": "2026-12-05T17:10:31.893656-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -84,6 +84,19 @@
     },
     {
       "rank": 7,
+      "school_id": "northland-pines",
+      "school_name": "Northland Pines",
+      "wins": 3,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.6,
+      "sos": 0.4,
+      "avg_margin_capped": 6.6,
+      "score": 53.8,
+      "movement": null
+    },
+    {
+      "rank": 8,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 2,
@@ -93,19 +106,6 @@
       "sos": 0.4,
       "avg_margin_capped": 4.75,
       "score": 48.87,
-      "movement": null
-    },
-    {
-      "rank": 8,
-      "school_id": "northland-pines",
-      "school_name": "Northland Pines",
-      "wins": 2,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.4,
-      "avg_margin_capped": 2.0,
-      "score": 47.5,
       "movement": null
     },
     {
@@ -142,9 +142,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.4,
-      "sos": 0.5,
+      "sos": 0.55,
       "avg_margin_capped": -8.4,
-      "score": 41.8,
+      "score": 43.55,
       "movement": null
     },
     {
