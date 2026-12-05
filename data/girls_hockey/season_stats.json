@@ -1065,28 +1065,6 @@
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
     "category": "Hockey Goalie",
-    "player_name": "Jessi Berg",
-    "player_year": null,
-    "position": null,
-    "jersey": "33",
-    "stats": {
-      "GP": "6",
-      "MIN": "305:15",
-      "W": "2",
-      "L": "4",
-      "T": "0",
-      "SOG": "113",
-      "GA": "11",
-      "SV": "102",
-      "GAA": "1.84",
-      "SV %": ".903",
-      "SO": "2"
-    }
-  },
-  {
-    "school_id": "black-river-falls",
-    "sport": "girls_hockey",
-    "category": "Hockey Goalie",
     "player_name": "Madi McCabe",
     "player_year": null,
     "position": null,
@@ -1097,12 +1075,34 @@
       "W": "0",
       "L": "0",
       "T": "0",
-      "SOG": "2",
+      "SOG": "0",
       "GA": "0",
-      "SV": "2",
+      "SV": "0",
       "GAA": "0.00",
-      "SV %": "1.000",
+      "SV %": ".000",
       "SO": "0"
+    }
+  },
+  {
+    "school_id": "black-river-falls",
+    "sport": "girls_hockey",
+    "category": "Hockey Goalie",
+    "player_name": "Jessi Berg",
+    "player_year": null,
+    "position": null,
+    "jersey": "33",
+    "stats": {
+      "GP": "6",
+      "MIN": "305:15",
+      "W": "2",
+      "L": "4",
+      "T": "0",
+      "SOG": "115",
+      "GA": "11",
+      "SV": "104",
+      "GAA": "1.84",
+      "SV %": ".904",
+      "SO": "2"
     }
   },
   {
