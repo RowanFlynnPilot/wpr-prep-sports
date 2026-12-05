@@ -6,76 +6,76 @@
     "division": null,
     "rows": [
       {
+        "school_id": "marshfield",
+        "name": "Marshfield",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 219,
+        "points_against": 224
+      },
+      {
+        "school_id": "spash",
+        "name": "SPASH",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 141,
+        "points_against": 117
+      },
+      {
+        "school_id": "wisconsin-rapids",
+        "name": "Wisconsin Rapids Lincoln",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 142,
+        "points_against": 173
+      },
+      {
         "school_id": "wausau-west",
         "name": "Wausau West",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 1,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 212,
-        "points_against": 187
+        "points_for": 250,
+        "points_against": 233
       },
       {
         "school_id": "dc-everest",
         "name": "D.C. Everest",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 99,
-        "points_against": 131
-      },
-      {
-        "school_id": "marshfield",
-        "name": "Marshfield",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 171,
-        "points_against": 192
-      },
-      {
-        "school_id": "spash",
-        "name": "SPASH",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 84,
-        "points_against": 75
-      },
-      {
-        "school_id": "wisconsin-rapids",
-        "name": "Wisconsin Rapids Lincoln",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 96,
-        "points_against": 135
+        "points_for": 141,
+        "points_against": 188
       },
       {
         "school_id": "wausau-east",
         "name": "Wausau East",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
+        "points_for": 32,
+        "points_against": 48
       }
     ]
   },
@@ -86,16 +86,16 @@
     "division": null,
     "rows": [
       {
-        "school_id": "prentice",
-        "name": "Prentice",
-        "conference_wins": 2,
+        "school_id": "marathon",
+        "name": "Marathon",
+        "conference_wins": 3,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 4,
+        "overall_wins": 3,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 226,
-        "points_against": 183
+        "points_for": 193,
+        "points_against": 91
       },
       {
         "school_id": "stratford",
@@ -110,18 +110,6 @@
         "points_against": 202
       },
       {
-        "school_id": "marathon",
-        "name": "Marathon",
-        "conference_wins": 2,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 125,
-        "points_against": 67
-      },
-      {
         "school_id": "auburndale",
         "name": "Auburndale",
         "conference_wins": 2,
@@ -134,28 +122,76 @@
         "points_against": 111
       },
       {
-        "school_id": "rib-lake",
-        "name": "Rib Lake",
+        "school_id": "prentice",
+        "name": "Prentice",
+        "conference_wins": 2,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 4,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 263,
+        "points_against": 255
+      },
+      {
+        "school_id": "assumption",
+        "name": "Assumption",
         "conference_wins": 1,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 3,
-        "overall_losses": 1,
+        "overall_wins": 1,
+        "overall_losses": 5,
         "overall_ties": 0,
-        "points_for": 220,
-        "points_against": 163
+        "points_for": 238,
+        "points_against": 289
+      },
+      {
+        "school_id": "rib-lake",
+        "name": "Rib Lake",
+        "conference_wins": 1,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 244,
+        "points_against": 231
+      },
+      {
+        "school_id": "edgar",
+        "name": "Edgar",
+        "conference_wins": 1,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 4,
+        "overall_ties": 0,
+        "points_for": 188,
+        "points_against": 230
+      },
+      {
+        "school_id": "newman-catholic",
+        "name": "Newman Catholic",
+        "conference_wins": 1,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 3,
+        "overall_ties": 0,
+        "points_for": 153,
+        "points_against": 197
       },
       {
         "school_id": "chequamegon",
         "name": "Chequamegon",
         "conference_wins": 1,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 1,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 93,
-        "points_against": 78
+        "points_for": 118,
+        "points_against": 129
       },
       {
         "school_id": "athens",
@@ -170,30 +206,6 @@
         "points_against": 270
       },
       {
-        "school_id": "abbotsford",
-        "name": "Abbotsford",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 22,
-        "points_against": 55
-      },
-      {
-        "school_id": "assumption",
-        "name": "Assumption",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 5,
-        "overall_ties": 0,
-        "points_for": 187,
-        "points_against": 264
-      },
-      {
         "school_id": "phillips",
         "name": "Phillips",
         "conference_wins": 0,
@@ -206,28 +218,16 @@
         "points_against": 123
       },
       {
-        "school_id": "edgar",
-        "name": "Edgar",
+        "school_id": "abbotsford",
+        "name": "Abbotsford",
         "conference_wins": 0,
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 4,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 116,
-        "points_against": 193
-      },
-      {
-        "school_id": "newman-catholic",
-        "name": "Newman Catholic",
-        "conference_wins": 0,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 3,
-        "overall_ties": 0,
-        "points_for": 79,
-        "points_against": 176
+        "points_for": 43,
+        "points_against": 129
       }
     ]
   },
@@ -240,110 +240,110 @@
       {
         "school_id": "neillsville",
         "name": "Neillsville",
+        "conference_wins": 2,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 349,
+        "points_against": 194
+      },
+      {
+        "school_id": "loyal",
+        "name": "Loyal",
+        "conference_wins": 2,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 317,
+        "points_against": 222
+      },
+      {
+        "school_id": "gilman",
+        "name": "Gilman",
+        "conference_wins": 2,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 200,
+        "points_against": 209
+      },
+      {
+        "school_id": "greenwood",
+        "name": "Greenwood",
         "conference_wins": 1,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 4,
+        "overall_wins": 2,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 290,
-        "points_against": 144
+        "points_for": 77,
+        "points_against": 68
       },
       {
         "school_id": "owen-withee",
         "name": "Owen-Withee",
         "conference_wins": 1,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 146,
-        "points_against": 201
-      },
-      {
-        "school_id": "loyal",
-        "name": "Loyal",
-        "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 255,
-        "points_against": 193
-      },
-      {
-        "school_id": "gilman",
-        "name": "Gilman",
-        "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 148,
-        "points_against": 195
+        "points_for": 177,
+        "points_against": 240
       },
       {
         "school_id": "columbus-catholic",
         "name": "Columbus Catholic",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 183,
-        "points_against": 100
-      },
-      {
-        "school_id": "greenwood",
-        "name": "Greenwood",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 38,
-        "points_against": 37
+        "points_for": 233,
+        "points_against": 159
       },
       {
         "school_id": "colby",
         "name": "Colby",
         "conference_wins": 0,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 142,
-        "points_against": 149
+        "points_for": 171,
+        "points_against": 211
       },
       {
         "school_id": "spencer",
         "name": "Spencer",
         "conference_wins": 0,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 101,
-        "points_against": 164
+        "points_for": 115,
+        "points_against": 216
       },
       {
         "school_id": "thorp",
         "name": "Thorp",
         "conference_wins": 0,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 117,
-        "points_against": 214
+        "points_for": 139,
+        "points_against": 285
       }
     ]
   },
@@ -356,14 +356,26 @@
       {
         "school_id": "northland-pines",
         "name": "Northland Pines",
-        "conference_wins": 3,
+        "conference_wins": 4,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 4,
+        "overall_wins": 5,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 245,
-        "points_against": 136
+        "points_for": 325,
+        "points_against": 180
+      },
+      {
+        "school_id": "mosinee",
+        "name": "Mosinee",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 122,
+        "points_against": 65
       },
       {
         "school_id": "medford",
@@ -378,16 +390,28 @@
         "points_against": 215
       },
       {
-        "school_id": "mosinee",
-        "name": "Mosinee",
-        "conference_wins": 0,
-        "conference_losses": 0,
+        "school_id": "lakeland",
+        "name": "Lakeland",
+        "conference_wins": 1,
+        "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
+        "overall_wins": 2,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 54,
-        "points_against": 41
+        "points_for": 171,
+        "points_against": 173
+      },
+      {
+        "school_id": "antigo",
+        "name": "Antigo",
+        "conference_wins": 1,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 121,
+        "points_against": 91
       },
       {
         "school_id": "rhinelander",
@@ -402,52 +426,28 @@
         "points_against": 77
       },
       {
-        "school_id": "lakeland",
-        "name": "Lakeland",
+        "school_id": "tomahawk",
+        "name": "Tomahawk",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 2,
         "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 1,
+        "overall_wins": 0,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 87,
-        "points_against": 67
+        "points_for": 72,
+        "points_against": 180
       },
       {
         "school_id": "merrill",
         "name": "Merrill",
         "conference_wins": 0,
-        "conference_losses": 0,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 2,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 84,
-        "points_against": 151
-      },
-      {
-        "school_id": "antigo",
-        "name": "Antigo",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 71,
-        "points_against": 82
-      },
-      {
-        "school_id": "tomahawk",
-        "name": "Tomahawk",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 63,
-        "points_against": 130
+        "points_for": 166,
+        "points_against": 291
       }
     ]
   }

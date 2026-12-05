@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-04T22:10:21.276379-06:00",
+  "generated_at": "2026-12-05T01:32:51.628582-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -12,26 +12,13 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.3333,
+      "sos": 0.1667,
       "avg_margin_capped": 22.67,
-      "score": 75.5,
+      "score": 69.67,
       "movement": null
     },
     {
       "rank": 2,
-      "school_id": "tri-county",
-      "school_name": "Tri-County",
-      "wins": 3,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.75,
-      "sos": 0.6667,
-      "avg_margin_capped": 6.5,
-      "score": 69.08,
-      "movement": null
-    },
-    {
-      "rank": 3,
       "school_id": "marion",
       "school_name": "Marion",
       "wins": 2,
@@ -44,7 +31,46 @@
       "movement": null
     },
     {
+      "rank": 3,
+      "school_id": "tri-county",
+      "school_name": "Tri-County",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.5556,
+      "avg_margin_capped": 6.5,
+      "score": 65.19,
+      "movement": null
+    },
+    {
       "rank": 4,
+      "school_id": "pacelli",
+      "school_name": "Pacelli",
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "win_pct": 1.0,
+      "sos": 0.0,
+      "avg_margin_capped": 16.67,
+      "score": 60.83,
+      "movement": null
+    },
+    {
+      "rank": 5,
+      "school_id": "wild-rose",
+      "school_name": "Wild Rose",
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.6667,
+      "sos": 0.625,
+      "avg_margin_capped": -4.67,
+      "score": 58.71,
+      "movement": null
+    },
+    {
+      "rank": 6,
       "school_id": "athens",
       "school_name": "Athens",
       "wins": 1,
@@ -57,20 +83,7 @@
       "movement": null
     },
     {
-      "rank": 5,
-      "school_id": "wild-rose",
-      "school_name": "Wild Rose",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.6667,
-      "sos": 0.5417,
-      "avg_margin_capped": -4.67,
-      "score": 55.79,
-      "movement": null
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 2,
@@ -80,19 +93,6 @@
       "sos": 0.5,
       "avg_margin_capped": 4.75,
       "score": 52.37,
-      "movement": null
-    },
-    {
-      "rank": 7,
-      "school_id": "newman-catholic",
-      "school_name": "Newman Catholic",
-      "wins": 1,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.6667,
-      "avg_margin_capped": 6.33,
-      "score": 52.33,
       "movement": null
     },
     {
@@ -123,6 +123,19 @@
     },
     {
       "rank": 10,
+      "school_id": "newman-catholic",
+      "school_name": "Newman Catholic",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.3333,
+      "avg_margin_capped": 5.25,
+      "score": 46.79,
+      "movement": null
+    },
+    {
+      "rank": 11,
       "school_id": "rosholt",
       "school_name": "Rosholt",
       "wins": 1,
@@ -135,7 +148,46 @@
       "movement": null
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "school_id": "assumption",
+      "school_name": "Assumption",
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.3333,
+      "sos": 0.375,
+      "avg_margin_capped": 4.67,
+      "score": 41.29,
+      "movement": null
+    },
+    {
+      "rank": 13,
+      "school_id": "pittsville",
+      "school_name": "Pittsville",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 1.0,
+      "avg_margin_capped": -24.0,
+      "score": 35.5,
+      "movement": null
+    },
+    {
+      "rank": 14,
+      "school_id": "abbotsford",
+      "school_name": "Abbotsford",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.75,
+      "avg_margin_capped": -17.33,
+      "score": 30.08,
+      "movement": null
+    },
+    {
+      "rank": 15,
       "school_id": "spencer",
       "school_name": "Spencer",
       "wins": 0,
@@ -148,16 +200,16 @@
       "movement": null
     },
     {
-      "rank": 12,
-      "school_id": "pittsville",
-      "school_name": "Pittsville",
+      "rank": 16,
+      "school_id": "chequamegon",
+      "school_name": "Chequamegon",
       "wins": 0,
       "losses": 3,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.5,
-      "avg_margin_capped": -24.0,
-      "score": 18.0,
+      "sos": 0.3333,
+      "avg_margin_capped": -25.0,
+      "score": 11.67,
       "movement": null
     }
   ]
