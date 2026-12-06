@@ -1,11 +1,24 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-05T21:42:16.864731-06:00",
+  "generated_at": "2026-12-06T07:19:09.563401-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
       "rank": 1,
+      "school_id": "dc-everest",
+      "school_name": "D.C. Everest",
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "win_pct": 1.0,
+      "sos": 0.5,
+      "avg_margin_capped": 5.67,
+      "score": 72.83,
+      "movement": null
+    },
+    {
+      "rank": 2,
       "school_id": "owen-withee",
       "school_name": "Owen-Withee",
       "wins": 3,
@@ -18,7 +31,7 @@
       "movement": null
     },
     {
-      "rank": 2,
+      "rank": 3,
       "school_id": "marion",
       "school_name": "Marion",
       "wins": 2,
@@ -31,7 +44,7 @@
       "movement": null
     },
     {
-      "rank": 3,
+      "rank": 4,
       "school_id": "tri-county",
       "school_name": "Tri-County",
       "wins": 3,
@@ -44,7 +57,7 @@
       "movement": null
     },
     {
-      "rank": 4,
+      "rank": 5,
       "school_id": "pacelli",
       "school_name": "Pacelli",
       "wins": 3,
@@ -57,7 +70,7 @@
       "movement": null
     },
     {
-      "rank": 5,
+      "rank": 6,
       "school_id": "wild-rose",
       "school_name": "Wild Rose",
       "wins": 2,
@@ -70,7 +83,7 @@
       "movement": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "school_id": "athens",
       "school_name": "Athens",
       "wins": 1,
@@ -83,7 +96,7 @@
       "movement": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "school_id": "northland-pines",
       "school_name": "Northland Pines",
       "wins": 3,
@@ -96,7 +109,7 @@
       "movement": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 2,
@@ -109,7 +122,7 @@
       "movement": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "school_id": "thorp",
       "school_name": "Thorp",
       "wins": 2,
@@ -122,7 +135,7 @@
       "movement": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "school_id": "newman-catholic",
       "school_name": "Newman Catholic",
       "wins": 2,
@@ -135,7 +148,7 @@
       "movement": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "school_id": "rosholt",
       "school_name": "Rosholt",
       "wins": 1,
@@ -148,7 +161,7 @@
       "movement": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "school_id": "menominee-nation",
       "school_name": "Menominee Nation",
       "wins": 2,
@@ -161,7 +174,7 @@
       "movement": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "school_id": "assumption",
       "school_name": "Assumption",
       "wins": 1,
@@ -174,7 +187,7 @@
       "movement": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "school_id": "pittsville",
       "school_name": "Pittsville",
       "wins": 0,
@@ -187,7 +200,7 @@
       "movement": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "school_id": "abbotsford",
       "school_name": "Abbotsford",
       "wins": 0,
@@ -200,7 +213,7 @@
       "movement": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "school_id": "spencer",
       "school_name": "Spencer",
       "wins": 0,
@@ -213,7 +226,7 @@
       "movement": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "school_id": "chequamegon",
       "school_name": "Chequamegon",
       "wins": 0,
