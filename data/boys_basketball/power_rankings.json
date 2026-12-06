@@ -110,6 +110,19 @@
     },
     {
       "rank": 9,
+      "school_id": "thorp",
+      "school_name": "Thorp",
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.6667,
+      "sos": 0.0,
+      "avg_margin_capped": 15.67,
+      "score": 47.0,
+      "movement": null
+    },
+    {
+      "rank": 10,
       "school_id": "newman-catholic",
       "school_name": "Newman Catholic",
       "wins": 2,
@@ -122,7 +135,7 @@
       "movement": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "school_id": "rosholt",
       "school_name": "Rosholt",
       "wins": 1,
@@ -135,7 +148,7 @@
       "movement": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "school_id": "menominee-nation",
       "school_name": "Menominee Nation",
       "wins": 2,
@@ -148,7 +161,7 @@
       "movement": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "school_id": "assumption",
       "school_name": "Assumption",
       "wins": 1,
@@ -161,7 +174,7 @@
       "movement": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "school_id": "pittsville",
       "school_name": "Pittsville",
       "wins": 0,
@@ -174,33 +187,33 @@
       "movement": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "school_id": "abbotsford",
       "school_name": "Abbotsford",
       "wins": 0,
       "losses": 3,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.75,
+      "sos": 0.7222,
       "avg_margin_capped": -17.33,
-      "score": 30.08,
+      "score": 29.11,
       "movement": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "school_id": "spencer",
       "school_name": "Spencer",
       "wins": 0,
       "losses": 3,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.5,
+      "sos": 0.6667,
       "avg_margin_capped": -21.0,
-      "score": 19.5,
+      "score": 25.33,
       "movement": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "school_id": "chequamegon",
       "school_name": "Chequamegon",
       "wins": 0,
