@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-06T15:55:37.872421-06:00",
+  "generated_at": "2026-12-06T21:26:14.322207-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -162,19 +162,6 @@
     },
     {
       "rank": 13,
-      "school_id": "rib-lake",
-      "school_name": "Rib Lake",
-      "wins": 3,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.6,
-      "sos": 0.6667,
-      "avg_margin_capped": 6.0,
-      "score": 62.83,
-      "movement": null
-    },
-    {
-      "rank": 14,
       "school_id": "wild-rose",
       "school_name": "Wild Rose",
       "wins": 3,
@@ -187,7 +174,7 @@
       "movement": null
     },
     {
-      "rank": 15,
+      "rank": 14,
       "school_id": "marshfield",
       "school_name": "Marshfield",
       "wins": 2,
@@ -200,7 +187,7 @@
       "movement": null
     },
     {
-      "rank": 16,
+      "rank": 15,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 2,
@@ -213,7 +200,7 @@
       "movement": null
     },
     {
-      "rank": 17,
+      "rank": 16,
       "school_id": "antigo",
       "school_name": "Antigo",
       "wins": 2,
@@ -226,7 +213,7 @@
       "movement": null
     },
     {
-      "rank": 18,
+      "rank": 17,
       "school_id": "hurley",
       "school_name": "Hurley",
       "wins": 1,
@@ -236,6 +223,19 @@
       "sos": 1.0,
       "avg_margin_capped": -6.67,
       "score": 57.5,
+      "movement": null
+    },
+    {
+      "rank": 18,
+      "school_id": "rib-lake",
+      "school_name": "Rib Lake",
+      "wins": 3,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.6,
+      "sos": 0.5,
+      "avg_margin_capped": 6.0,
+      "score": 57.0,
       "movement": null
     },
     {
@@ -591,6 +591,19 @@
     },
     {
       "rank": 46,
+      "school_id": "flambeau",
+      "school_name": "Flambeau",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.6,
+      "avg_margin_capped": -22.33,
+      "score": 22.33,
+      "movement": null
+    },
+    {
+      "rank": 47,
       "school_id": "merrill",
       "school_name": "Merrill",
       "wins": 0,
@@ -603,7 +616,7 @@
       "movement": null
     },
     {
-      "rank": 47,
+      "rank": 48,
       "school_id": "tomahawk",
       "school_name": "Tomahawk",
       "wins": 0,
@@ -616,7 +629,7 @@
       "movement": null
     },
     {
-      "rank": 48,
+      "rank": 49,
       "school_id": "alma-center-lincoln",
       "school_name": "Alma Center Lincoln",
       "wins": 0,
@@ -629,7 +642,7 @@
       "movement": null
     },
     {
-      "rank": 49,
+      "rank": 50,
       "school_id": "thorp",
       "school_name": "Thorp",
       "wins": 0,
@@ -642,7 +655,7 @@
       "movement": null
     },
     {
-      "rank": 50,
+      "rank": 51,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 0,
