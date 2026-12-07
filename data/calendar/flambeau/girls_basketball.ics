@@ -11,6 +11,21 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
+UID:girls_basketball-2026-11-20-flambeau-at-cumberland@sports.wausaupilotan
+ dreview.com
+DTSTAMP:20260801T000000Z
+DTSTART:20261121T010000Z
+DTEND:20261121T023000Z
+SUMMARY:L 34-54 · Flambeau at Cumberland · Girls Basketball
+LOCATION:Cumberland
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_basketball/game/girls_basketball-2026-11-20-flambeau-at-cumberl
+ and\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
+ asketball-2026-11-20-flambeau-at-cumberland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:girls_basketball-2026-11-30-flambeau-at-rib-lake@sports.wausaupilotandr
  eview.com
 DTSTAMP:20260801T000000Z
@@ -76,23 +91,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_basketball-2026-12-11-flambeau-at-cornell@sports.wausaupilotandre
- view.com
-DTSTAMP:20260801T000000Z
-DTSTART:20261211T234500Z
-DTEND:20261212T011500Z
-SUMMARY:Flambeau at Cornell · Girls Basketball
-LOCATION:Cornell High School\, Cornell
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2026-12-11-flambeau-at-cornell
- \nTimes come from WIAA school schedules and can change\; this calendar upd
- ates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2026-12-11-flambeau-at-cornell
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:girls_basketball-2026-12-15-birchwood-winter-at-flambeau@sports.wausaup
  ilotandreview.com
 DTSTAMP:20260801T000000Z
@@ -129,6 +127,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:girls_basketball-2026-12-22-siren-at-flambeau@sports.wausaupilotandrevi
+ ew.com
+DTSTAMP:20260801T000000Z
+DTSTART:20261222T234500Z
+DTEND:20261223T011500Z
+SUMMARY:Flambeau vs Siren · Girls Basketball
+LOCATION:Flambeau High School\, Tony
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_basketball/game/girls_basketball-2026-12-22-siren-at-flambeau\n
+ Times come from WIAA school schedules and can change\; this calendar updat
+ es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
+ asketball-2026-12-22-siren-at-flambeau
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:girls_basketball-2026-12-29-ladysmith-at-flambeau@sports.wausaupilotand
  review.com
 DTSTAMP:20260801T000000Z
@@ -147,19 +162,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_basketball-2027-01-05-flambeau-at-bruce-2@sports.wausaupilotandre
- view.com
+UID:girls_basketball-2027-01-05-flambeau-at-bruce@sports.wausaupilotandrevi
+ ew.com
 DTSTAMP:20260801T000000Z
 DTSTART:20270106T011500Z
 DTEND:20270106T024500Z
 SUMMARY:Flambeau at Bruce · Girls Basketball
 LOCATION:Bruce High School\, Bruce
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2027-01-05-flambeau-at-bruce-2
- \nTimes come from WIAA school schedules and can change\; this calendar upd
- ates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/girls_basketball/game/girls_basketball-2027-01-05-flambeau-at-bruce\n
+ Times come from WIAA school schedules and can change\; this calendar updat
+ es when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2027-01-05-flambeau-at-bruce-2
+ asketball-2027-01-05-flambeau-at-bruce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -203,8 +218,8 @@ BEGIN:VEVENT
 UID:girls_basketball-2027-01-15-flambeau-at-new-auburn@sports.wausaupilotan
  dreview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270116T010000Z
-DTEND:20270116T023000Z
+DTSTART:20270115T234500Z
+DTEND:20270116T011500Z
 SUMMARY:Flambeau at New Auburn · Girls Basketball
 LOCATION:New Auburn
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
@@ -236,19 +251,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_basketball-2027-01-26-cornell-at-flambeau@sports.wausaupilotandre
- view.com
+UID:girls_basketball-2027-01-22-owen-withee-at-flambeau@sports.wausaupilota
+ ndreview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270126T234500Z
-DTEND:20270127T011500Z
-SUMMARY:Flambeau vs Cornell · Girls Basketball
+DTSTART:20270123T011500Z
+DTEND:20270123T024500Z
+SUMMARY:Flambeau vs Owen-Withee · Girls Basketball
 LOCATION:Flambeau High School\, Tony
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2027-01-26-cornell-at-flambeau
- \nTimes come from WIAA school schedules and can change\; this calendar upd
- ates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ om/#/girls_basketball/game/girls_basketball-2027-01-22-owen-withee-at-flam
+ beau\nTimes come from WIAA school schedules and can change\; this calendar
+  updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Re
+ view
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2027-01-26-cornell-at-flambeau
+ asketball-2027-01-22-owen-withee-at-flambeau
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:girls_basketball-2027-01-23-south-shore-at-flambeau@sports.wausaupilota
+ ndreview.com
+DTSTAMP:20260801T000000Z
+DTSTART:20270123T193000Z
+DTEND:20270123T210000Z
+SUMMARY:Flambeau vs South Shore · Girls Basketball
+LOCATION:Flambeau High School\, Tony
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_basketball/game/girls_basketball-2027-01-23-south-shore-at-flam
+ beau\nTimes come from WIAA school schedules and can change\; this calendar
+  updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Re
+ view
+URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
+ asketball-2027-01-23-south-shore-at-flambeau
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -306,20 +340,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_basketball-2027-02-08-prentice-at-flambeau@sports.wausaupilotandr
- eview.com
+UID:girls_basketball-2027-02-09-flambeau-at-glenwood-city@sports.wausaupilo
+ tandreview.com
 DTSTAMP:20260801T000000Z
-DTSTART:20270209T010000Z
-DTEND:20270209T023000Z
-SUMMARY:Flambeau vs Prentice · Girls Basketball
-LOCATION:Flambeau High School\, Tony
+DTSTART:20270210T010000Z
+DTEND:20270210T023000Z
+SUMMARY:Flambeau at Glenwood City · Girls Basketball
+LOCATION:Glenwood City High School
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2027-02-08-prentice-at-flambea
- u\nTimes come from WIAA school schedules and can change\; this calendar up
- dates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Revie
- w
+ om/#/girls_basketball/game/girls_basketball-2027-02-09-flambeau-at-glenwoo
+ d-city\nTimes come from WIAA school schedules and can change\; this calend
+ ar updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & 
+ Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2027-02-08-prentice-at-flambeau
+ asketball-2027-02-09-flambeau-at-glenwood-city
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -338,24 +372,6 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  lot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
  asketball-2027-02-15-lac-courte-oreilles-at-flambeau
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:girls_basketball-2027-02-16-south-shore-at-flambeau@sports.wausaupilota
- ndreview.com
-DTSTAMP:20260801T000000Z
-DTSTART:20270216T234500Z
-DTEND:20270217T011500Z
-SUMMARY:Flambeau vs South Shore · Girls Basketball
-LOCATION:Flambeau High School\, Tony
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2027-02-16-south-shore-at-flam
- beau\nTimes come from WIAA school schedules and can change\; this calendar
-  updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Re
- view
-URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2027-02-16-south-shore-at-flambeau
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
