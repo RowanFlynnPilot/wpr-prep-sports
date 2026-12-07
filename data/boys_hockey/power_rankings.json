@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-06T21:28:28.053097-06:00",
+  "generated_at": "2026-12-07T09:13:18.786201-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -15,7 +15,7 @@
       "sos": 0.6667,
       "avg_margin_capped": 2.67,
       "score": 82.5,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "sos": 1.0,
       "avg_margin_capped": 1.0,
       "score": 76.67,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 3,
@@ -41,7 +41,7 @@
       "sos": 0.0,
       "avg_margin_capped": 4.0,
       "score": 62.5,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 4,
@@ -54,7 +54,7 @@
       "sos": 0.0,
       "avg_margin_capped": 3.5,
       "score": 61.25,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 5,
@@ -67,7 +67,7 @@
       "sos": 0.0,
       "avg_margin_capped": 3.5,
       "score": 61.25,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 6,
@@ -80,7 +80,7 @@
       "sos": 0.5,
       "avg_margin_capped": -0.4,
       "score": 53.0,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 7,
@@ -93,7 +93,7 @@
       "sos": 0.5,
       "avg_margin_capped": -1.67,
       "score": 39.17,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 8,
@@ -106,7 +106,7 @@
       "sos": 1.0,
       "avg_margin_capped": -3.33,
       "score": 39.17,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 9,
@@ -119,7 +119,7 @@
       "sos": 0.5,
       "avg_margin_capped": -2.0,
       "score": 38.33,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 10,
@@ -132,7 +132,7 @@
       "sos": 1.0,
       "avg_margin_capped": -5.0,
       "score": 35.0,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 11,
@@ -145,7 +145,7 @@
       "sos": 0.5,
       "avg_margin_capped": -4.75,
       "score": 18.12,
-      "movement": null
+      "movement": 0
     }
   ]
 }
