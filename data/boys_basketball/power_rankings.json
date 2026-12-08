@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-07T22:21:13.762290-06:00",
+  "generated_at": "2026-12-08T10:38:20.504202-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -45,32 +45,19 @@
     },
     {
       "rank": 4,
-      "school_id": "marion",
-      "school_name": "Marion",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.6667,
-      "sos": 0.75,
-      "avg_margin_capped": 0.0,
-      "score": 65.42,
-      "movement": -1
-    },
-    {
-      "rank": 5,
       "school_id": "tri-county",
       "school_name": "Tri-County",
       "wins": 3,
       "losses": 1,
       "ties": 0,
       "win_pct": 0.75,
-      "sos": 0.5556,
+      "sos": 0.5,
       "avg_margin_capped": 6.5,
-      "score": 65.19,
-      "movement": -1
+      "score": 63.25,
+      "movement": 0
     },
     {
-      "rank": 6,
+      "rank": 5,
       "school_id": "bowler",
       "school_name": "Bowler",
       "wins": 2,
@@ -81,6 +68,19 @@
       "avg_margin_capped": 12.0,
       "score": 62.67,
       "movement": null
+    },
+    {
+      "rank": 6,
+      "school_id": "wausau-west",
+      "school_name": "Wausau West",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.75,
+      "avg_margin_capped": 4.75,
+      "score": 61.12,
+      "movement": 3
     },
     {
       "rank": 7,
@@ -110,19 +110,6 @@
     },
     {
       "rank": 9,
-      "school_id": "wausau-west",
-      "school_name": "Wausau West",
-      "wins": 2,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.7,
-      "avg_margin_capped": 4.75,
-      "score": 59.38,
-      "movement": 0
-    },
-    {
-      "rank": 10,
       "school_id": "wild-rose",
       "school_name": "Wild Rose",
       "wins": 2,
@@ -132,10 +119,10 @@
       "sos": 0.625,
       "avg_margin_capped": -4.67,
       "score": 58.71,
-      "movement": -4
+      "movement": -3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "school_id": "edgar",
       "school_name": "Edgar",
       "wins": 1,
@@ -148,6 +135,19 @@
       "movement": null
     },
     {
+      "rank": 11,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.75,
+      "avg_margin_capped": -1.5,
+      "score": 58.0,
+      "movement": -8
+    },
+    {
       "rank": 12,
       "school_id": "northland-pines",
       "school_name": "Northland Pines",
@@ -155,9 +155,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.6,
-      "sos": 0.4,
+      "sos": 0.5,
       "avg_margin_capped": 6.6,
-      "score": 53.8,
+      "score": 57.3,
       "movement": -4
     },
     {
@@ -203,30 +203,17 @@
       "rank": 16,
       "school_id": "menominee-nation",
       "school_name": "Menominee Nation",
-      "wins": 2,
+      "wins": 3,
       "losses": 3,
       "ties": 0,
-      "win_pct": 0.4,
-      "sos": 0.55,
-      "avg_margin_capped": -8.4,
-      "score": 43.55,
+      "win_pct": 0.5,
+      "sos": 0.3667,
+      "avg_margin_capped": -3.0,
+      "score": 43.83,
       "movement": -3
     },
     {
       "rank": 17,
-      "school_id": "weyauwega-fremont",
-      "school_name": "Weyauwega-Fremont",
-      "wins": 1,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.5,
-      "avg_margin_capped": -0.33,
-      "score": 43.17,
-      "movement": null
-    },
-    {
-      "rank": 18,
       "school_id": "assumption",
       "school_name": "Assumption",
       "wins": 1,
@@ -236,10 +223,10 @@
       "sos": 0.375,
       "avg_margin_capped": 4.67,
       "score": 41.29,
-      "movement": -4
+      "movement": -3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "school_id": "pittsville",
       "school_name": "Pittsville",
       "wins": 0,
@@ -249,10 +236,10 @@
       "sos": 1.0,
       "avg_margin_capped": -24.0,
       "score": 35.5,
-      "movement": -4
+      "movement": -3
     },
     {
-      "rank": 20,
+      "rank": 19,
       "school_id": "abbotsford",
       "school_name": "Abbotsford",
       "wins": 0,
@@ -262,7 +249,20 @@
       "sos": 0.7222,
       "avg_margin_capped": -17.33,
       "score": 29.11,
-      "movement": -4
+      "movement": -3
+    },
+    {
+      "rank": 20,
+      "school_id": "weyauwega-fremont",
+      "school_name": "Weyauwega-Fremont",
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.3333,
+      "sos": 0.0,
+      "avg_margin_capped": -0.33,
+      "score": 25.67,
+      "movement": null
     },
     {
       "rank": 21,
@@ -279,6 +279,19 @@
     },
     {
       "rank": 22,
+      "school_id": "wittenberg-birnamwood",
+      "school_name": "Wittenberg-Birnamwood",
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.6111,
+      "avg_margin_capped": -24.33,
+      "score": 21.72,
+      "movement": null
+    },
+    {
+      "rank": 23,
       "school_id": "chequamegon",
       "school_name": "Chequamegon",
       "wins": 0,
@@ -288,7 +301,7 @@
       "sos": 0.3333,
       "avg_margin_capped": -25.0,
       "score": 11.67,
-      "movement": -4
+      "movement": -5
     }
   ]
 }

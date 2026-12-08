@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-07T22:23:34.577551-06:00",
+  "generated_at": "2026-12-08T10:40:42.822235-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -292,6 +292,19 @@
     },
     {
       "rank": 23,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 4,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.8,
+      "sos": 0.0,
+      "avg_margin_capped": 16.2,
+      "score": 52.6,
+      "movement": 5
+    },
+    {
+      "rank": 24,
       "school_id": "pittsville",
       "school_name": "Pittsville",
       "wins": 3,
@@ -301,10 +314,10 @@
       "sos": 0.6233,
       "avg_margin_capped": -6.0,
       "score": 51.32,
-      "movement": 0
+      "movement": -1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "school_id": "amherst",
       "school_name": "Amherst",
       "wins": 2,
@@ -314,10 +327,10 @@
       "sos": 0.2,
       "avg_margin_capped": 8.33,
       "score": 50.33,
-      "movement": 2
+      "movement": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 3,
@@ -327,10 +340,10 @@
       "sos": 0.31,
       "avg_margin_capped": 5.0,
       "score": 49.85,
-      "movement": -1
+      "movement": -2
     },
     {
-      "rank": 26,
+      "rank": 27,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 2,
@@ -340,20 +353,7 @@
       "sos": 0.5,
       "avg_margin_capped": -0.75,
       "score": 49.62,
-      "movement": 1
-    },
-    {
-      "rank": 27,
-      "school_id": "marion",
-      "school_name": "Marion",
-      "wins": 3,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.75,
-      "sos": 0.0,
-      "avg_margin_capped": 14.0,
-      "score": 49.5,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 28,
@@ -584,9 +584,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.7083,
+      "sos": 0.7333,
       "avg_margin_capped": -25.0,
-      "score": 24.79,
+      "score": 25.67,
       "movement": -1
     },
     {
@@ -617,19 +617,6 @@
     },
     {
       "rank": 48,
-      "school_id": "alma-center-lincoln",
-      "school_name": "Alma Center Lincoln",
-      "wins": 0,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.5,
-      "avg_margin_capped": -14.25,
-      "score": 22.87,
-      "movement": 1
-    },
-    {
-      "rank": 49,
       "school_id": "merrill",
       "school_name": "Merrill",
       "wins": 0,
@@ -639,7 +626,20 @@
       "sos": 0.625,
       "avg_margin_capped": -24.25,
       "score": 22.25,
-      "movement": -2
+      "movement": -1
+    },
+    {
+      "rank": 49,
+      "school_id": "alma-center-lincoln",
+      "school_name": "Alma Center Lincoln",
+      "wins": 0,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.5,
+      "avg_margin_capped": -16.4,
+      "score": 21.8,
+      "movement": 0
     },
     {
       "rank": 50,
