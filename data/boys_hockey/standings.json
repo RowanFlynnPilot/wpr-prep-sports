@@ -6,6 +6,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "wausau-west",
+        "name": "Wausau West",
+        "conference_wins": 3,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 12,
+        "points_against": 4
+      },
+      {
         "school_id": "spash",
         "name": "SPASH",
         "conference_wins": 1,
@@ -16,18 +28,6 @@
         "overall_ties": 0,
         "points_for": 22,
         "points_against": 5
-      },
-      {
-        "school_id": "wausau-west",
-        "name": "Wausau West",
-        "conference_wins": 1,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 4,
-        "points_against": 0
       },
       {
         "school_id": "marshfield",

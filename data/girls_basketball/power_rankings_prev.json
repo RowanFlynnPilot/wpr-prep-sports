@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-06T21:26:14.322207-06:00",
+  "generated_at": "2026-12-07T09:11:00.385390-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -171,7 +171,7 @@
       "sos": 0.125,
       "avg_margin_capped": 9.33,
       "score": 61.54,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 14,
@@ -184,7 +184,7 @@
       "sos": 1.0,
       "avg_margin_capped": -5.4,
       "score": 60.8,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 15,
@@ -197,7 +197,7 @@
       "sos": 0.4833,
       "avg_margin_capped": 7.0,
       "score": 59.58,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 16,
@@ -210,7 +210,7 @@
       "sos": 0.5,
       "avg_margin_capped": 4.67,
       "score": 59.0,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 17,
@@ -223,7 +223,7 @@
       "sos": 1.0,
       "avg_margin_capped": -6.67,
       "score": 57.5,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 18,
@@ -236,7 +236,7 @@
       "sos": 0.5,
       "avg_margin_capped": 6.0,
       "score": 57.0,
-      "movement": -5
+      "movement": 0
     },
     {
       "rank": 19,
@@ -600,7 +600,7 @@
       "sos": 0.6,
       "avg_margin_capped": -22.33,
       "score": 22.33,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 47,
@@ -613,7 +613,7 @@
       "sos": 0.625,
       "avg_margin_capped": -24.25,
       "score": 22.25,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 48,
@@ -626,7 +626,7 @@
       "sos": 0.5833,
       "avg_margin_capped": -22.33,
       "score": 21.75,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 49,
@@ -639,7 +639,7 @@
       "sos": 0.5,
       "avg_margin_capped": -16.67,
       "score": 21.67,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 50,
@@ -652,7 +652,7 @@
       "sos": 0.25,
       "avg_margin_capped": -20.25,
       "score": 11.12,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 51,
@@ -665,7 +665,7 @@
       "sos": 0.25,
       "avg_margin_capped": -25.0,
       "score": 8.75,
-      "movement": -1
+      "movement": 0
     }
   ]
 }

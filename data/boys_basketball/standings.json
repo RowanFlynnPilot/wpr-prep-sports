@@ -86,6 +86,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "prentice",
+        "name": "Prentice",
+        "conference_wins": 2,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 195,
+        "points_against": 158
+      },
+      {
         "school_id": "marathon",
         "name": "Marathon",
         "conference_wins": 1,
@@ -122,28 +134,16 @@
         "points_against": 66
       },
       {
-        "school_id": "prentice",
-        "name": "Prentice",
-        "conference_wins": 1,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 142,
-        "points_against": 115
-      },
-      {
         "school_id": "athens",
         "name": "Athens",
         "conference_wins": 1,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 2,
+        "overall_wins": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 132,
-        "points_against": 162
+        "points_for": 240,
+        "points_against": 275
       },
       {
         "school_id": "auburndale",
@@ -200,10 +200,10 @@
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 1,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 104,
-        "points_against": 109
+        "points_for": 158,
+        "points_against": 171
       },
       {
         "school_id": "abbotsford",
@@ -274,6 +274,18 @@
         "points_against": 148
       },
       {
+        "school_id": "neillsville",
+        "name": "Neillsville",
+        "conference_wins": 0,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 93,
+        "points_against": 125
+      },
+      {
         "school_id": "greenwood",
         "name": "Greenwood",
         "conference_wins": 0,
@@ -316,10 +328,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 0,
-        "points_against": 0
+        "points_for": 51,
+        "points_against": 62
       },
       {
         "school_id": "loyal",
@@ -332,18 +344,6 @@
         "overall_ties": 0,
         "points_for": 36,
         "points_against": 51
-      },
-      {
-        "school_id": "neillsville",
-        "name": "Neillsville",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 31,
-        "points_against": 71
       }
     ]
   },
