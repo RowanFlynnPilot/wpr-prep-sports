@@ -128,10 +128,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 2,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 92,
-        "points_against": 66
+        "points_for": 134,
+        "points_against": 117
       },
       {
         "school_id": "athens",
@@ -414,6 +414,18 @@
         "points_against": 50
       },
       {
+        "school_id": "lakeland",
+        "name": "Lakeland",
+        "conference_wins": 0,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 132,
+        "points_against": 136
+      },
+      {
         "school_id": "tomahawk",
         "name": "Tomahawk",
         "conference_wins": 0,
@@ -436,18 +448,6 @@
         "overall_ties": 0,
         "points_for": 40,
         "points_against": 68
-      },
-      {
-        "school_id": "lakeland",
-        "name": "Lakeland",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 0,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 81,
-        "points_against": 94
       }
     ]
   }

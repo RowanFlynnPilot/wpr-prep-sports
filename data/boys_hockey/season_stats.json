@@ -1728,39 +1728,12 @@
     "school_id": "spash",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Jeran Bolton",
-    "player_year": "SR",
-    "position": "F",
-    "jersey": "5",
-    "stats": {
-      "GP": "4",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Benny Abbott",
     "player_year": "SR",
     "position": "F",
     "jersey": "15",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1787,7 +1760,7 @@
     "position": "D",
     "jersey": "21",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1841,7 +1814,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1868,7 +1841,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1895,7 +1868,7 @@
     "position": "F",
     "jersey": "2",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1922,7 +1895,7 @@
     "position": "F",
     "jersey": "25",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1949,7 +1922,7 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1959,12 +1932,12 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "4",
+      "PIM": "8",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -1976,7 +1949,7 @@
     "position": "D",
     "jersey": "18",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1991,34 +1964,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Jaxon Hopfensperger",
-    "player_year": "SO",
-    "position": "D",
-    "jersey": "11",
-    "stats": {
-      "GP": "4",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -2030,7 +1976,7 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -2045,7 +1991,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -2057,7 +2003,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -2072,7 +2018,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -2084,7 +2030,7 @@
     "position": "F",
     "jersey": "6",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "2",
       "PTS": "2",
@@ -2099,7 +2045,61 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.40"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Jaxon Hopfensperger",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "11",
+    "stats": {
+      "GP": "5",
+      "G": "0",
+      "A": "2",
+      "PTS": "2",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.40"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Jeran Bolton",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "5",
+    "stats": {
+      "GP": "5",
+      "G": "3",
+      "A": "0",
+      "PTS": "3",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "0.60"
     }
   },
   {
@@ -2111,10 +2111,10 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "1",
-      "A": "1",
-      "PTS": "2",
+      "A": "2",
+      "PTS": "3",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -2126,7 +2126,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.60"
     }
   },
   {
@@ -2138,11 +2138,11 @@
     "position": "F",
     "jersey": "4",
     "stats": {
-      "GP": "4",
-      "G": "2",
+      "GP": "5",
+      "G": "3",
       "A": "1",
-      "PTS": "3",
-      "SOG": "2",
+      "PTS": "4",
+      "SOG": "3",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -2151,9 +2151,9 @@
       "PEN": "2",
       "PIM": "4",
       "+ / -": "0",
-      "GW": "1",
+      "GW": "2",
       "FG": "1",
-      "AVG PTS": "0.75"
+      "AVG PTS": "0.80"
     }
   },
   {
@@ -2165,7 +2165,7 @@
     "position": "D",
     "jersey": "10",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "3",
       "A": "3",
       "PTS": "6",
@@ -2180,7 +2180,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "1.50"
+      "AVG PTS": "1.20"
     }
   },
   {
@@ -2192,7 +2192,7 @@
     "position": "D",
     "jersey": "19",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "2",
       "A": "4",
       "PTS": "6",
@@ -2207,61 +2207,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "1.50"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Beau Schroeder",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "13",
-    "stats": {
-      "GP": "4",
-      "G": "4",
-      "A": "3",
-      "PTS": "7",
-      "SOG": "4",
-      "SOG %": "100.0",
-      "PPG": "2",
-      "PPA": "3",
-      "SH": "1",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "1.75"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Fletcher Schroeder",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "17",
-    "stats": {
-      "GP": "4",
-      "G": "2",
-      "A": "6",
-      "PTS": "8",
-      "SOG": "2",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "2",
-      "SH": "0",
-      "SHA": "1",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "1",
-      "FG": "1",
-      "AVG PTS": "2.00"
+      "AVG PTS": "1.20"
     }
   },
   {
@@ -2273,7 +2219,7 @@
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "4",
       "A": "5",
       "PTS": "9",
@@ -2288,7 +2234,61 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "2.25"
+      "AVG PTS": "1.80"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Beau Schroeder",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "13",
+    "stats": {
+      "GP": "5",
+      "G": "5",
+      "A": "4",
+      "PTS": "9",
+      "SOG": "5",
+      "SOG %": "100.0",
+      "PPG": "2",
+      "PPA": "3",
+      "SH": "1",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.80"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Fletcher Schroeder",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "17",
+    "stats": {
+      "GP": "5",
+      "G": "2",
+      "A": "7",
+      "PTS": "9",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "1",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "1.80"
     }
   },
   {
@@ -2300,7 +2300,7 @@
     "position": "G",
     "jersey": "31",
     "stats": {
-      "GP": "2",
+      "GP": "3",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -2322,16 +2322,16 @@
     "position": "G",
     "jersey": "33",
     "stats": {
-      "GP": "4",
-      "MIN": "204:00",
-      "W": "4",
+      "GP": "5",
+      "MIN": "255:00",
+      "W": "5",
       "L": "0",
       "T": "0",
-      "SOG": "86",
-      "GA": "5",
-      "SV": "81",
-      "GAA": "1.25",
-      "SV %": ".942",
+      "SOG": "89",
+      "GA": "6",
+      "SV": "83",
+      "GAA": "1.20",
+      "SV %": ".933",
       "SO": "1"
     }
   },
@@ -2955,34 +2955,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "3",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "mosinee",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Logan Hauke",
-    "player_year": "SO",
-    "position": "D",
-    "jersey": "7",
-    "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3009,7 +2982,7 @@
     "position": "F",
     "jersey": "23",
     "stats": {
-      "GP": "2",
+      "GP": "3",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3036,34 +3009,7 @@
     "position": "D",
     "jersey": "30",
     "stats": {
-      "GP": "3",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "mosinee",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Chase Seidler",
-    "player_year": "FR",
-    "position": "F",
-    "jersey": "16",
-    "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3090,7 +3036,7 @@
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3102,6 +3048,60 @@
       "SHA": "0",
       "PEN": "0",
       "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Nicklas Jacobson",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "44",
+    "stats": {
+      "GP": "1",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Korbin Rheinschmidt",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "59",
+    "stats": {
+      "GP": "1",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -3117,7 +3117,7 @@
     "position": "F",
     "jersey": "51",
     "stats": {
-      "GP": "2",
+      "GP": "3",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3139,39 +3139,12 @@
     "school_id": "mosinee",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Noah Zebro",
-    "player_year": "SR",
-    "position": "F",
-    "jersey": "19",
-    "stats": {
-      "GP": "3",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "mosinee",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Bentley Vehlow",
     "player_year": "JR",
     "position": "F",
     "jersey": "27",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -3186,19 +3159,19 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.25"
     }
   },
   {
     "school_id": "mosinee",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Evan Gwidt",
+    "player_name": "Logan Hauke",
     "player_year": "SO",
     "position": "D",
-    "jersey": "3",
+    "jersey": "7",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -3208,12 +3181,12 @@
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "1",
+      "PIM": "2",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.25"
     }
   },
   {
@@ -3225,7 +3198,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -3240,61 +3213,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "mosinee",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Holden Stankowski",
-    "player_year": "SO",
-    "position": "F",
-    "jersey": "18",
-    "stats": {
-      "GP": "3",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "mosinee",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Marcus Vehlow",
-    "player_year": "FR",
-    "position": "F",
-    "jersey": "71",
-    "stats": {
-      "GP": "3",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.25"
     }
   },
   {
@@ -3306,7 +3225,7 @@
     "position": "D",
     "jersey": "4",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3321,7 +3240,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.67"
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Evan Gwidt",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "3",
+    "stats": {
+      "GP": "4",
+      "G": "0",
+      "A": "2",
+      "PTS": "2",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -3333,7 +3279,7 @@
     "position": "D",
     "jersey": "34",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "G": "0",
       "A": "2",
       "PTS": "2",
@@ -3348,7 +3294,115 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "2.00"
+      "AVG PTS": "1.00"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Chase Seidler",
+    "player_year": "FR",
+    "position": "F",
+    "jersey": "16",
+    "stats": {
+      "GP": "4",
+      "G": "1",
+      "A": "1",
+      "PTS": "2",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Holden Stankowski",
+    "player_year": "SO",
+    "position": "F",
+    "jersey": "18",
+    "stats": {
+      "GP": "4",
+      "G": "0",
+      "A": "2",
+      "PTS": "2",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Noah Zebro",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "19",
+    "stats": {
+      "GP": "4",
+      "G": "2",
+      "A": "2",
+      "PTS": "4",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.00"
+    }
+  },
+  {
+    "school_id": "mosinee",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Marcus Vehlow",
+    "player_year": "FR",
+    "position": "F",
+    "jersey": "71",
+    "stats": {
+      "GP": "4",
+      "G": "3",
+      "A": "2",
+      "PTS": "5",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.25"
     }
   },
   {
@@ -3360,13 +3414,13 @@
     "position": "F",
     "jersey": "11",
     "stats": {
-      "GP": "3",
-      "G": "2",
+      "GP": "4",
+      "G": "6",
       "A": "1",
-      "PTS": "3",
-      "SOG": "2",
+      "PTS": "7",
+      "SOG": "6",
       "SOG %": "100.0",
-      "PPG": "0",
+      "PPG": "1",
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
@@ -3375,7 +3429,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "1.00"
+      "AVG PTS": "1.75"
     }
   },
   {
@@ -3387,10 +3441,10 @@
     "position": "F",
     "jersey": "15",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "4",
-      "A": "0",
-      "PTS": "4",
+      "A": "3",
+      "PTS": "7",
       "SOG": "4",
       "SOG %": "100.0",
       "PPG": "2",
@@ -3402,7 +3456,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "1.33"
+      "AVG PTS": "1.75"
     }
   },
   {
@@ -3414,16 +3468,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "MIN": "51:00",
       "W": "1",
       "L": "0",
       "T": "0",
-      "SOG": "17",
-      "GA": "4",
-      "SV": "13",
-      "GAA": "4.00",
-      "SV %": ".765",
+      "SOG": "41",
+      "GA": "7",
+      "SV": "34",
+      "GAA": "7.00",
+      "SV %": ".829",
       "SO": "0"
     }
   },
@@ -3436,7 +3490,7 @@
     "position": "G",
     "jersey": "60",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "MIN": "110:00",
       "W": "0",
       "L": "1",
@@ -4420,7 +4474,7 @@
     "position": "F",
     "jersey": "6",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -4447,7 +4501,7 @@
     "position": "D",
     "jersey": "20",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -4457,8 +4511,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "2",
+      "PIM": "4",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -4474,7 +4528,7 @@
     "position": "F|D",
     "jersey": "17",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -4501,7 +4555,7 @@
     "position": "F",
     "jersey": "11",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -4516,7 +4570,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.17"
     }
   },
   {
@@ -4577,39 +4631,12 @@
     "school_id": "medford",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Easton Mosentine",
-    "player_year": "JR",
-    "position": "D",
-    "jersey": "7",
-    "stats": {
-      "GP": "5",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.40"
-    }
-  },
-  {
-    "school_id": "medford",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Max Losiewicz",
     "player_year": "SO",
     "position": "F",
     "jersey": "12",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -4624,7 +4651,34 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.33"
+    }
+  },
+  {
+    "school_id": "medford",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Easton Mosentine",
+    "player_year": "JR",
+    "position": "D",
+    "jersey": "7",
+    "stats": {
+      "GP": "6",
+      "G": "1",
+      "A": "2",
+      "PTS": "3",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "5",
+      "PIM": "10",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -4636,7 +4690,7 @@
     "position": "D",
     "jersey": "23",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "2",
       "A": "1",
       "PTS": "3",
@@ -4651,34 +4705,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.60"
-    }
-  },
-  {
-    "school_id": "medford",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Jacob Doyle",
-    "player_year": "SR",
-    "position": "D",
-    "jersey": "8",
-    "stats": {
-      "GP": "5",
-      "G": "0",
-      "A": "4",
-      "PTS": "4",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "2",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.80"
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -4690,7 +4717,7 @@
     "position": "F",
     "jersey": "28",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "3",
       "PTS": "4",
@@ -4705,7 +4732,61 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.80"
+      "AVG PTS": "0.67"
+    }
+  },
+  {
+    "school_id": "medford",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Jacob Doyle",
+    "player_year": "SR",
+    "position": "D",
+    "jersey": "8",
+    "stats": {
+      "GP": "6",
+      "G": "0",
+      "A": "5",
+      "PTS": "5",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.83"
+    }
+  },
+  {
+    "school_id": "medford",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Wyatt Crass",
+    "player_year": "FR",
+    "position": "F",
+    "jersey": "13",
+    "stats": {
+      "GP": "6",
+      "G": "1",
+      "A": "4",
+      "PTS": "5",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.83"
     }
   },
   {
@@ -4717,11 +4798,11 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "2",
-      "G": "4",
+      "GP": "3",
+      "G": "6",
       "A": "0",
-      "PTS": "4",
-      "SOG": "4",
+      "PTS": "6",
+      "SOG": "6",
       "SOG %": "100.0",
       "PPG": "2",
       "PPA": "0",
@@ -4739,54 +4820,27 @@
     "school_id": "medford",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Wyatt Crass",
-    "player_year": "FR",
-    "position": "F",
-    "jersey": "13",
-    "stats": {
-      "GP": "5",
-      "G": "1",
-      "A": "3",
-      "PTS": "4",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.80"
-    }
-  },
-  {
-    "school_id": "medford",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Grady Crass",
     "player_year": "JR",
     "position": "F",
     "jersey": "2",
     "stats": {
-      "GP": "5",
-      "G": "2",
-      "A": "6",
-      "PTS": "8",
-      "SOG": "2",
+      "GP": "6",
+      "G": "3",
+      "A": "7",
+      "PTS": "10",
+      "SOG": "3",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "3",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "1.60"
+      "AVG PTS": "1.67"
     }
   },
   {
@@ -4798,16 +4852,16 @@
     "position": "G",
     "jersey": "29",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "MIN": "255:00",
       "W": "1",
       "L": "4",
       "T": "0",
-      "SOG": "206",
-      "GA": "34",
-      "SV": "172",
-      "GAA": "6.80",
-      "SV %": ".835",
+      "SOG": "245",
+      "GA": "43",
+      "SV": "202",
+      "GAA": "8.60",
+      "SV %": ".824",
       "SO": "0"
     }
   },

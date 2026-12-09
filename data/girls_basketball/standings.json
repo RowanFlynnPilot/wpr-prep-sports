@@ -42,6 +42,18 @@
         "points_against": 241
       },
       {
+        "school_id": "dc-everest",
+        "name": "D.C. Everest",
+        "conference_wins": 1,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 3,
+        "overall_ties": 0,
+        "points_for": 207,
+        "points_against": 225
+      },
+      {
         "school_id": "wausau-west",
         "name": "Wausau West",
         "conference_wins": 0,
@@ -52,18 +64,6 @@
         "overall_ties": 0,
         "points_for": 250,
         "points_against": 233
-      },
-      {
-        "school_id": "dc-everest",
-        "name": "D.C. Everest",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 3,
-        "overall_ties": 0,
-        "points_for": 141,
-        "points_against": 188
       },
       {
         "school_id": "wausau-east",
@@ -224,10 +224,10 @@
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 43,
-        "points_against": 129
+        "points_for": 64,
+        "points_against": 187
       }
     ]
   },
@@ -243,11 +243,11 @@
         "conference_wins": 2,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 5,
+        "overall_wins": 6,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 349,
-        "points_against": 194
+        "points_for": 408,
+        "points_against": 235
       },
       {
         "school_id": "loyal",
@@ -315,11 +315,11 @@
         "conference_wins": 0,
         "conference_losses": 2,
         "conference_ties": 0,
-        "overall_wins": 1,
+        "overall_wins": 2,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 171,
-        "points_against": 211
+        "points_for": 229,
+        "points_against": 232
       },
       {
         "school_id": "spencer",
@@ -372,10 +372,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 176,
-        "points_against": 110
+        "points_for": 217,
+        "points_against": 169
       },
       {
         "school_id": "medford",
