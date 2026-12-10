@@ -98,6 +98,18 @@
         "points_against": 158
       },
       {
+        "school_id": "auburndale",
+        "name": "Auburndale",
+        "conference_wins": 1,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 196,
+        "points_against": 115
+      },
+      {
         "school_id": "marathon",
         "name": "Marathon",
         "conference_wins": 1,
@@ -146,18 +158,6 @@
         "points_against": 275
       },
       {
-        "school_id": "auburndale",
-        "name": "Auburndale",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 128,
-        "points_against": 72
-      },
-      {
         "school_id": "assumption",
         "name": "Assumption",
         "conference_wins": 0,
@@ -168,18 +168,6 @@
         "overall_ties": 0,
         "points_for": 253,
         "points_against": 167
-      },
-      {
-        "school_id": "phillips",
-        "name": "Phillips",
-        "conference_wins": 0,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 87,
-        "points_against": 48
       },
       {
         "school_id": "chequamegon",
@@ -204,6 +192,18 @@
         "overall_ties": 0,
         "points_for": 158,
         "points_against": 171
+      },
+      {
+        "school_id": "phillips",
+        "name": "Phillips",
+        "conference_wins": 0,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 130,
+        "points_against": 116
       },
       {
         "school_id": "abbotsford",
@@ -240,14 +240,14 @@
       {
         "school_id": "thorp",
         "name": "Thorp",
-        "conference_wins": 1,
+        "conference_wins": 2,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 4,
         "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 258,
-        "points_against": 199
+        "points_for": 319,
+        "points_against": 228
       },
       {
         "school_id": "neillsville",
