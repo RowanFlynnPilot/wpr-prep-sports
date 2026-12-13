@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-12T18:09:16.873149-06:00",
+  "generated_at": "2026-12-13T07:18:54.832507-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -19,19 +19,6 @@
     },
     {
       "rank": 2,
-      "school_id": "merrill",
-      "school_name": "Merrill",
-      "wins": 5,
-      "losses": 0,
-      "ties": 0,
-      "win_pct": 1.0,
-      "sos": 0.3333,
-      "avg_margin_capped": 2.8,
-      "score": 71.17,
-      "movement": null
-    },
-    {
-      "rank": 3,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 4,
@@ -44,7 +31,7 @@
       "movement": null
     },
     {
-      "rank": 4,
+      "rank": 3,
       "school_id": "wisconsin-rapids",
       "school_name": "Wisconsin Rapids Lincoln",
       "wins": 4,
@@ -54,7 +41,20 @@
       "sos": 0.9167,
       "avg_margin_capped": -0.43,
       "score": 66.37,
-      "movement": 2
+      "movement": 3
+    },
+    {
+      "rank": 4,
+      "school_id": "merrill",
+      "school_name": "Merrill",
+      "wins": 6,
+      "losses": 0,
+      "ties": 0,
+      "win_pct": 1.0,
+      "sos": 0.1667,
+      "avg_margin_capped": 3.17,
+      "score": 66.25,
+      "movement": null
     },
     {
       "rank": 5,
@@ -178,12 +178,12 @@
       "school_id": "dc-everest",
       "school_name": "D.C. Everest",
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.9444,
-      "avg_margin_capped": -3.75,
-      "score": 36.18,
+      "sos": 0.9583,
+      "avg_margin_capped": -4.0,
+      "score": 36.04,
       "movement": -6
     },
     {
