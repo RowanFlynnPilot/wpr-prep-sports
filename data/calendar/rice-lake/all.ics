@@ -1491,15 +1491,13 @@ UID:boys_hockey-2026-12-10-eau-claire-north-at-rice-lake@sports.wausaupilot
 DTSTAMP:20250801T000000Z
 DTSTART:20261211T010000Z
 DTEND:20261211T033000Z
-SUMMARY:Rice Lake vs Eau Claire North · Boys Hockey
+SUMMARY:L 0-3 · Rice Lake vs Eau Claire North · Boys Hockey
 LOCATION:Rice Lake High School\, Rice Lake
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_hockey/game/boys_hockey-2026-12-10-eau-claire-north-at-rice-lake
- \nTimes come from WIAA school schedules and can change\; this calendar upd
- ates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ \nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-
  2026-12-10-eau-claire-north-at-rice-lake
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1668,6 +1666,24 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  iew
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
  asketball-2026-12-22-menomonie-at-rice-lake
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boys_basketball-2026-12-29-cumberland-at-rice-lake@sports.wausaupilotan
+ dreview.com
+DTSTAMP:20250801T000000Z
+DTSTART:20261230T003000Z
+DTEND:20261230T020000Z
+SUMMARY:Rice Lake vs Cumberland · Boys Basketball
+LOCATION:Rice Lake High School\, Rice Lake
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/boys_basketball/game/boys_basketball-2026-12-29-cumberland-at-rice-la
+ ke\nTimes come from WIAA school schedules and can change\; this calendar u
+ pdates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Revi
+ ew
+URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
+ ketball-2026-12-29-cumberland-at-rice-lake
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -11,21 +11,33 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
+UID:boys_basketball-2026-11-28-eau-claire-memorial-at-wausau-east@sports.wa
+ usaupilotandreview.com
+DTSTAMP:20260801T000000Z
+DTSTART:20261129T010000Z
+DTEND:20261129T023000Z
+SUMMARY:W 72-32 · Wausau East vs Eau Claire Memorial · Boys Basketball
+LOCATION:Wausau East High School\, Wausau
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/boys_basketball/game/boys_basketball-2026-11-28-eau-claire-memorial-a
+ t-wausau-east\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
+ ketball-2026-11-28-eau-claire-memorial-at-wausau-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:boys_basketball-2026-12-03-new-london-at-wausau-east@sports.wausaupilot
  andreview.com
 DTSTAMP:20260801T000000Z
 DTSTART:20261204T011500Z
 DTEND:20261204T024500Z
-SUMMARY:Wausau East vs New London · Boys Basketball
+SUMMARY:L 64-88 · Wausau East vs New London · Boys Basketball
 LOCATION:Wausau East High School\, Wausau
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2026-12-03-new-london-at-wausau-
- east\nTimes come from WIAA school schedules and can change\; this calendar
-  updates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Re
- view
+ east\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-12-03-new-london-at-wausau-east
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,15 +76,13 @@ UID:boys_basketball-2026-12-11-wausau-east-at-spash@sports.wausaupilotandre
 DTSTAMP:20260801T000000Z
 DTSTART:20261212T011500Z
 DTEND:20261212T024500Z
-SUMMARY:Wausau East at SPASH · Boys Basketball
+SUMMARY:L 42-79 · Wausau East at SPASH · Boys Basketball
 LOCATION:Stevens Point Area Senior High\, Stevens Point
 DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  om/#/boys_basketball/game/boys_basketball-2026-12-11-wausau-east-at-spash\
- nTimes come from WIAA school schedules and can change\; this calendar upda
- tes when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+ nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-12-11-wausau-east-at-spash
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
