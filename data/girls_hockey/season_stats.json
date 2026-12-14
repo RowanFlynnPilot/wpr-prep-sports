@@ -2524,7 +2524,7 @@
     "position": null,
     "jersey": "28",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2550,7 +2550,7 @@
     "position": null,
     "jersey": "14",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2560,8 +2560,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
+      "PEN": "5",
+      "PIM": "18",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
@@ -2571,12 +2571,12 @@
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Lindsey Blatner",
+    "player_name": "Amelia Crass",
     "player_year": null,
     "position": null,
-    "jersey": "26",
+    "jersey": "16",
     "stats": {
-      "GP": "5",
+      "GP": "1",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2597,12 +2597,12 @@
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Lilly Tomlanovich",
+    "player_name": "Lindsey Blatner",
     "player_year": null,
     "position": null,
-    "jersey": "15",
+    "jersey": "26",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2612,8 +2612,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "5",
-      "PIM": "21",
+      "PEN": "0",
+      "PIM": "0",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
@@ -2628,7 +2628,7 @@
     "position": null,
     "jersey": "22",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2654,7 +2654,7 @@
     "position": null,
     "jersey": "21",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2680,7 +2680,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2695,58 +2695,6 @@
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Brynleigh Rude",
-    "player_year": null,
-    "position": null,
-    "jersey": "17",
-    "stats": {
-      "GP": "5",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Larken Paff",
-    "player_year": null,
-    "position": null,
-    "jersey": "2",
-    "stats": {
-      "GP": "5",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.20"
     }
   },
   {
@@ -2758,7 +2706,7 @@
     "position": null,
     "jersey": "11",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -2768,11 +2716,37 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.17"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Brynleigh Rude",
+    "player_year": null,
+    "position": null,
+    "jersey": "17",
+    "stats": {
+      "GP": "6",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "4",
+      "PIM": "8",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.17"
     }
   },
   {
@@ -2784,7 +2758,7 @@
     "position": null,
     "jersey": "12",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -2798,33 +2772,33 @@
       "PIM": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.33"
     }
   },
   {
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Jordi  Adamovich",
+    "player_name": "Larken Paff",
     "player_year": null,
     "position": null,
-    "jersey": "3",
+    "jersey": "2",
     "stats": {
-      "GP": "5",
-      "G": "2",
-      "A": "0",
+      "GP": "6",
+      "G": "1",
+      "A": "1",
       "PTS": "2",
-      "SOG": "2",
+      "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "2",
+      "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -2836,7 +2810,7 @@
     "position": null,
     "jersey": "4",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -2850,7 +2824,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -2862,7 +2836,7 @@
     "position": null,
     "jersey": "6",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -2872,37 +2846,37 @@
       "PPA": "1",
       "SH": "1",
       "SHA": "0",
-      "PEN": "5",
-      "PIM": "10",
+      "PEN": "8",
+      "PIM": "16",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.33"
     }
   },
   {
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Reese Retallick",
+    "player_name": "Lilly Tomlanovich",
     "player_year": null,
     "position": null,
-    "jersey": "5",
+    "jersey": "15",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
-      "A": "2",
-      "PTS": "3",
+      "A": "1",
+      "PTS": "2",
       "SOG": "1",
       "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
+      "PPG": "0",
+      "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.60"
+      "PEN": "6",
+      "PIM": "23",
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -2914,7 +2888,7 @@
     "position": null,
     "jersey": "10",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "3",
       "A": "0",
       "PTS": "3",
@@ -2928,7 +2902,33 @@
       "PIM": "6",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.60"
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Jordi  Adamovich",
+    "player_year": null,
+    "position": null,
+    "jersey": "3",
+    "stats": {
+      "GP": "6",
+      "G": "2",
+      "A": "1",
+      "PTS": "3",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -2940,7 +2940,7 @@
     "position": null,
     "jersey": "32",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "2",
       "PTS": "3",
@@ -2954,7 +2954,33 @@
       "PIM": "6",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.60"
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Reese Retallick",
+    "player_year": null,
+    "position": null,
+    "jersey": "5",
+    "stats": {
+      "GP": "6",
+      "G": "2",
+      "A": "2",
+      "PTS": "4",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.67"
     }
   },
   {
@@ -2992,7 +3018,7 @@
     "position": null,
     "jersey": "18",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -3006,29 +3032,7 @@
       "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.80"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Goalie",
-    "player_name": "Ava Jo Skarda",
-    "player_year": null,
-    "position": null,
-    "jersey": "35",
-    "stats": {
-      "GP": "5",
-      "MIN": "0:00",
-      "W": "0",
-      "L": "0",
-      "T": "0",
-      "SOG": "0",
-      "GA": "0",
-      "SV": "0",
-      "GAA": "0.00",
-      "SV %": ".000",
-      "SO": "0"
+      "AVG PTS": "0.67"
     }
   },
   {
@@ -3040,16 +3044,38 @@
     "position": null,
     "jersey": "1",
     "stats": {
-      "GP": "5",
-      "MIN": "268:55",
-      "W": "3",
+      "GP": "6",
+      "MIN": "302:55",
+      "W": "4",
       "L": "2",
       "T": "0",
-      "SOG": "214",
+      "SOG": "224",
       "GA": "13",
-      "SV": "201",
-      "GAA": "2.47",
-      "SV %": ".939",
+      "SV": "211",
+      "GAA": "2.19",
+      "SV %": ".942",
+      "SO": "0"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Goalie",
+    "player_name": "Ava Jo Skarda",
+    "player_year": null,
+    "position": null,
+    "jersey": "35",
+    "stats": {
+      "GP": "6",
+      "MIN": "17:00",
+      "W": "0",
+      "L": "0",
+      "T": "0",
+      "SOG": "11",
+      "GA": "0",
+      "SV": "11",
+      "GAA": "0.00",
+      "SV %": "1.000",
       "SO": "0"
     }
   }
