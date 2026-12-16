@@ -35,11 +35,11 @@
         "conference_wins": 2,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 4,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 276,
-        "points_against": 254
+        "points_for": 333,
+        "points_against": 303
       },
       {
         "school_id": "wisconsin-rapids",
@@ -59,11 +59,11 @@
         "conference_wins": 0,
         "conference_losses": 2,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 4,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 279,
-        "points_against": 302
+        "points_for": 334,
+        "points_against": 345
       },
       {
         "school_id": "wausau-east",
@@ -71,11 +71,11 @@
         "conference_wins": 0,
         "conference_losses": 2,
         "conference_ties": 0,
-        "overall_wins": 2,
+        "overall_wins": 3,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 180,
-        "points_against": 259
+        "points_for": 213,
+        "points_against": 284
       }
     ]
   },
@@ -98,28 +98,28 @@
         "points_against": 182
       },
       {
+        "school_id": "marathon",
+        "name": "Marathon",
+        "conference_wins": 5,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 340,
+        "points_against": 226
+      },
+      {
         "school_id": "stratford",
         "name": "Stratford",
         "conference_wins": 4,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 5,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 334,
-        "points_against": 246
-      },
-      {
-        "school_id": "marathon",
-        "name": "Marathon",
-        "conference_wins": 4,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 1,
+        "overall_wins": 5,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 298,
-        "points_against": 191
+        "points_for": 369,
+        "points_against": 288
       },
       {
         "school_id": "edgar",
@@ -170,6 +170,18 @@
         "points_against": 344
       },
       {
+        "school_id": "newman-catholic",
+        "name": "Newman Catholic",
+        "conference_wins": 2,
+        "conference_losses": 3,
+        "conference_ties": 0,
+        "overall_wins": 4,
+        "overall_losses": 4,
+        "overall_ties": 0,
+        "points_for": 362,
+        "points_against": 345
+      },
+      {
         "school_id": "prentice",
         "name": "Prentice",
         "conference_wins": 2,
@@ -180,18 +192,6 @@
         "overall_ties": 0,
         "points_for": 362,
         "points_against": 445
-      },
-      {
-        "school_id": "newman-catholic",
-        "name": "Newman Catholic",
-        "conference_wins": 2,
-        "conference_losses": 3,
-        "conference_ties": 0,
-        "overall_wins": 3,
-        "overall_losses": 4,
-        "overall_ties": 0,
-        "points_for": 302,
-        "points_against": 323
       },
       {
         "school_id": "chequamegon",
@@ -240,38 +240,38 @@
       {
         "school_id": "neillsville",
         "name": "Neillsville",
-        "conference_wins": 3,
+        "conference_wins": 4,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 7,
+        "overall_wins": 8,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 488,
-        "points_against": 259
+        "points_for": 585,
+        "points_against": 272
       },
       {
         "school_id": "loyal",
         "name": "Loyal",
-        "conference_wins": 3,
+        "conference_wins": 4,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 6,
+        "overall_wins": 7,
         "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 376,
-        "points_against": 259
+        "points_for": 423,
+        "points_against": 287
       },
       {
         "school_id": "gilman",
         "name": "Gilman",
-        "conference_wins": 2,
+        "conference_wins": 3,
         "conference_losses": 2,
         "conference_ties": 0,
-        "overall_wins": 4,
+        "overall_wins": 5,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 288,
-        "points_against": 312
+        "points_for": 345,
+        "points_against": 332
       },
       {
         "school_id": "columbus-catholic",
@@ -289,37 +289,37 @@
         "school_id": "greenwood",
         "name": "Greenwood",
         "conference_wins": 1,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 2,
-        "overall_losses": 2,
+        "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 138,
-        "points_against": 167
+        "points_for": 158,
+        "points_against": 224
       },
       {
         "school_id": "colby",
         "name": "Colby",
         "conference_wins": 1,
-        "conference_losses": 2,
+        "conference_losses": 3,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 265,
-        "points_against": 260
+        "points_for": 278,
+        "points_against": 357
       },
       {
         "school_id": "owen-withee",
         "name": "Owen-Withee",
         "conference_wins": 1,
-        "conference_losses": 3,
+        "conference_losses": 4,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 6,
+        "overall_losses": 7,
         "overall_ties": 0,
-        "points_for": 245,
-        "points_against": 377
+        "points_for": 273,
+        "points_against": 424
       },
       {
         "school_id": "spencer",
@@ -337,13 +337,13 @@
         "school_id": "thorp",
         "name": "Thorp",
         "conference_wins": 0,
-        "conference_losses": 3,
+        "conference_losses": 4,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 6,
+        "overall_losses": 7,
         "overall_ties": 0,
-        "points_for": 202,
-        "points_against": 409
+        "points_for": 220,
+        "points_against": 474
       }
     ]
   },
@@ -357,13 +357,13 @@
         "school_id": "northland-pines",
         "name": "Northland Pines",
         "conference_wins": 5,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 6,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 387,
-        "points_against": 213
+        "points_for": 440,
+        "points_against": 277
       },
       {
         "school_id": "mosinee",
@@ -384,10 +384,10 @@
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 4,
+        "overall_losses": 5,
         "overall_ties": 0,
-        "points_for": 345,
-        "points_against": 383
+        "points_for": 394,
+        "points_against": 440
       },
       {
         "school_id": "rhinelander",
@@ -408,10 +408,10 @@
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 2,
-        "overall_losses": 1,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 121,
-        "points_against": 91
+        "points_for": 146,
+        "points_against": 124
       },
       {
         "school_id": "lakeland",
@@ -444,10 +444,10 @@
         "conference_losses": 3,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 4,
+        "overall_losses": 5,
         "overall_ties": 0,
-        "points_for": 105,
-        "points_against": 242
+        "points_for": 148,
+        "points_against": 297
       }
     ]
   }

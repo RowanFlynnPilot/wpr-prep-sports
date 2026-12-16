@@ -6,28 +6,28 @@
     "division": null,
     "rows": [
       {
+        "school_id": "northland-pines",
+        "name": "Northland Pines",
+        "conference_wins": 3,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 27,
+        "points_against": 14
+      },
+      {
         "school_id": "central-wisconsin-storm",
         "name": "Central Wisconsin Storm",
         "conference_wins": 2,
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 4,
+        "overall_losses": 5,
         "overall_ties": 0,
-        "points_for": 21,
-        "points_against": 24
-      },
-      {
-        "school_id": "northland-pines",
-        "name": "Northland Pines",
-        "conference_wins": 2,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 18,
-        "points_against": 14
+        "points_for": 22,
+        "points_against": 26
       },
       {
         "school_id": "black-river-falls",
@@ -57,13 +57,13 @@
         "school_id": "medford",
         "name": "Medford",
         "conference_wins": 0,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
         "points_for": 1,
-        "points_against": 49
+        "points_against": 58
       }
     ]
   }
