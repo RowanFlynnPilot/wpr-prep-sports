@@ -35,11 +35,11 @@
         "conference_wins": 1,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 1,
+        "overall_wins": 2,
         "overall_losses": 0,
         "overall_ties": 0,
-        "points_for": 79,
-        "points_against": 42
+        "points_for": 143,
+        "points_against": 103
       },
       {
         "school_id": "dc-everest",
@@ -122,6 +122,18 @@
         "points_against": 259
       },
       {
+        "school_id": "marathon",
+        "name": "Marathon",
+        "conference_wins": 2,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 3,
+        "overall_losses": 1,
+        "overall_ties": 0,
+        "points_for": 309,
+        "points_against": 240
+      },
+      {
         "school_id": "stratford",
         "name": "Stratford",
         "conference_wins": 2,
@@ -146,30 +158,6 @@
         "points_against": 264
       },
       {
-        "school_id": "marathon",
-        "name": "Marathon",
-        "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 221,
-        "points_against": 217
-      },
-      {
-        "school_id": "newman-catholic",
-        "name": "Newman Catholic",
-        "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 4,
-        "overall_ties": 0,
-        "points_for": 331,
-        "points_against": 359
-      },
-      {
         "school_id": "phillips",
         "name": "Phillips",
         "conference_wins": 1,
@@ -192,6 +180,18 @@
         "overall_ties": 0,
         "points_for": 282,
         "points_against": 323
+      },
+      {
+        "school_id": "newman-catholic",
+        "name": "Newman Catholic",
+        "conference_wins": 1,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 5,
+        "overall_ties": 0,
+        "points_for": 354,
+        "points_against": 447
       },
       {
         "school_id": "rib-lake",

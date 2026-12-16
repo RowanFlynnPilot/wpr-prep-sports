@@ -48,10 +48,10 @@
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 4,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 22,
-        "points_against": 25
+        "points_for": 24,
+        "points_against": 28
       },
       {
         "school_id": "dc-everest",
@@ -104,9 +104,21 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 3,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 30,
+        "points_against": 23
+      },
+      {
+        "school_id": "mosinee",
+        "name": "Mosinee",
+        "conference_wins": 1,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 3,
         "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 25,
+        "points_for": 31,
         "points_against": 11
       },
       {
@@ -125,25 +137,13 @@
         "school_id": "medford",
         "name": "Medford",
         "conference_wins": 1,
-        "conference_losses": 2,
+        "conference_losses": 3,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 16,
-        "points_against": 38
-      },
-      {
-        "school_id": "mosinee",
-        "name": "Mosinee",
-        "conference_wins": 0,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 1,
-        "overall_ties": 0,
-        "points_for": 22,
-        "points_against": 8
+        "points_for": 19,
+        "points_against": 47
       },
       {
         "school_id": "waupaca",
@@ -205,13 +205,13 @@
         "school_id": "river-falls",
         "name": "River Falls",
         "conference_wins": 3,
-        "conference_losses": 0,
+        "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 1,
+        "overall_wins": 6,
+        "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 28,
-        "points_against": 15
+        "points_for": 50,
+        "points_against": 32
       },
       {
         "school_id": "eau-claire-memorial",
@@ -238,6 +238,18 @@
         "points_against": 14
       },
       {
+        "school_id": "eau-claire-north",
+        "name": "Eau Claire North",
+        "conference_wins": 1,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 4,
+        "overall_ties": 0,
+        "points_for": 8,
+        "points_against": 28
+      },
+      {
         "school_id": "new-richmond",
         "name": "New Richmond",
         "conference_wins": 1,
@@ -248,18 +260,6 @@
         "overall_ties": 0,
         "points_for": 20,
         "points_against": 10
-      },
-      {
-        "school_id": "eau-claire-north",
-        "name": "Eau Claire North",
-        "conference_wins": 1,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 4,
-        "overall_ties": 0,
-        "points_for": 5,
-        "points_against": 26
       },
       {
         "school_id": "rice-lake",
