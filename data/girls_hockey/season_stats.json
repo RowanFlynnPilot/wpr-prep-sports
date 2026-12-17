@@ -1838,7 +1838,7 @@
     "position": null,
     "jersey": "22",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1864,7 +1864,7 @@
     "position": null,
     "jersey": "3",
     "stats": {
-      "GP": "3",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1890,7 +1890,7 @@
     "position": null,
     "jersey": "9",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1942,7 +1942,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1952,8 +1952,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
@@ -1968,7 +1968,7 @@
     "position": null,
     "jersey": "17",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1994,7 +1994,7 @@
     "position": null,
     "jersey": "4",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2020,7 +2020,7 @@
     "position": null,
     "jersey": "8",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2072,7 +2072,7 @@
     "position": null,
     "jersey": "20",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2098,7 +2098,7 @@
     "position": null,
     "jersey": "26",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2124,7 +2124,7 @@
     "position": null,
     "jersey": "35",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2150,7 +2150,7 @@
     "position": null,
     "jersey": "44",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2176,7 +2176,7 @@
     "position": null,
     "jersey": "75",
     "stats": {
-      "GP": "4",
+      "GP": "6",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -2186,11 +2186,11 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.17"
     }
   },
   {
@@ -2202,16 +2202,16 @@
     "position": null,
     "jersey": "29",
     "stats": {
-      "GP": "4",
-      "MIN": "204:00",
+      "GP": "6",
+      "MIN": "306:00",
       "W": "0",
-      "L": "4",
+      "L": "5",
       "T": "0",
-      "SOG": "239",
-      "GA": "37",
-      "SV": "202",
-      "GAA": "9.25",
-      "SV %": ".845",
+      "SOG": "283",
+      "GA": "51",
+      "SV": "232",
+      "GAA": "8.50",
+      "SV %": ".820",
       "SO": "0"
     }
   },
@@ -2784,7 +2784,7 @@
     "position": null,
     "jersey": "28",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2810,7 +2810,7 @@
     "position": null,
     "jersey": "14",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2836,7 +2836,7 @@
     "position": null,
     "jersey": "16",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2862,7 +2862,7 @@
     "position": null,
     "jersey": "26",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2888,7 +2888,7 @@
     "position": null,
     "jersey": "22",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2909,12 +2909,116 @@
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Birdy Kukanich",
+    "player_year": null,
+    "position": null,
+    "jersey": "9",
+    "stats": {
+      "GP": "1",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Elliana Holoubek",
+    "player_year": null,
+    "position": null,
+    "jersey": "19",
+    "stats": {
+      "GP": "1",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Galaxy Coffen",
+    "player_year": null,
+    "position": null,
+    "jersey": "37",
+    "stats": {
+      "GP": "1",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "Lyla Tomlanovich",
     "player_year": null,
     "position": null,
     "jersey": "21",
     "stats": {
-      "GP": "6",
+      "GP": "7",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Mackenzie Feltes",
+    "player_year": null,
+    "position": null,
+    "jersey": "27",
+    "stats": {
+      "GP": "1",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2940,7 +3044,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2966,7 +3070,7 @@
     "position": null,
     "jersey": "11",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -2980,33 +3084,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.17"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Brynleigh Rude",
-    "player_year": null,
-    "position": null,
-    "jersey": "17",
-    "stats": {
-      "GP": "6",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.17"
+      "AVG PTS": "0.14"
     }
   },
   {
@@ -3018,7 +3096,7 @@
     "position": null,
     "jersey": "12",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3032,33 +3110,7 @@
       "PIM": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Larken Paff",
-    "player_year": null,
-    "position": null,
-    "jersey": "2",
-    "stats": {
-      "GP": "6",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.29"
     }
   },
   {
@@ -3070,7 +3122,7 @@
     "position": null,
     "jersey": "4",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3084,7 +3136,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.29"
     }
   },
   {
@@ -3096,7 +3148,7 @@
     "position": null,
     "jersey": "6",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3110,7 +3162,7 @@
       "PIM": "16",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.29"
     }
   },
   {
@@ -3122,7 +3174,7 @@
     "position": null,
     "jersey": "15",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3136,33 +3188,59 @@
       "PIM": "23",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.29"
     }
   },
   {
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Lilly Beitler",
+    "player_name": "Brynleigh Rude",
     "player_year": null,
     "position": null,
-    "jersey": "10",
+    "jersey": "17",
     "stats": {
-      "GP": "6",
-      "G": "3",
-      "A": "0",
-      "PTS": "3",
-      "SOG": "3",
+      "GP": "7",
+      "G": "1",
+      "A": "1",
+      "PTS": "2",
+      "SOG": "1",
       "SOG %": "100.0",
-      "PPG": "2",
+      "PPG": "0",
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
-      "GW": "1",
-      "FG": "1",
-      "AVG PTS": "0.50"
+      "PEN": "4",
+      "PIM": "8",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.29"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Larken Paff",
+    "player_year": null,
+    "position": null,
+    "jersey": "2",
+    "stats": {
+      "GP": "7",
+      "G": "2",
+      "A": "1",
+      "PTS": "3",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.43"
     }
   },
   {
@@ -3174,7 +3252,7 @@
     "position": null,
     "jersey": "3",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "2",
       "A": "1",
       "PTS": "3",
@@ -3188,7 +3266,7 @@
       "PIM": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.43"
     }
   },
   {
@@ -3200,7 +3278,7 @@
     "position": null,
     "jersey": "32",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "2",
       "PTS": "3",
@@ -3214,7 +3292,7 @@
       "PIM": "6",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.43"
     }
   },
   {
@@ -3226,7 +3304,7 @@
     "position": null,
     "jersey": "5",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -3240,7 +3318,33 @@
       "PIM": "2",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.67"
+      "AVG PTS": "0.57"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Lilly Beitler",
+    "player_year": null,
+    "position": null,
+    "jersey": "10",
+    "stats": {
+      "GP": "7",
+      "G": "3",
+      "A": "1",
+      "PTS": "4",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "2",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "0.57"
     }
   },
   {
@@ -3252,7 +3356,7 @@
     "position": null,
     "jersey": "8",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "3",
       "A": "1",
       "PTS": "4",
@@ -3266,7 +3370,7 @@
       "PIM": "4",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.80"
+      "AVG PTS": "0.67"
     }
   },
   {
@@ -3278,7 +3382,7 @@
     "position": null,
     "jersey": "18",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -3292,7 +3396,29 @@
       "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.67"
+      "AVG PTS": "0.57"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Goalie",
+    "player_name": "Ellie Martens",
+    "player_year": null,
+    "position": null,
+    "jersey": "31",
+    "stats": {
+      "GP": "1",
+      "MIN": "0:00",
+      "W": "0",
+      "L": "0",
+      "T": "0",
+      "SOG": "0",
+      "GA": "0",
+      "SV": "0",
+      "GAA": "0.00",
+      "SV %": ".000",
+      "SO": "0"
     }
   },
   {
@@ -3304,7 +3430,7 @@
     "position": null,
     "jersey": "1",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "MIN": "302:55",
       "W": "4",
       "L": "2",
@@ -3326,8 +3452,8 @@
     "position": null,
     "jersey": "35",
     "stats": {
-      "GP": "6",
-      "MIN": "17:00",
+      "GP": "7",
+      "MIN": "68:00",
       "W": "0",
       "L": "0",
       "T": "0",

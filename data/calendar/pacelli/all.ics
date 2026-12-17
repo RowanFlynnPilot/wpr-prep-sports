@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Pacelli sports
 X-WR-CALDESC:Every Pacelli team Central Wisconsin Prep Sports covers: Boys 
- Basketball\, Boys Hockey\, Football\, Girls Basketball\, Volleyball. Sched
- ules and results from Wausau Pilot & Review.
+ Basketball\, Football\, Girls Basketball\, Volleyball. Schedules and resul
+ ts from Wausau Pilot & Review.
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
@@ -678,23 +678,6 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
  nCentral Wisconsin Prep Sports · Wausau Pilot & Review
 URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
  asketball-2026-11-19-medford-at-pacelli
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:boys_hockey-2026-11-24-pacelli-at-baraboo-portage@sports.wausaupilotand
- review.com
-DTSTAMP:20260801T000000Z
-DTSTART:20261125T010000Z
-DTEND:20261125T033000Z
-SUMMARY:Pacelli at Baraboo/Portage · Boys Hockey
-LOCATION:Baraboo/Portage
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/boys_hockey/game/boys_hockey-2026-11-24-pacelli-at-baraboo-portage\nT
- imes come from WIAA school schedules and can change\; this calendar update
- s when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
-URL:https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-
- 2026-11-24-pacelli-at-baraboo-portage
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
