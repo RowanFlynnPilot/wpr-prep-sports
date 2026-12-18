@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-18T11:51:09.438996-06:00",
+  "generated_at": "2026-12-18T16:03:20.814768-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -64,9 +64,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.2328,
+      "sos": 0.2685,
       "avg_margin_capped": 4.5,
-      "score": 71.9,
+      "score": 73.15,
       "movement": -4
     },
     {
@@ -142,9 +142,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.75,
-      "sos": 0.2905,
+      "sos": 0.3083,
       "avg_margin_capped": 2.25,
-      "score": 58.29,
+      "score": 58.92,
       "movement": 1
     },
     {
@@ -194,9 +194,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.6,
-      "sos": 0.2976,
+      "sos": 0.3333,
       "avg_margin_capped": 1.2,
-      "score": 49.92,
+      "score": 51.17,
       "movement": null
     },
     {
@@ -214,6 +214,19 @@
     },
     {
       "rank": 17,
+      "school_id": "medford",
+      "school_name": "Medford",
+      "wins": 2,
+      "losses": 6,
+      "ties": 0,
+      "win_pct": 0.25,
+      "sos": 0.65,
+      "avg_margin_capped": -2.75,
+      "score": 38.38,
+      "movement": -1
+    },
+    {
+      "rank": 18,
       "school_id": "eau-claire-north",
       "school_name": "Eau Claire North",
       "wins": 2,
@@ -223,33 +236,20 @@
       "sos": 0.5811,
       "avg_margin_capped": -3.0,
       "score": 36.77,
-      "movement": 1
+      "movement": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 1,
       "losses": 3,
       "ties": 0,
       "win_pct": 0.25,
-      "sos": 0.3492,
+      "sos": 0.4028,
       "avg_margin_capped": -0.75,
-      "score": 32.85,
-      "movement": -1
-    },
-    {
-      "rank": 19,
-      "school_id": "medford",
-      "school_name": "Medford",
-      "wins": 1,
-      "losses": 6,
-      "ties": 0,
-      "win_pct": 0.1429,
-      "sos": 0.65,
-      "avg_margin_capped": -3.57,
-      "score": 32.04,
-      "movement": -3
+      "score": 34.72,
+      "movement": -2
     },
     {
       "rank": 20,
