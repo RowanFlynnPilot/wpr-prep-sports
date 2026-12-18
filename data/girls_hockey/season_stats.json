@@ -8,7 +8,7 @@
     "position": null,
     "jersey": "12",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -34,7 +34,7 @@
     "position": null,
     "jersey": "27",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -60,7 +60,7 @@
     "position": null,
     "jersey": "20",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -86,7 +86,7 @@
     "position": null,
     "jersey": "26",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -112,7 +112,7 @@
     "position": null,
     "jersey": "17",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -138,7 +138,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -164,7 +164,7 @@
     "position": null,
     "jersey": "18",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -190,7 +190,7 @@
     "position": null,
     "jersey": "9",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -216,7 +216,7 @@
     "position": null,
     "jersey": "15",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -237,12 +237,12 @@
     "school_id": "central-wisconsin-storm",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Addyson Birkenmeier",
+    "player_name": "Lauren Sherden",
     "player_year": null,
     "position": null,
-    "jersey": "11",
+    "jersey": "7",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -252,11 +252,37 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.11"
+    }
+  },
+  {
+    "school_id": "central-wisconsin-storm",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Addyson Birkenmeier",
+    "player_year": null,
+    "position": null,
+    "jersey": "11",
+    "stats": {
+      "GP": "9",
+      "G": "2",
+      "A": "0",
+      "PTS": "2",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
       "PEN": "2",
       "PIM": "4",
       "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.12"
+      "FG": "1",
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -268,47 +294,21 @@
     "position": null,
     "jersey": "3",
     "stats": {
-      "GP": "8",
-      "G": "1",
+      "GP": "9",
+      "G": "2",
       "A": "0",
-      "PTS": "1",
-      "SOG": "1",
+      "PTS": "2",
+      "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "2",
+      "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.12"
-    }
-  },
-  {
-    "school_id": "central-wisconsin-storm",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Lauren Sherden",
-    "player_year": null,
-    "position": null,
-    "jersey": "7",
-    "stats": {
-      "GP": "8",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.12"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -320,7 +320,7 @@
     "position": null,
     "jersey": "13",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -334,7 +334,7 @@
       "PIM": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -346,7 +346,7 @@
     "position": null,
     "jersey": "5",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "2",
       "PTS": "3",
@@ -360,7 +360,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -372,21 +372,21 @@
     "position": null,
     "jersey": "23",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
-      "A": "2",
-      "PTS": "3",
+      "A": "3",
+      "PTS": "4",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "1",
       "SH": "0",
-      "SHA": "0",
+      "SHA": "1",
       "PEN": "5",
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -398,13 +398,13 @@
     "position": null,
     "jersey": "21",
     "stats": {
-      "GP": "8",
-      "G": "1",
+      "GP": "9",
+      "G": "2",
       "A": "2",
-      "PTS": "3",
-      "SOG": "1",
+      "PTS": "4",
+      "SOG": "2",
       "SOG %": "100.0",
-      "PPG": "0",
+      "PPG": "1",
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
@@ -412,7 +412,7 @@
       "PIM": "26",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -424,21 +424,21 @@
     "position": null,
     "jersey": "22",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
-      "A": "3",
-      "PTS": "3",
+      "A": "4",
+      "PTS": "4",
       "SOG": "0",
       "SOG %": "0.0",
       "PPG": "0",
-      "PPA": "0",
+      "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
+      "PEN": "4",
+      "PIM": "8",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -450,21 +450,21 @@
     "position": null,
     "jersey": "19",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "5",
-      "A": "1",
-      "PTS": "6",
+      "A": "2",
+      "PTS": "7",
       "SOG": "5",
       "SOG %": "100.0",
       "PPG": "1",
-      "PPA": "0",
+      "PPA": "1",
       "SH": "0",
       "SHA": "0",
       "PEN": "2",
       "PIM": "4",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.75"
+      "AVG PTS": "0.78"
     }
   },
   {
@@ -476,7 +476,7 @@
     "position": null,
     "jersey": "16",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "3",
       "A": "4",
       "PTS": "7",
@@ -490,7 +490,7 @@
       "PIM": "4",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.88"
+      "AVG PTS": "0.78"
     }
   },
   {
@@ -502,21 +502,21 @@
     "position": null,
     "jersey": "10",
     "stats": {
-      "GP": "8",
-      "G": "7",
+      "GP": "9",
+      "G": "8",
       "A": "4",
-      "PTS": "11",
-      "SOG": "7",
+      "PTS": "12",
+      "SOG": "8",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "2",
-      "SH": "1",
+      "SH": "2",
       "SHA": "0",
       "PEN": "4",
       "PIM": "8",
-      "GW": "2",
+      "GW": "3",
       "FG": "1",
-      "AVG PTS": "1.38"
+      "AVG PTS": "1.33"
     }
   },
   {
@@ -528,16 +528,16 @@
     "position": null,
     "jersey": "30",
     "stats": {
-      "GP": "8",
-      "MIN": "406:24",
-      "W": "3",
+      "GP": "9",
+      "MIN": "457:24",
+      "W": "4",
       "L": "5",
       "T": "0",
-      "SOG": "238",
-      "GA": "24",
-      "SV": "214",
-      "GAA": "3.01",
-      "SV %": ".899",
+      "SOG": "269",
+      "GA": "25",
+      "SV": "244",
+      "GAA": "2.79",
+      "SV %": ".907",
       "SO": "0"
     }
   },
