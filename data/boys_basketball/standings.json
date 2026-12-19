@@ -390,6 +390,18 @@
         "points_against": 230
       },
       {
+        "school_id": "antigo",
+        "name": "Antigo",
+        "conference_wins": 2,
+        "conference_losses": 1,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 3,
+        "overall_ties": 0,
+        "points_for": 282,
+        "points_against": 266
+      },
+      {
         "school_id": "rhinelander",
         "name": "Rhinelander",
         "conference_wins": 1,
@@ -400,30 +412,6 @@
         "overall_ties": 0,
         "points_for": 225,
         "points_against": 199
-      },
-      {
-        "school_id": "antigo",
-        "name": "Antigo",
-        "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 3,
-        "overall_ties": 0,
-        "points_for": 220,
-        "points_against": 213
-      },
-      {
-        "school_id": "lakeland",
-        "name": "Lakeland",
-        "conference_wins": 0,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 3,
-        "overall_ties": 0,
-        "points_for": 326,
-        "points_against": 351
       },
       {
         "school_id": "tomahawk",
@@ -448,6 +436,18 @@
         "overall_ties": 0,
         "points_for": 88,
         "points_against": 157
+      },
+      {
+        "school_id": "lakeland",
+        "name": "Lakeland",
+        "conference_wins": 0,
+        "conference_losses": 3,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 4,
+        "overall_ties": 0,
+        "points_for": 379,
+        "points_against": 413
       }
     ]
   }
