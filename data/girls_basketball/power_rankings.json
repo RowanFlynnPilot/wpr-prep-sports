@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-18T16:01:04.912401-06:00",
+  "generated_at": "2026-12-18T19:24:07.802861-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -272,9 +272,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.625,
-      "sos": 0.506,
+      "sos": 0.5264,
       "avg_margin_capped": 2.75,
-      "score": 56.58,
+      "score": 57.3,
       "movement": 5
     },
     {
@@ -324,9 +324,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.274,
+      "sos": 0.2899,
       "avg_margin_capped": 8.56,
-      "score": 53.04,
+      "score": 53.59,
       "movement": 3
     },
     {
@@ -682,6 +682,19 @@
     },
     {
       "rank": 53,
+      "school_id": "flambeau",
+      "school_name": "Flambeau",
+      "wins": 1,
+      "losses": 6,
+      "ties": 0,
+      "win_pct": 0.1429,
+      "sos": 0.6458,
+      "avg_margin_capped": -13.43,
+      "score": 34.1,
+      "movement": 7
+    },
+    {
+      "rank": 54,
       "school_id": "chequamegon",
       "school_name": "Chequamegon",
       "wins": 2,
@@ -691,10 +704,10 @@
       "sos": 0.4021,
       "avg_margin_capped": -8.0,
       "score": 34.0,
-      "movement": 2
+      "movement": 1
     },
     {
-      "rank": 54,
+      "rank": 55,
       "school_id": "owen-withee",
       "school_name": "Owen-Withee",
       "wins": 1,
@@ -704,10 +717,10 @@
       "sos": 0.6062,
       "avg_margin_capped": -14.0,
       "score": 31.72,
-      "movement": -2
+      "movement": -3
     },
     {
-      "rank": 55,
+      "rank": 56,
       "school_id": "phillips",
       "school_name": "Phillips",
       "wins": 1,
@@ -717,10 +730,10 @@
       "sos": 0.5286,
       "avg_margin_capped": -14.17,
       "score": 30.58,
-      "movement": 4
+      "movement": 3
     },
     {
-      "rank": 56,
+      "rank": 57,
       "school_id": "eau-claire-north",
       "school_name": "Eau Claire North",
       "wins": 1,
@@ -730,10 +743,10 @@
       "sos": 0.5321,
       "avg_margin_capped": -18.33,
       "score": 28.62,
-      "movement": -3
+      "movement": -4
     },
     {
-      "rank": 57,
+      "rank": 58,
       "school_id": "port-edwards",
       "school_name": "Port Edwards",
       "wins": 1,
@@ -743,20 +756,7 @@
       "sos": 0.5333,
       "avg_margin_capped": -18.29,
       "score": 27.74,
-      "movement": -3
-    },
-    {
-      "rank": 58,
-      "school_id": "flambeau",
-      "school_name": "Flambeau",
-      "wins": 0,
-      "losses": 6,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.6458,
-      "avg_margin_capped": -18.17,
-      "score": 26.02,
-      "movement": 2
+      "movement": -4
     },
     {
       "rank": 59,
