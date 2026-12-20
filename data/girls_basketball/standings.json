@@ -12,10 +12,10 @@
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 5,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 368,
-        "points_against": 334
+        "points_for": 414,
+        "points_against": 384
       },
       {
         "school_id": "spash",
@@ -368,26 +368,38 @@
       {
         "school_id": "mosinee",
         "name": "Mosinee",
-        "conference_wins": 2,
+        "conference_wins": 4,
         "conference_losses": 0,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 5,
         "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 275,
-        "points_against": 238
+        "points_for": 395,
+        "points_against": 288
+      },
+      {
+        "school_id": "lakeland",
+        "name": "Lakeland",
+        "conference_wins": 2,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 4,
+        "overall_losses": 3,
+        "overall_ties": 0,
+        "points_for": 312,
+        "points_against": 279
       },
       {
         "school_id": "medford",
         "name": "Medford",
         "conference_wins": 2,
-        "conference_losses": 1,
+        "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 394,
-        "points_against": 440
+        "points_for": 424,
+        "points_against": 493
       },
       {
         "school_id": "rhinelander",
@@ -405,37 +417,25 @@
         "school_id": "antigo",
         "name": "Antigo",
         "conference_wins": 1,
-        "conference_losses": 1,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 146,
-        "points_against": 124
-      },
-      {
-        "school_id": "lakeland",
-        "name": "Lakeland",
-        "conference_wins": 1,
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 2,
         "overall_losses": 3,
         "overall_ties": 0,
-        "points_for": 217,
-        "points_against": 221
+        "points_for": 175,
+        "points_against": 168
       },
       {
         "school_id": "merrill",
         "name": "Merrill",
         "conference_wins": 1,
-        "conference_losses": 2,
+        "conference_losses": 3,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 279,
-        "points_against": 405
+        "points_for": 299,
+        "points_against": 472
       },
       {
         "school_id": "tomahawk",

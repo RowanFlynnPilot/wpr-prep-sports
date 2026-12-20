@@ -6,6 +6,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "spash",
+        "name": "SPASH",
+        "conference_wins": 3,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 0,
+        "overall_ties": 0,
+        "points_for": 354,
+        "points_against": 289
+      },
+      {
         "school_id": "marshfield",
         "name": "Marshfield",
         "conference_wins": 2,
@@ -16,18 +28,6 @@
         "overall_ties": 0,
         "points_for": 444,
         "points_against": 364
-      },
-      {
-        "school_id": "spash",
-        "name": "SPASH",
-        "conference_wins": 2,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 0,
-        "overall_ties": 0,
-        "points_for": 285,
-        "points_against": 226
       },
       {
         "school_id": "wausau-west",
@@ -48,10 +48,10 @@
         "conference_losses": 1,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 360,
-        "points_against": 384
+        "points_for": 435,
+        "points_against": 472
       },
       {
         "school_id": "dc-everest",
@@ -414,28 +414,16 @@
         "points_against": 199
       },
       {
-        "school_id": "tomahawk",
-        "name": "Tomahawk",
-        "conference_wins": 0,
+        "school_id": "merrill",
+        "name": "Merrill",
+        "conference_wins": 1,
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 1,
-        "overall_losses": 4,
-        "overall_ties": 0,
-        "points_for": 193,
-        "points_against": 316
-      },
-      {
-        "school_id": "merrill",
-        "name": "Merrill",
-        "conference_wins": 0,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 0,
         "overall_losses": 2,
         "overall_ties": 0,
-        "points_for": 88,
-        "points_against": 157
+        "points_for": 161,
+        "points_against": 190
       },
       {
         "school_id": "lakeland",
@@ -448,6 +436,18 @@
         "overall_ties": 0,
         "points_for": 379,
         "points_against": 413
+      },
+      {
+        "school_id": "tomahawk",
+        "name": "Tomahawk",
+        "conference_wins": 0,
+        "conference_losses": 3,
+        "conference_ties": 0,
+        "overall_wins": 1,
+        "overall_losses": 5,
+        "overall_ties": 0,
+        "points_for": 226,
+        "points_against": 389
       }
     ]
   }
