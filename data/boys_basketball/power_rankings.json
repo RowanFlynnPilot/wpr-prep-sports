@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-21T11:57:24.836015-06:00",
+  "generated_at": "2026-12-21T18:30:30.448174-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -110,19 +110,6 @@
     },
     {
       "rank": 9,
-      "school_id": "mellen",
-      "school_name": "Mellen",
-      "wins": 3,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.75,
-      "sos": 0.5,
-      "avg_margin_capped": 12.75,
-      "score": 66.38,
-      "movement": 0
-    },
-    {
-      "rank": 10,
       "school_id": "tri-county",
       "school_name": "Tri-County",
       "wins": 6,
@@ -132,10 +119,10 @@
       "sos": 0.4798,
       "avg_margin_capped": 9.5,
       "score": 64.04,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 11,
+      "rank": 10,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 4,
@@ -145,10 +132,10 @@
       "sos": 0.319,
       "avg_margin_capped": 15.4,
       "score": 63.37,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 12,
+      "rank": 11,
       "school_id": "pacelli",
       "school_name": "Pacelli",
       "wins": 7,
@@ -158,7 +145,20 @@
       "sos": 0.3929,
       "avg_margin_capped": 11.78,
       "score": 63.25,
-      "movement": 0
+      "movement": 1
+    },
+    {
+      "rank": 12,
+      "school_id": "hurley",
+      "school_name": "Hurley",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.5,
+      "avg_margin_capped": 6.5,
+      "score": 63.25,
+      "movement": 3
     },
     {
       "rank": 13,
@@ -175,6 +175,19 @@
     },
     {
       "rank": 14,
+      "school_id": "mellen",
+      "school_name": "Mellen",
+      "wins": 3,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.75,
+      "avg_margin_capped": 5.0,
+      "score": 61.25,
+      "movement": -5
+    },
+    {
+      "rank": 15,
       "school_id": "phillips",
       "school_name": "Phillips",
       "wins": 2,
@@ -184,10 +197,10 @@
       "sos": 0.5429,
       "avg_margin_capped": 6.0,
       "score": 61.17,
-      "movement": -1
+      "movement": -2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "school_id": "mosinee",
       "school_name": "Mosinee",
       "wins": 4,
@@ -197,20 +210,7 @@
       "sos": 0.4613,
       "avg_margin_capped": 9.5,
       "score": 60.06,
-      "movement": -1
-    },
-    {
-      "rank": 16,
-      "school_id": "hurley",
-      "school_name": "Hurley",
-      "wins": 2,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.6667,
-      "sos": 0.5,
-      "avg_margin_capped": 6.67,
-      "score": 60.0,
-      "movement": -1
+      "movement": -2
     },
     {
       "rank": 17,
