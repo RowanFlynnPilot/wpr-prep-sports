@@ -673,7 +673,7 @@
     "position": "F",
     "jersey": "28",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -722,39 +722,12 @@
     "school_id": "dc-everest",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Hayden Budnik",
-    "player_year": null,
-    "position": "D",
-    "jersey": "4",
-    "stats": {
-      "GP": "7",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "dc-everest",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Everett Johnson",
     "player_year": null,
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -781,7 +754,7 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -835,7 +808,7 @@
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -862,7 +835,7 @@
     "position": "F",
     "jersey": "15",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -889,7 +862,34 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "4",
+      "GP": "5",
+      "G": "0",
+      "A": "0",
+      "PTS": "0",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.00"
+    }
+  },
+  {
+    "school_id": "dc-everest",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Ian Moore",
+    "player_year": null,
+    "position": "D",
+    "jersey": "18",
+    "stats": {
+      "GP": "1",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -916,7 +916,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -943,7 +943,7 @@
     "position": "D",
     "jersey": "25",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -953,8 +953,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -970,7 +970,7 @@
     "position": "F",
     "jersey": "27",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -992,12 +992,39 @@
     "school_id": "dc-everest",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
+    "player_name": "Hayden Budnik",
+    "player_year": null,
+    "position": "D",
+    "jersey": "4",
+    "stats": {
+      "GP": "8",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.12"
+    }
+  },
+  {
+    "school_id": "dc-everest",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
     "player_name": "Finn Meaden",
     "player_year": null,
     "position": "D",
     "jersey": "19",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1012,7 +1039,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -1024,7 +1051,7 @@
     "position": "F",
     "jersey": "24",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -1039,7 +1066,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -1100,33 +1127,6 @@
     "school_id": "dc-everest",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Clayton Krings",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "10",
-    "stats": {
-      "GP": "7",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "1",
-      "AVG PTS": "0.29"
-    }
-  },
-  {
-    "school_id": "dc-everest",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Cooper Baregi",
     "player_year": "SR",
     "position": "D",
@@ -1154,12 +1154,39 @@
     "school_id": "dc-everest",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
+    "player_name": "Masen Lego",
+    "player_year": null,
+    "position": "F",
+    "jersey": "14",
+    "stats": {
+      "GP": "1",
+      "G": "1",
+      "A": "2",
+      "PTS": "3",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "3.00"
+    }
+  },
+  {
+    "school_id": "dc-everest",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
     "player_name": "Lucas Taylor",
     "player_year": null,
     "position": "F",
     "jersey": "21",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "3",
       "PTS": "3",
@@ -1174,7 +1201,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.43"
+      "AVG PTS": "0.38"
     }
   },
   {
@@ -1186,7 +1213,7 @@
     "position": "D",
     "jersey": "8",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -1201,7 +1228,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.57"
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "dc-everest",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Clayton Krings",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "10",
+    "stats": {
+      "GP": "8",
+      "G": "3",
+      "A": "2",
+      "PTS": "5",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "0.62"
     }
   },
   {
@@ -1213,11 +1267,11 @@
     "position": "F",
     "jersey": "17",
     "stats": {
-      "GP": "7",
-      "G": "7",
-      "A": "0",
-      "PTS": "7",
-      "SOG": "7",
+      "GP": "8",
+      "G": "9",
+      "A": "2",
+      "PTS": "11",
+      "SOG": "9",
       "SOG %": "100.0",
       "PPG": "2",
       "PPA": "0",
@@ -1226,9 +1280,9 @@
       "PEN": "3",
       "PIM": "6",
       "+ / -": "0",
-      "GW": "0",
+      "GW": "1",
       "FG": "1",
-      "AVG PTS": "1.00"
+      "AVG PTS": "1.38"
     }
   },
   {
@@ -1240,7 +1294,7 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "MIN": "47:35",
       "W": "0",
       "L": "0",
@@ -1262,16 +1316,16 @@
     "position": "G",
     "jersey": "31",
     "stats": {
-      "GP": "7",
-      "MIN": "309:25",
-      "W": "0",
+      "GP": "8",
+      "MIN": "360:25",
+      "W": "1",
       "L": "7",
       "T": "0",
-      "SOG": "272",
-      "GA": "48",
-      "SV": "224",
-      "GAA": "7.91",
-      "SV %": ".824",
+      "SOG": "329",
+      "GA": "52",
+      "SV": "277",
+      "GAA": "7.36",
+      "SV %": ".842",
       "SO": "0"
     }
   },
@@ -6042,7 +6096,7 @@
     "position": "D",
     "jersey": "16",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6052,35 +6106,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "lakeland",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Bennett Schillinger",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "24",
-    "stats": {
-      "GP": "7",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -6096,7 +6123,7 @@
     "position": "F",
     "jersey": "10",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6123,7 +6150,7 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6150,7 +6177,7 @@
     "position": null,
     "jersey": "2",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6177,34 +6204,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "7",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "lakeland",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Main Byram",
-    "player_year": null,
-    "position": "F",
-    "jersey": "7",
-    "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6231,7 +6231,7 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6253,39 +6253,12 @@
     "school_id": "lakeland",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "North Durkee",
-    "player_year": null,
-    "position": "F",
-    "jersey": "13",
-    "stats": {
-      "GP": "7",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "lakeland",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Devin Friedly",
     "player_year": null,
     "position": null,
     "jersey": "15",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6307,12 +6280,12 @@
     "school_id": "lakeland",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Caden Schillinger",
-    "player_year": "SR",
+    "player_name": "Bennett Schillinger",
+    "player_year": "JR",
     "position": "F",
-    "jersey": "12",
+    "jersey": "24",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -6322,66 +6295,12 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.14"
-    }
-  },
-  {
-    "school_id": "lakeland",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Landon Van Berkel",
-    "player_year": "SR",
-    "position": "F|D",
-    "jersey": "22",
-    "stats": {
-      "GP": "7",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "8",
-      "PIM": "16",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.14"
-    }
-  },
-  {
-    "school_id": "lakeland",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "AJ Blatner",
-    "player_year": "SR",
-    "position": "F|G|D",
-    "jersey": "20",
-    "stats": {
-      "GP": "7",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "1",
-      "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -6393,7 +6312,7 @@
     "position": "F|D",
     "jersey": "4",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -6403,24 +6322,132 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "2",
+      "PIM": "4",
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
     "school_id": "lakeland",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Colton Berray",
+    "player_name": "Main Byram",
+    "player_year": null,
+    "position": "F",
+    "jersey": "7",
+    "stats": {
+      "GP": "8",
+      "G": "1",
+      "A": "0",
+      "PTS": "1",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.12"
+    }
+  },
+  {
+    "school_id": "lakeland",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "North Durkee",
+    "player_year": null,
+    "position": "F",
+    "jersey": "13",
+    "stats": {
+      "GP": "8",
+      "G": "1",
+      "A": "0",
+      "PTS": "1",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "0.12"
+    }
+  },
+  {
+    "school_id": "lakeland",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Caden Schillinger",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "12",
+    "stats": {
+      "GP": "8",
+      "G": "0",
+      "A": "2",
+      "PTS": "2",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.25"
+    }
+  },
+  {
+    "school_id": "lakeland",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Landon Van Berkel",
     "player_year": "SR",
     "position": "F|D",
-    "jersey": "11",
+    "jersey": "22",
     "stats": {
-      "GP": "7",
+      "GP": "8",
+      "G": "1",
+      "A": "1",
+      "PTS": "2",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "10",
+      "PIM": "20",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.25"
+    }
+  },
+  {
+    "school_id": "lakeland",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "AJ Blatner",
+    "player_year": "SR",
+    "position": "F|G|D",
+    "jersey": "20",
+    "stats": {
+      "GP": "8",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -6429,13 +6456,13 @@
       "PPG": "0",
       "PPA": "0",
       "SH": "0",
-      "SHA": "0",
-      "PEN": "3",
-      "PIM": "12",
+      "SHA": "1",
+      "PEN": "2",
+      "PIM": "4",
       "+ / -": "0",
-      "GW": "0",
-      "FG": "1",
-      "AVG PTS": "0.29"
+      "GW": "1",
+      "FG": "0",
+      "AVG PTS": "0.25"
     }
   },
   {
@@ -6447,10 +6474,10 @@
     "position": "F|D",
     "jersey": "17",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
-      "A": "2",
-      "PTS": "3",
+      "A": "3",
+      "PTS": "4",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -6462,7 +6489,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.43"
+      "AVG PTS": "0.50"
+    }
+  },
+  {
+    "school_id": "lakeland",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Colton Berray",
+    "player_year": "SR",
+    "position": "F|D",
+    "jersey": "11",
+    "stats": {
+      "GP": "8",
+      "G": "3",
+      "A": "2",
+      "PTS": "5",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "1",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "12",
+      "+ / -": "0",
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "0.62"
     }
   },
   {
@@ -6474,7 +6528,7 @@
     "position": "F|G|D",
     "jersey": "20",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -6496,7 +6550,7 @@
     "position": "G",
     "jersey": "30",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -6518,16 +6572,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "7",
-      "MIN": "363:21",
-      "W": "1",
+      "GP": "8",
+      "MIN": "414:21",
+      "W": "2",
       "L": "6",
       "T": "0",
-      "SOG": "269",
-      "GA": "36",
-      "SV": "233",
-      "GAA": "5.05",
-      "SV %": ".866",
+      "SOG": "300",
+      "GA": "39",
+      "SV": "261",
+      "GAA": "4.80",
+      "SV %": ".870",
       "SO": "0"
     }
   },
@@ -8179,7 +8233,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8206,7 +8260,7 @@
     "position": "D",
     "jersey": "22",
     "stats": {
-      "GP": "2",
+      "GP": "3",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8216,8 +8270,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -8233,7 +8287,7 @@
     "position": "F",
     "jersey": "19",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8243,8 +8297,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "2",
+      "PIM": "4",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
@@ -8287,7 +8341,7 @@
     "position": "F",
     "jersey": "34",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8314,7 +8368,7 @@
     "position": "F",
     "jersey": "11",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8341,7 +8395,7 @@
     "position": "F",
     "jersey": "10",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8368,7 +8422,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -8383,7 +8437,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -8395,7 +8449,7 @@
     "position": "D",
     "jersey": "28",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -8410,7 +8464,7 @@
       "+ / -": "3",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -8422,39 +8476,12 @@
     "position": "D|F",
     "jersey": "12",
     "stats": {
-      "GP": "3",
+      "GP": "4",
       "G": "1",
       "A": "0",
       "PTS": "1",
       "SOG": "1",
       "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "chippewa-falls",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Zachary Black",
-    "player_year": null,
-    "position": "F",
-    "jersey": "2",
-    "stats": {
-      "GP": "4",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
       "PPG": "0",
       "PPA": "0",
       "SH": "0",
@@ -8471,12 +8498,39 @@
     "school_id": "chippewa-falls",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
+    "player_name": "Zachary Black",
+    "player_year": null,
+    "position": "F",
+    "jersey": "2",
+    "stats": {
+      "GP": "5",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.20"
+    }
+  },
+  {
+    "school_id": "chippewa-falls",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
     "player_name": "Levi Ihfe",
     "player_year": null,
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -8491,7 +8545,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.14"
+      "AVG PTS": "0.12"
     }
   },
   {
@@ -8503,11 +8557,11 @@
     "position": "F",
     "jersey": "21",
     "stats": {
-      "GP": "7",
-      "G": "1",
+      "GP": "8",
+      "G": "3",
       "A": "1",
-      "PTS": "2",
-      "SOG": "1",
+      "PTS": "4",
+      "SOG": "3",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -8516,9 +8570,9 @@
       "PEN": "0",
       "PIM": "0",
       "+ / -": "1",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.29"
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -8530,10 +8584,10 @@
     "position": "D",
     "jersey": "5",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "1",
-      "A": "1",
-      "PTS": "2",
+      "A": "3",
+      "PTS": "4",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -8545,7 +8599,7 @@
       "+ / -": "1",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.29"
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -8557,22 +8611,22 @@
     "position": "D",
     "jersey": "3",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
-      "A": "4",
-      "PTS": "4",
+      "A": "6",
+      "PTS": "6",
       "SOG": "0",
       "SOG %": "0.0",
       "PPG": "0",
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "+ / -": "1",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.57"
+      "AVG PTS": "0.75"
     }
   },
   {
@@ -8584,14 +8638,14 @@
     "position": "D",
     "jersey": "6",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
-      "A": "4",
-      "PTS": "4",
+      "A": "6",
+      "PTS": "6",
       "SOG": "0",
       "SOG %": "0.0",
       "PPG": "0",
-      "PPA": "3",
+      "PPA": "4",
       "SH": "0",
       "SHA": "0",
       "PEN": "2",
@@ -8599,7 +8653,7 @@
       "+ / -": "1",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.57"
+      "AVG PTS": "0.75"
     }
   },
   {
@@ -8611,10 +8665,10 @@
     "position": "F",
     "jersey": "4",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "2",
-      "A": "2",
-      "PTS": "4",
+      "A": "4",
+      "PTS": "6",
       "SOG": "2",
       "SOG %": "100.0",
       "PPG": "2",
@@ -8626,7 +8680,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.57"
+      "AVG PTS": "0.75"
     }
   },
   {
@@ -8638,13 +8692,13 @@
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "7",
-      "G": "5",
+      "GP": "8",
+      "G": "6",
       "A": "5",
-      "PTS": "10",
-      "SOG": "5",
+      "PTS": "11",
+      "SOG": "6",
       "SOG %": "100.0",
-      "PPG": "2",
+      "PPG": "3",
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
@@ -8653,7 +8707,7 @@
       "+ / -": "4",
       "GW": "0",
       "FG": "2",
-      "AVG PTS": "1.43"
+      "AVG PTS": "1.38"
     }
   },
   {
@@ -8665,14 +8719,14 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "5",
-      "G": "7",
-      "A": "7",
-      "PTS": "14",
-      "SOG": "7",
+      "GP": "6",
+      "G": "8",
+      "A": "9",
+      "PTS": "17",
+      "SOG": "8",
       "SOG %": "100.0",
       "PPG": "3",
-      "PPA": "1",
+      "PPA": "2",
       "SH": "0",
       "SHA": "0",
       "PEN": "1",
@@ -8680,7 +8734,7 @@
       "+ / -": "3",
       "GW": "1",
       "FG": "2",
-      "AVG PTS": "2.80"
+      "AVG PTS": "2.83"
     }
   },
   {
@@ -8692,11 +8746,11 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "7",
-      "G": "7",
+      "GP": "8",
+      "G": "9",
       "A": "10",
-      "PTS": "17",
-      "SOG": "7",
+      "PTS": "19",
+      "SOG": "9",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "4",
@@ -8707,7 +8761,7 @@
       "+ / -": "3",
       "GW": "2",
       "FG": "0",
-      "AVG PTS": "2.43"
+      "AVG PTS": "2.38"
     }
   },
   {
@@ -8719,7 +8773,7 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -8741,7 +8795,7 @@
     "position": "G",
     "jersey": "30",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -8763,17 +8817,17 @@
     "position": "G",
     "jersey": "31",
     "stats": {
-      "GP": "7",
-      "MIN": "339:00",
-      "W": "4",
+      "GP": "8",
+      "MIN": "390:00",
+      "W": "5",
       "L": "3",
       "T": "0",
-      "SOG": "194",
+      "SOG": "202",
       "GA": "15",
-      "SV": "179",
-      "GAA": "2.26",
-      "SV %": ".923",
-      "SO": "0"
+      "SV": "187",
+      "GAA": "1.96",
+      "SV %": ".926",
+      "SO": "1"
     }
   },
   {

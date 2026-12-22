@@ -103,11 +103,11 @@
         "conference_wins": 5,
         "conference_losses": 1,
         "conference_ties": 0,
-        "overall_wins": 5,
+        "overall_wins": 6,
         "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 340,
-        "points_against": 226
+        "points_for": 420,
+        "points_against": 282
       },
       {
         "school_id": "edgar",
@@ -146,18 +146,6 @@
         "points_against": 381
       },
       {
-        "school_id": "prentice",
-        "name": "Prentice",
-        "conference_wins": 2,
-        "conference_losses": 3,
-        "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 4,
-        "overall_ties": 0,
-        "points_for": 362,
-        "points_against": 445
-      },
-      {
         "school_id": "athens",
         "name": "Athens",
         "conference_wins": 2,
@@ -192,6 +180,18 @@
         "overall_ties": 0,
         "points_for": 391,
         "points_against": 402
+      },
+      {
+        "school_id": "prentice",
+        "name": "Prentice",
+        "conference_wins": 2,
+        "conference_losses": 4,
+        "conference_ties": 0,
+        "overall_wins": 4,
+        "overall_losses": 5,
+        "overall_ties": 0,
+        "points_for": 400,
+        "points_against": 507
       },
       {
         "school_id": "phillips",
@@ -316,10 +316,10 @@
         "conference_losses": 4,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 297,
-        "points_against": 428
+        "points_for": 353,
+        "points_against": 508
       },
       {
         "school_id": "spencer",
@@ -340,10 +340,10 @@
         "conference_losses": 5,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 8,
+        "overall_losses": 9,
         "overall_ties": 0,
-        "points_for": 250,
-        "points_against": 541
+        "points_for": 291,
+        "points_against": 589
       }
     ]
   },

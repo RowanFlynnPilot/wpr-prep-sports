@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-21T18:35:20.259598-06:00",
+  "generated_at": "2026-12-22T01:41:23.558844-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -12,9 +12,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.6607,
+      "sos": 0.6875,
       "avg_margin_capped": 2.67,
-      "score": 82.29,
+      "score": 83.23,
       "movement": 0
     },
     {
@@ -25,9 +25,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.4333,
+      "sos": 0.475,
       "avg_margin_capped": 4.12,
-      "score": 77.98,
+      "score": 79.44,
       "movement": 0
     },
     {
@@ -38,9 +38,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.4107,
+      "sos": 0.4286,
       "avg_margin_capped": 4.25,
-      "score": 77.5,
+      "score": 78.12,
       "movement": 0
     },
     {
@@ -51,9 +51,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.2833,
+      "sos": 0.325,
       "avg_margin_capped": 4.5,
-      "score": 73.67,
+      "score": 75.12,
       "movement": 0
     },
     {
@@ -64,48 +64,48 @@
       "losses": 1,
       "ties": 0,
       "win_pct": 0.875,
-      "sos": 0.4667,
+      "sos": 0.4917,
       "avg_margin_capped": 2.38,
-      "score": 69.77,
+      "score": 70.65,
       "movement": 0
     },
     {
       "rank": 6,
-      "school_id": "river-falls",
-      "school_name": "River Falls",
-      "wins": 6,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.75,
-      "sos": 0.5964,
-      "avg_margin_capped": 1.88,
-      "score": 68.06,
-      "movement": 0
-    },
-    {
-      "rank": 7,
       "school_id": "wausau-west",
       "school_name": "Wausau West",
       "wins": 4,
       "losses": 1,
       "ties": 0,
       "win_pct": 0.8,
-      "sos": 0.5333,
+      "sos": 0.575,
       "avg_margin_capped": 1.6,
-      "score": 67.17,
-      "movement": 0
+      "score": 68.62,
+      "movement": 1
+    },
+    {
+      "rank": 7,
+      "school_id": "river-falls",
+      "school_name": "River Falls",
+      "wins": 6,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.6071,
+      "avg_margin_capped": 1.88,
+      "score": 68.44,
+      "movement": -1
     },
     {
       "rank": 8,
       "school_id": "chippewa-falls",
       "school_name": "Chippewa Falls",
-      "wins": 4,
+      "wins": 5,
       "losses": 3,
       "ties": 0,
-      "win_pct": 0.5714,
+      "win_pct": 0.625,
       "sos": 0.75,
-      "avg_margin_capped": 1.0,
-      "score": 64.11,
+      "avg_margin_capped": 1.5,
+      "score": 67.5,
       "movement": 0
     },
     {
@@ -142,9 +142,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.75,
-      "sos": 0.2986,
+      "sos": 0.3194,
       "avg_margin_capped": 2.25,
-      "score": 58.58,
+      "score": 59.31,
       "movement": 0
     },
     {
@@ -168,9 +168,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.5,
-      "sos": 0.6116,
+      "sos": 0.625,
       "avg_margin_capped": 0.25,
-      "score": 54.53,
+      "score": 55.0,
       "movement": 0
     },
     {
@@ -181,9 +181,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.25,
+      "sos": 0.2812,
       "avg_margin_capped": 1.83,
-      "score": 52.5,
+      "score": 53.59,
       "movement": 0
     },
     {
@@ -207,9 +207,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.5,
-      "sos": 0.3393,
+      "sos": 0.3527,
       "avg_margin_capped": 0.67,
-      "score": 46.04,
+      "score": 46.51,
       "movement": -1
     },
     {
@@ -227,6 +227,19 @@
     },
     {
       "rank": 18,
+      "school_id": "dc-everest",
+      "school_name": "D.C. Everest",
+      "wins": 1,
+      "losses": 7,
+      "ties": 0,
+      "win_pct": 0.125,
+      "sos": 0.8486,
+      "avg_margin_capped": -3.62,
+      "score": 38.14,
+      "movement": 2
+    },
+    {
+      "rank": 19,
       "school_id": "eau-claire-north",
       "school_name": "Eau Claire North",
       "wins": 2,
@@ -236,10 +249,10 @@
       "sos": 0.57,
       "avg_margin_capped": -3.0,
       "score": 36.38,
-      "movement": 0
+      "movement": -1
     },
     {
-      "rank": 19,
+      "rank": 20,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 2,
@@ -249,10 +262,10 @@
       "sos": 0.59,
       "avg_margin_capped": -2.75,
       "score": 36.27,
-      "movement": -2
+      "movement": -3
     },
     {
-      "rank": 20,
+      "rank": 21,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 1,
@@ -262,20 +275,7 @@
       "sos": 0.5333,
       "avg_margin_capped": -1.6,
       "score": 35.17,
-      "movement": -1
-    },
-    {
-      "rank": 21,
-      "school_id": "dc-everest",
-      "school_name": "D.C. Everest",
-      "wins": 0,
-      "losses": 7,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.8486,
-      "avg_margin_capped": -4.29,
-      "score": 31.49,
-      "movement": -1
+      "movement": -2
     },
     {
       "rank": 22,
