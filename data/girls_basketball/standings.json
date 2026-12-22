@@ -354,18 +354,6 @@
     "division": null,
     "rows": [
       {
-        "school_id": "northland-pines",
-        "name": "Northland Pines",
-        "conference_wins": 5,
-        "conference_losses": 2,
-        "conference_ties": 0,
-        "overall_wins": 7,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 538,
-        "points_against": 396
-      },
-      {
         "school_id": "mosinee",
         "name": "Mosinee",
         "conference_wins": 4,
@@ -376,6 +364,18 @@
         "overall_ties": 0,
         "points_for": 395,
         "points_against": 288
+      },
+      {
+        "school_id": "northland-pines",
+        "name": "Northland Pines",
+        "conference_wins": 4,
+        "conference_losses": 2,
+        "conference_ties": 0,
+        "overall_wins": 7,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 538,
+        "points_against": 396
       },
       {
         "school_id": "rhinelander",

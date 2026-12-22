@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-22T09:53:27.829970-06:00",
+  "generated_at": "2026-12-22T15:32:22.449070-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -84,6 +84,19 @@
     },
     {
       "rank": 7,
+      "school_id": "hurley",
+      "school_name": "Hurley",
+      "wins": 5,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.8333,
+      "sos": 0.5,
+      "avg_margin_capped": 9.5,
+      "score": 68.08,
+      "movement": 8
+    },
+    {
+      "rank": 8,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 3,
@@ -93,23 +106,23 @@
       "sos": 0.6167,
       "avg_margin_capped": 8.0,
       "score": 68.08,
-      "movement": 1
-    },
-    {
-      "rank": 8,
-      "school_id": "hurley",
-      "school_name": "Hurley",
-      "wins": 4,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.8,
-      "sos": 0.5,
-      "avg_margin_capped": 10.2,
-      "score": 67.1,
-      "movement": 7
+      "movement": 0
     },
     {
       "rank": 9,
+      "school_id": "mellen",
+      "school_name": "Mellen",
+      "wins": 3,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.5,
+      "sos": 0.8333,
+      "avg_margin_capped": 5.0,
+      "score": 64.17,
+      "movement": 0
+    },
+    {
+      "rank": 10,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 4,
@@ -119,10 +132,10 @@
       "sos": 0.319,
       "avg_margin_capped": 15.4,
       "score": 63.37,
-      "movement": 2
+      "movement": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "school_id": "pacelli",
       "school_name": "Pacelli",
       "wins": 7,
@@ -132,20 +145,7 @@
       "sos": 0.3946,
       "avg_margin_capped": 11.78,
       "score": 63.31,
-      "movement": 2
-    },
-    {
-      "rank": 11,
-      "school_id": "mellen",
-      "school_name": "Mellen",
-      "wins": 3,
-      "losses": 3,
-      "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.8,
-      "avg_margin_capped": 5.0,
-      "score": 63.0,
-      "movement": -2
+      "movement": 1
     },
     {
       "rank": 12,
@@ -233,9 +233,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.4934,
+      "sos": 0.4866,
       "avg_margin_capped": 5.67,
-      "score": 59.27,
+      "score": 59.03,
       "movement": -8
     },
     {
@@ -500,19 +500,6 @@
     },
     {
       "rank": 39,
-      "school_id": "marion",
-      "school_name": "Marion",
-      "wins": 2,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.6667,
-      "avg_margin_capped": -9.33,
-      "score": 44.5,
-      "movement": -5
-    },
-    {
-      "rank": 40,
       "school_id": "dc-everest",
       "school_name": "D.C. Everest",
       "wins": 3,
@@ -522,10 +509,10 @@
       "sos": 0.5179,
       "avg_margin_capped": -6.57,
       "score": 44.48,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "school_id": "athens",
       "school_name": "Athens",
       "wins": 3,
@@ -535,10 +522,10 @@
       "sos": 0.4495,
       "avg_margin_capped": -1.86,
       "score": 44.45,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 42,
+      "rank": 41,
       "school_id": "wausau-east",
       "school_name": "Wausau East",
       "wins": 3,
@@ -548,10 +535,10 @@
       "sos": 0.4883,
       "avg_margin_capped": -5.71,
       "score": 43.88,
-      "movement": 1
+      "movement": 2
     },
     {
-      "rank": 43,
+      "rank": 42,
       "school_id": "wild-rose",
       "school_name": "Wild Rose",
       "wins": 3,
@@ -561,10 +548,10 @@
       "sos": 0.4825,
       "avg_margin_capped": -5.43,
       "score": 43.82,
-      "movement": 5
+      "movement": 6
     },
     {
-      "rank": 44,
+      "rank": 43,
       "school_id": "antigo",
       "school_name": "Antigo",
       "wins": 2,
@@ -574,10 +561,10 @@
       "sos": 0.4321,
       "avg_margin_capped": 0.2,
       "score": 43.73,
-      "movement": -2
+      "movement": -1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "school_id": "alma-center-lincoln",
       "school_name": "Alma Center Lincoln",
       "wins": 2,
@@ -587,7 +574,20 @@
       "sos": 0.2857,
       "avg_margin_capped": 0.75,
       "score": 42.88,
-      "movement": -1
+      "movement": 0
+    },
+    {
+      "rank": 45,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 2,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.2857,
+      "sos": 0.6667,
+      "avg_margin_capped": -9.71,
+      "score": 42.4,
+      "movement": -11
     },
     {
       "rank": 46,

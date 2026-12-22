@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-22T09:55:57.760325-06:00",
+  "generated_at": "2026-12-22T15:35:34.534252-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -58,6 +58,19 @@
     },
     {
       "rank": 5,
+      "school_id": "hurley",
+      "school_name": "Hurley",
+      "wins": 6,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.8056,
+      "avg_margin_capped": 7.25,
+      "score": 74.32,
+      "movement": 6
+    },
+    {
+      "rank": 6,
       "school_id": "spash",
       "school_name": "SPASH",
       "wins": 6,
@@ -67,10 +80,10 @@
       "sos": 0.6063,
       "avg_margin_capped": 10.71,
       "score": 73.37,
-      "movement": 1
+      "movement": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 6,
@@ -80,10 +93,10 @@
       "sos": 0.5011,
       "avg_margin_capped": 17.29,
       "score": 72.97,
-      "movement": -1
+      "movement": -2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "school_id": "rice-lake",
       "school_name": "Rice Lake",
       "wins": 7,
@@ -93,20 +106,7 @@
       "sos": 0.4452,
       "avg_margin_capped": 19.5,
       "score": 72.83,
-      "movement": 0
-    },
-    {
-      "rank": 8,
-      "school_id": "hurley",
-      "school_name": "Hurley",
-      "wins": 5,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.7143,
-      "sos": 0.8056,
-      "avg_margin_capped": 6.0,
-      "score": 72.27,
-      "movement": 3
+      "movement": -1
     },
     {
       "rank": 9,
@@ -136,6 +136,19 @@
     },
     {
       "rank": 11,
+      "school_id": "mellen",
+      "school_name": "Mellen",
+      "wins": 5,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.8333,
+      "sos": 0.475,
+      "avg_margin_capped": 13.67,
+      "score": 69.29,
+      "movement": 2
+    },
+    {
+      "rank": 12,
       "school_id": "shell-lake",
       "school_name": "Shell Lake",
       "wins": 3,
@@ -145,20 +158,7 @@
       "sos": 0.5,
       "avg_margin_capped": 17.5,
       "score": 68.75,
-      "movement": -1
-    },
-    {
-      "rank": 12,
-      "school_id": "mellen",
-      "school_name": "Mellen",
-      "wins": 5,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.8333,
-      "sos": 0.4571,
-      "avg_margin_capped": 13.67,
-      "score": 68.67,
-      "movement": 1
+      "movement": -2
     },
     {
       "rank": 13,
@@ -233,9 +233,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.7778,
-      "sos": 0.3167,
+      "sos": 0.3226,
       "avg_margin_capped": 10.0,
-      "score": 59.69,
+      "score": 59.9,
       "movement": -1
     },
     {
@@ -292,19 +292,6 @@
     },
     {
       "rank": 23,
-      "school_id": "marion",
-      "school_name": "Marion",
-      "wins": 6,
-      "losses": 1,
-      "ties": 0,
-      "win_pct": 0.8571,
-      "sos": 0.0,
-      "avg_margin_capped": 18.14,
-      "score": 55.86,
-      "movement": -2
-    },
-    {
-      "rank": 24,
       "school_id": "pittsville",
       "school_name": "Pittsville",
       "wins": 6,
@@ -314,10 +301,10 @@
       "sos": 0.5083,
       "avg_margin_capped": 2.6,
       "score": 55.59,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 25,
+      "rank": 24,
       "school_id": "stratford",
       "school_name": "Stratford",
       "wins": 5,
@@ -327,10 +314,10 @@
       "sos": 0.5203,
       "avg_margin_capped": 5.0,
       "score": 55.43,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 26,
+      "rank": 25,
       "school_id": "lakeland",
       "school_name": "Lakeland",
       "wins": 4,
@@ -340,10 +327,10 @@
       "sos": 0.4529,
       "avg_margin_capped": 6.29,
       "score": 54.35,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 27,
+      "rank": 26,
       "school_id": "rib-lake",
       "school_name": "Rib Lake",
       "wins": 6,
@@ -353,10 +340,10 @@
       "sos": 0.3064,
       "avg_margin_capped": 8.56,
       "score": 54.17,
-      "movement": 1
+      "movement": 2
     },
     {
-      "rank": 28,
+      "rank": 27,
       "school_id": "menominee-nation",
       "school_name": "Menominee Nation",
       "wins": 3,
@@ -366,10 +353,10 @@
       "sos": 0.7778,
       "avg_margin_capped": -1.12,
       "score": 54.16,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 29,
+      "rank": 28,
       "school_id": "new-richmond",
       "school_name": "New Richmond",
       "wins": 3,
@@ -379,10 +366,10 @@
       "sos": 0.6065,
       "avg_margin_capped": 0.5,
       "score": 53.98,
-      "movement": 4
+      "movement": 5
     },
     {
-      "rank": 30,
+      "rank": 29,
       "school_id": "edgar",
       "school_name": "Edgar",
       "wins": 5,
@@ -392,7 +379,20 @@
       "sos": 0.5067,
       "avg_margin_capped": 3.0,
       "score": 53.96,
-      "movement": -4
+      "movement": -3
+    },
+    {
+      "rank": 30,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 6,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.75,
+      "sos": 0.0,
+      "avg_margin_capped": 14.62,
+      "score": 49.81,
+      "movement": -9
     },
     {
       "rank": 31,
@@ -760,19 +760,6 @@
     },
     {
       "rank": 59,
-      "school_id": "tri-county",
-      "school_name": "Tri-County",
-      "wins": 0,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.7857,
-      "avg_margin_capped": -25.0,
-      "score": 27.5,
-      "movement": 2
-    },
-    {
-      "rank": 60,
       "school_id": "merrill",
       "school_name": "Merrill",
       "wins": 1,
@@ -782,7 +769,20 @@
       "sos": 0.5011,
       "avg_margin_capped": -17.57,
       "score": 26.97,
-      "movement": -1
+      "movement": 0
+    },
+    {
+      "rank": 60,
+      "school_id": "tri-county",
+      "school_name": "Tri-County",
+      "wins": 0,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.75,
+      "avg_margin_capped": -25.0,
+      "score": 26.25,
+      "movement": 1
     },
     {
       "rank": 61,
