@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-23T02:55:21.307024-06:00",
+  "generated_at": "2026-12-23T10:41:46.993249-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -51,9 +51,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.3111,
+      "sos": 0.3232,
       "avg_margin_capped": 4.5,
-      "score": 74.64,
+      "score": 75.06,
       "movement": 0
     },
     {
@@ -64,9 +64,9 @@
       "losses": 1,
       "ties": 0,
       "win_pct": 0.875,
-      "sos": 0.4833,
+      "sos": 0.4667,
       "avg_margin_capped": 2.38,
-      "score": 70.35,
+      "score": 69.77,
       "movement": 0
     },
     {
@@ -90,9 +90,9 @@
       "losses": 1,
       "ties": 0,
       "win_pct": 0.8,
-      "sos": 0.5704,
+      "sos": 0.5825,
       "avg_margin_capped": 1.6,
-      "score": 68.46,
+      "score": 68.89,
       "movement": 0
     },
     {
@@ -116,9 +116,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.7778,
-      "sos": 0.3734,
+      "sos": 0.3786,
       "avg_margin_capped": 2.0,
-      "score": 61.68,
+      "score": 61.86,
       "movement": 1
     },
     {
@@ -138,13 +138,13 @@
       "rank": 11,
       "school_id": "wisconsin-rapids",
       "school_name": "Wisconsin Rapids Lincoln",
-      "wins": 6,
+      "wins": 7,
       "losses": 4,
       "ties": 0,
-      "win_pct": 0.6,
-      "sos": 0.5606,
-      "avg_margin_capped": 0.2,
-      "score": 56.62,
+      "win_pct": 0.6364,
+      "sos": 0.5467,
+      "avg_margin_capped": 0.45,
+      "score": 58.23,
       "movement": 1
     },
     {
@@ -217,12 +217,12 @@
       "school_id": "antigo",
       "school_name": "Antigo",
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "win_pct": 0.3333,
-      "sos": 0.5657,
-      "avg_margin_capped": 0.33,
-      "score": 46.47,
+      "win_pct": 0.25,
+      "sos": 0.5779,
+      "avg_margin_capped": 0.0,
+      "score": 42.73,
       "movement": null
     },
     {
@@ -246,9 +246,9 @@
       "losses": 5,
       "ties": 0,
       "win_pct": 0.2857,
-      "sos": 0.5843,
+      "sos": 0.5916,
       "avg_margin_capped": -3.0,
-      "score": 36.88,
+      "score": 37.13,
       "movement": -1
     },
     {
@@ -259,9 +259,9 @@
       "losses": 7,
       "ties": 0,
       "win_pct": 0.2222,
-      "sos": 0.6157,
+      "sos": 0.6019,
       "avg_margin_capped": -2.89,
-      "score": 35.72,
+      "score": 35.23,
       "movement": -3
     },
     {
@@ -272,9 +272,9 @@
       "losses": 5,
       "ties": 0,
       "win_pct": 0.1667,
-      "sos": 0.5333,
+      "sos": 0.5455,
       "avg_margin_capped": -1.83,
-      "score": 33.25,
+      "score": 33.67,
       "movement": -2
     },
     {
@@ -295,12 +295,12 @@
       "school_id": "lakeland",
       "school_name": "Lakeland",
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
       "win_pct": 0.0,
       "sos": 0.7222,
-      "avg_margin_capped": -5.0,
-      "score": 25.28,
+      "avg_margin_capped": -4.5,
+      "score": 26.53,
       "movement": -1
     },
     {

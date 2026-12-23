@@ -367,32 +367,6 @@
     "school_id": "central-wisconsin-storm",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Mataya DePuydt",
-    "player_year": null,
-    "position": null,
-    "jersey": "23",
-    "stats": {
-      "GP": "10",
-      "G": "1",
-      "A": "3",
-      "PTS": "4",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "1",
-      "PEN": "5",
-      "PIM": "10",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.40"
-    }
-  },
-  {
-    "school_id": "central-wisconsin-storm",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Alexandra  Brandt",
     "player_year": null,
     "position": null,
@@ -439,6 +413,32 @@
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.40"
+    }
+  },
+  {
+    "school_id": "central-wisconsin-storm",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Mataya DePuydt",
+    "player_year": null,
+    "position": null,
+    "jersey": "23",
+    "stats": {
+      "GP": "10",
+      "G": "1",
+      "A": "4",
+      "PTS": "5",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "1",
+      "PEN": "5",
+      "PIM": "10",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -529,7 +529,7 @@
     "jersey": "30",
     "stats": {
       "GP": "10",
-      "MIN": "508:24",
+      "MIN": "508:09",
       "W": "4",
       "L": "6",
       "T": "0",
