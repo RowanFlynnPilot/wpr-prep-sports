@@ -6621,7 +6621,7 @@
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6648,7 +6648,7 @@
     "position": "F",
     "jersey": "6",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6675,7 +6675,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6702,7 +6702,7 @@
     "position": "F",
     "jersey": "10",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6729,7 +6729,7 @@
     "position": "F",
     "jersey": "17",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6783,7 +6783,7 @@
     "position": "F",
     "jersey": "12",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6810,7 +6810,7 @@
     "position": "D",
     "jersey": "25",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -6832,39 +6832,12 @@
     "school_id": "antigo",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Ryder Lewis",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "16",
-    "stats": {
-      "GP": "9",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.11"
-    }
-  },
-  {
-    "school_id": "antigo",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Isaiah Wiebelhaus",
     "player_year": "FR",
     "position": "F|D",
     "jersey": "24",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -6879,7 +6852,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.11"
+      "AVG PTS": "0.10"
+    }
+  },
+  {
+    "school_id": "antigo",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Ryder Lewis",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "16",
+    "stats": {
+      "GP": "10",
+      "G": "2",
+      "A": "0",
+      "PTS": "2",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -6891,7 +6891,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "2",
       "A": "0",
       "PTS": "2",
@@ -6906,34 +6906,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.22"
-    }
-  },
-  {
-    "school_id": "antigo",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Shepard Snider",
-    "player_year": "SO",
-    "position": "D",
-    "jersey": "19",
-    "stats": {
-      "GP": "9",
-      "G": "1",
-      "A": "2",
-      "PTS": "3",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -6945,7 +6918,7 @@
     "position": "D",
     "jersey": "11",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "3",
       "PTS": "3",
@@ -6960,7 +6933,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.30"
+    }
+  },
+  {
+    "school_id": "antigo",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Shepard Snider",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "19",
+    "stats": {
+      "GP": "10",
+      "G": "1",
+      "A": "3",
+      "PTS": "4",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -6972,7 +6972,7 @@
     "position": "D",
     "jersey": "28",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "3",
       "PTS": "5",
@@ -6987,7 +6987,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.62"
+      "AVG PTS": "0.56"
     }
   },
   {
@@ -6999,10 +6999,10 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "6",
-      "A": "6",
-      "PTS": "12",
+      "A": "7",
+      "PTS": "13",
       "SOG": "6",
       "SOG %": "100.0",
       "PPG": "0",
@@ -7014,7 +7014,7 @@
       "+ / -": "0",
       "GW": "2",
       "FG": "1",
-      "AVG PTS": "1.33"
+      "AVG PTS": "1.30"
     }
   },
   {
@@ -7026,7 +7026,7 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "6",
       "A": "7",
       "PTS": "13",
@@ -7041,61 +7041,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "2",
-      "AVG PTS": "1.44"
-    }
-  },
-  {
-    "school_id": "antigo",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Billy  Portman",
-    "player_year": "SO",
-    "position": "F",
-    "jersey": "4",
-    "stats": {
-      "GP": "9",
-      "G": "3",
-      "A": "12",
-      "PTS": "15",
-      "SOG": "3",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "3",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "1.67"
-    }
-  },
-  {
-    "school_id": "antigo",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Max  Portman",
-    "player_year": "FR",
-    "position": "F",
-    "jersey": "5",
-    "stats": {
-      "GP": "9",
-      "G": "11",
-      "A": "5",
-      "PTS": "16",
-      "SOG": "11",
-      "SOG %": "100.0",
-      "PPG": "2",
-      "PPA": "0",
-      "SH": "1",
-      "SHA": "0",
-      "PEN": "7",
-      "PIM": "14",
-      "+ / -": "0",
-      "GW": "1",
-      "FG": "1",
-      "AVG PTS": "1.78"
+      "AVG PTS": "1.30"
     }
   },
   {
@@ -7107,7 +7053,7 @@
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "5",
       "A": "12",
       "PTS": "17",
@@ -7122,7 +7068,34 @@
       "+ / -": "0",
       "GW": "2",
       "FG": "1",
-      "AVG PTS": "1.89"
+      "AVG PTS": "1.70"
+    }
+  },
+  {
+    "school_id": "antigo",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Billy  Portman",
+    "player_year": "SO",
+    "position": "F",
+    "jersey": "4",
+    "stats": {
+      "GP": "10",
+      "G": "4",
+      "A": "13",
+      "PTS": "17",
+      "SOG": "4",
+      "SOG %": "100.0",
+      "PPG": "2",
+      "PPA": "3",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "4",
+      "PIM": "8",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.70"
     }
   },
   {
@@ -7134,11 +7107,11 @@
     "position": "D",
     "jersey": "18",
     "stats": {
-      "GP": "9",
-      "G": "10",
+      "GP": "10",
+      "G": "11",
       "A": "7",
-      "PTS": "17",
-      "SOG": "10",
+      "PTS": "18",
+      "SOG": "11",
       "SOG %": "100.0",
       "PPG": "4",
       "PPA": "4",
@@ -7149,7 +7122,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "1.89"
+      "AVG PTS": "1.80"
+    }
+  },
+  {
+    "school_id": "antigo",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Max  Portman",
+    "player_year": "FR",
+    "position": "F",
+    "jersey": "5",
+    "stats": {
+      "GP": "10",
+      "G": "12",
+      "A": "7",
+      "PTS": "19",
+      "SOG": "12",
+      "SOG %": "100.0",
+      "PPG": "2",
+      "PPA": "1",
+      "SH": "1",
+      "SHA": "0",
+      "PEN": "7",
+      "PIM": "14",
+      "+ / -": "0",
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "1.90"
     }
   },
   {
@@ -7161,16 +7161,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "9",
-      "MIN": "476:28",
+      "GP": "10",
+      "MIN": "528:29",
       "W": "6",
-      "L": "2",
+      "L": "3",
       "T": "1",
-      "SOG": "287",
-      "GA": "19",
-      "SV": "268",
-      "GAA": "2.03",
-      "SV %": ".934",
+      "SOG": "329",
+      "GA": "24",
+      "SV": "305",
+      "GAA": "2.32",
+      "SV %": ".927",
       "SO": "1"
     }
   },
