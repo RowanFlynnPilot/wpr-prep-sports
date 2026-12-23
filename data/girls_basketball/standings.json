@@ -148,26 +148,14 @@
       {
         "school_id": "athens",
         "name": "Athens",
-        "conference_wins": 2,
+        "conference_wins": 3,
         "conference_losses": 3,
         "conference_ties": 0,
-        "overall_wins": 3,
+        "overall_wins": 4,
         "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 360,
-        "points_against": 458
-      },
-      {
-        "school_id": "assumption",
-        "name": "Assumption",
-        "conference_wins": 2,
-        "conference_losses": 3,
-        "conference_ties": 0,
-        "overall_wins": 2,
-        "overall_losses": 7,
-        "overall_ties": 0,
-        "points_for": 360,
-        "points_against": 428
+        "points_for": 411,
+        "points_against": 505
       },
       {
         "school_id": "newman-catholic",
@@ -176,10 +164,10 @@
         "conference_losses": 4,
         "conference_ties": 0,
         "overall_wins": 4,
-        "overall_losses": 5,
+        "overall_losses": 6,
         "overall_ties": 0,
-        "points_for": 391,
-        "points_against": 402
+        "points_for": 449,
+        "points_against": 467
       },
       {
         "school_id": "prentice",
@@ -192,6 +180,18 @@
         "overall_ties": 0,
         "points_for": 400,
         "points_against": 507
+      },
+      {
+        "school_id": "assumption",
+        "name": "Assumption",
+        "conference_wins": 2,
+        "conference_losses": 4,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 8,
+        "overall_ties": 0,
+        "points_for": 407,
+        "points_against": 479
       },
       {
         "school_id": "phillips",
@@ -444,10 +444,10 @@
         "conference_losses": 4,
         "conference_ties": 0,
         "overall_wins": 0,
-        "overall_losses": 6,
+        "overall_losses": 7,
         "overall_ties": 0,
-        "points_for": 214,
-        "points_against": 371
+        "points_for": 251,
+        "points_against": 421
       }
     ]
   }
