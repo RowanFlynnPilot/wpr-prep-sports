@@ -18,8 +18,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.00"
@@ -304,8 +304,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "5",
+      "PIM": "10",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.20"
@@ -408,8 +408,8 @@
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "9",
-      "PIM": "26",
+      "PEN": "11",
+      "PIM": "30",
       "GW": "0",
       "FG": "1",
       "AVG PTS": "0.40"
@@ -445,32 +445,6 @@
     "school_id": "central-wisconsin-storm",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Mayzie DePuydt",
-    "player_year": null,
-    "position": null,
-    "jersey": "19",
-    "stats": {
-      "GP": "10",
-      "G": "5",
-      "A": "2",
-      "PTS": "7",
-      "SOG": "5",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "GW": "0",
-      "FG": "1",
-      "AVG PTS": "0.70"
-    }
-  },
-  {
-    "school_id": "central-wisconsin-storm",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Grace du Vair",
     "player_year": null,
     "position": null,
@@ -497,26 +471,52 @@
     "school_id": "central-wisconsin-storm",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Mayzie DePuydt",
+    "player_year": null,
+    "position": null,
+    "jersey": "19",
+    "stats": {
+      "GP": "10",
+      "G": "5",
+      "A": "3",
+      "PTS": "8",
+      "SOG": "5",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "0.80"
+    }
+  },
+  {
+    "school_id": "central-wisconsin-storm",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "Jayden Yirkovsky",
     "player_year": null,
     "position": null,
     "jersey": "10",
     "stats": {
       "GP": "10",
-      "G": "8",
+      "G": "9",
       "A": "4",
-      "PTS": "12",
-      "SOG": "8",
+      "PTS": "13",
+      "SOG": "9",
       "SOG %": "100.0",
-      "PPG": "1",
+      "PPG": "2",
       "PPA": "2",
       "SH": "2",
       "SHA": "0",
       "PEN": "4",
       "PIM": "8",
       "GW": "3",
-      "FG": "1",
-      "AVG PTS": "1.20"
+      "FG": "2",
+      "AVG PTS": "1.30"
     }
   },
   {
@@ -529,15 +529,15 @@
     "jersey": "30",
     "stats": {
       "GP": "10",
-      "MIN": "457:24",
+      "MIN": "508:24",
       "W": "4",
-      "L": "5",
+      "L": "6",
       "T": "0",
-      "SOG": "269",
-      "GA": "25",
-      "SV": "244",
-      "GAA": "2.79",
-      "SV %": ".907",
+      "SOG": "308",
+      "GA": "27",
+      "SV": "281",
+      "GAA": "2.71",
+      "SV %": ".912",
       "SO": "0"
     }
   },
@@ -716,34 +716,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.10"
-    }
-  },
-  {
-    "school_id": "black-river-falls",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Brooklyn Chapman",
-    "player_year": null,
-    "position": null,
-    "jersey": "23",
-    "stats": {
-      "GP": "10",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "3",
+      "PIM": "6",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.10"
@@ -831,6 +805,32 @@
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Brooklyn Chapman",
+    "player_year": null,
+    "position": null,
+    "jersey": "23",
+    "stats": {
+      "GP": "10",
+      "G": "0",
+      "A": "2",
+      "PTS": "2",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.20"
+    }
+  },
+  {
+    "school_id": "black-river-falls",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "Avah Reetz",
     "player_year": null,
     "position": null,
@@ -872,8 +872,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "4",
+      "PIM": "8",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.20"
@@ -915,10 +915,10 @@
     "jersey": "18",
     "stats": {
       "GP": "10",
-      "G": "1",
+      "G": "2",
       "A": "2",
-      "PTS": "3",
-      "SOG": "1",
+      "PTS": "4",
+      "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -928,7 +928,7 @@
       "PIM": "2",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.30"
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -1013,32 +1013,6 @@
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Camryn Steele",
-    "player_year": null,
-    "position": null,
-    "jersey": "24",
-    "stats": {
-      "GP": "10",
-      "G": "3",
-      "A": "4",
-      "PTS": "7",
-      "SOG": "3",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "1",
-      "SHA": "0",
-      "PEN": "7",
-      "PIM": "14",
-      "GW": "1",
-      "FG": "0",
-      "AVG PTS": "0.70"
-    }
-  },
-  {
-    "school_id": "black-river-falls",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Piper Mathison",
     "player_year": null,
     "position": null,
@@ -1090,6 +1064,32 @@
   {
     "school_id": "black-river-falls",
     "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Camryn Steele",
+    "player_year": null,
+    "position": null,
+    "jersey": "24",
+    "stats": {
+      "GP": "10",
+      "G": "4",
+      "A": "5",
+      "PTS": "9",
+      "SOG": "4",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "0",
+      "SH": "1",
+      "SHA": "0",
+      "PEN": "7",
+      "PIM": "14",
+      "GW": "2",
+      "FG": "0",
+      "AVG PTS": "0.90"
+    }
+  },
+  {
+    "school_id": "black-river-falls",
+    "sport": "girls_hockey",
     "category": "Hockey Goalie",
     "player_name": "Madi McCabe",
     "player_year": null,
@@ -1119,15 +1119,15 @@
     "jersey": "33",
     "stats": {
       "GP": "10",
-      "MIN": "458:15",
-      "W": "4",
+      "MIN": "509:15",
+      "W": "5",
       "L": "5",
       "T": "0",
-      "SOG": "164",
-      "GA": "17",
-      "SV": "147",
-      "GAA": "1.89",
-      "SV %": ".896",
+      "SOG": "199",
+      "GA": "18",
+      "SV": "181",
+      "GAA": "1.80",
+      "SV %": ".910",
       "SO": "2"
     }
   },
@@ -1166,7 +1166,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1426,7 +1426,7 @@
     "position": null,
     "jersey": "20",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1440,7 +1440,7 @@
       "PIM": "8",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.11"
+      "AVG PTS": "0.10"
     }
   },
   {
@@ -1452,7 +1452,7 @@
     "position": null,
     "jersey": "24",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1466,33 +1466,7 @@
       "PIM": "2",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.11"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Eva Wojtalewicz",
-    "player_year": null,
-    "position": null,
-    "jersey": "2",
-    "stats": {
-      "GP": "8",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.12"
+      "AVG PTS": "0.10"
     }
   },
   {
@@ -1504,6 +1478,32 @@
     "position": null,
     "jersey": "22",
     "stats": {
+      "GP": "10",
+      "G": "1",
+      "A": "1",
+      "PTS": "2",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.20"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Eva Wojtalewicz",
+    "player_year": null,
+    "position": null,
+    "jersey": "2",
+    "stats": {
       "GP": "9",
       "G": "1",
       "A": "1",
@@ -1514,8 +1514,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.22"
@@ -1530,7 +1530,7 @@
     "position": null,
     "jersey": "6",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
       "A": "2",
       "PTS": "3",
@@ -1544,7 +1544,7 @@
       "PIM": "2",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.30"
     }
   },
   {
@@ -1556,7 +1556,7 @@
     "position": null,
     "jersey": "14",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "3",
       "PTS": "3",
@@ -1570,33 +1570,7 @@
       "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
-    }
-  },
-  {
-    "school_id": "spash",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Molly Fox",
-    "player_year": null,
-    "position": null,
-    "jersey": "3",
-    "stats": {
-      "GP": "9",
-      "G": "1",
-      "A": "3",
-      "PTS": "4",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "2",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "7",
-      "PIM": "14",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.44"
+      "AVG PTS": "0.30"
     }
   },
   {
@@ -1608,7 +1582,7 @@
     "position": null,
     "jersey": "8",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -1618,11 +1592,11 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "6",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.44"
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -1634,7 +1608,7 @@
     "position": null,
     "jersey": "17",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "3",
       "A": "2",
       "PTS": "5",
@@ -1648,33 +1622,33 @@
       "PIM": "7",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.56"
+      "AVG PTS": "0.50"
     }
   },
   {
     "school_id": "spash",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Aubrey  Anderson",
+    "player_name": "Molly Fox",
     "player_year": null,
     "position": null,
-    "jersey": "12",
+    "jersey": "3",
     "stats": {
-      "GP": "9",
-      "G": "3",
-      "A": "3",
+      "GP": "10",
+      "G": "2",
+      "A": "4",
       "PTS": "6",
-      "SOG": "3",
+      "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
-      "PPA": "1",
+      "PPA": "3",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "7",
+      "PIM": "14",
       "GW": "1",
-      "FG": "1",
-      "AVG PTS": "0.67"
+      "FG": "0",
+      "AVG PTS": "0.60"
     }
   },
   {
@@ -1686,7 +1660,7 @@
     "position": null,
     "jersey": "26",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "3",
       "A": "3",
       "PTS": "6",
@@ -1696,11 +1670,11 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
+      "PEN": "4",
+      "PIM": "8",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.67"
+      "AVG PTS": "0.60"
     }
   },
   {
@@ -1712,11 +1686,11 @@
     "position": null,
     "jersey": "10",
     "stats": {
-      "GP": "9",
-      "G": "4",
+      "GP": "10",
+      "G": "5",
       "A": "3",
-      "PTS": "7",
-      "SOG": "4",
+      "PTS": "8",
+      "SOG": "5",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "0",
@@ -1726,7 +1700,7 @@
       "PIM": "2",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.78"
+      "AVG PTS": "0.80"
     }
   },
   {
@@ -1738,7 +1712,7 @@
     "position": null,
     "jersey": "9",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "3",
       "A": "5",
       "PTS": "8",
@@ -1752,7 +1726,33 @@
       "PIM": "4",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.89"
+      "AVG PTS": "0.80"
+    }
+  },
+  {
+    "school_id": "spash",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Aubrey  Anderson",
+    "player_year": null,
+    "position": null,
+    "jersey": "12",
+    "stats": {
+      "GP": "10",
+      "G": "4",
+      "A": "4",
+      "PTS": "8",
+      "SOG": "4",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "GW": "1",
+      "FG": "2",
+      "AVG PTS": "0.80"
     }
   },
   {
@@ -1764,13 +1764,13 @@
     "position": null,
     "jersey": "13",
     "stats": {
-      "GP": "8",
-      "G": "7",
+      "GP": "9",
+      "G": "8",
       "A": "1",
-      "PTS": "8",
-      "SOG": "7",
+      "PTS": "9",
+      "SOG": "8",
       "SOG %": "100.0",
-      "PPG": "1",
+      "PPG": "2",
       "PPA": "0",
       "SH": "1",
       "SHA": "0",
@@ -1790,7 +1790,7 @@
     "position": null,
     "jersey": "5",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "3",
       "A": "9",
       "PTS": "12",
@@ -1804,7 +1804,7 @@
       "PIM": "4",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "1.33"
+      "AVG PTS": "1.20"
     }
   },
   {
@@ -1816,16 +1816,16 @@
     "position": null,
     "jersey": "29",
     "stats": {
-      "GP": "9",
-      "MIN": "479:02",
-      "W": "6",
+      "GP": "10",
+      "MIN": "530:02",
+      "W": "7",
       "L": "2",
       "T": "1",
-      "SOG": "217",
-      "GA": "23",
-      "SV": "194",
-      "GAA": "2.45",
-      "SV %": ".894",
+      "SOG": "234",
+      "GA": "24",
+      "SV": "210",
+      "GAA": "2.31",
+      "SV %": ".897",
       "SO": "1"
     }
   },
@@ -2219,32 +2219,6 @@
     "school_id": "hudson",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Maren Mielke",
-    "player_year": null,
-    "position": null,
-    "jersey": "17",
-    "stats": {
-      "GP": "8",
-      "G": "0",
-      "A": "0",
-      "PTS": "0",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.00"
-    }
-  },
-  {
-    "school_id": "hudson",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Izzy Burant",
     "player_year": null,
     "position": null,
@@ -2531,6 +2505,32 @@
     "school_id": "hudson",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Maren Mielke",
+    "player_year": null,
+    "position": null,
+    "jersey": "17",
+    "stats": {
+      "GP": "8",
+      "G": "1",
+      "A": "0",
+      "PTS": "1",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.12"
+    }
+  },
+  {
+    "school_id": "hudson",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "Addison Riendeau",
     "player_year": null,
     "position": null,
@@ -2572,8 +2572,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.12"
@@ -2635,32 +2635,6 @@
     "school_id": "hudson",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Arden Fenstermacher",
-    "player_year": null,
-    "position": null,
-    "jersey": "6",
-    "stats": {
-      "GP": "8",
-      "G": "0",
-      "A": "2",
-      "PTS": "2",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "2",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.25"
-    }
-  },
-  {
-    "school_id": "hudson",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Nora Milchak",
     "player_year": null,
     "position": null,
@@ -2687,6 +2661,32 @@
     "school_id": "hudson",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
+    "player_name": "Arden Fenstermacher",
+    "player_year": null,
+    "position": null,
+    "jersey": "6",
+    "stats": {
+      "GP": "8",
+      "G": "0",
+      "A": "3",
+      "PTS": "3",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "2",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.38"
+    }
+  },
+  {
+    "school_id": "hudson",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
     "player_name": "McKenzie Williams",
     "player_year": null,
     "position": null,
@@ -2694,8 +2694,8 @@
     "stats": {
       "GP": "8",
       "G": "2",
-      "A": "0",
-      "PTS": "2",
+      "A": "1",
+      "PTS": "3",
       "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
@@ -2706,7 +2706,7 @@
       "PIM": "6",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.38"
     }
   },
   {
@@ -2728,8 +2728,8 @@
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "3",
+      "PIM": "6",
       "GW": "0",
       "FG": "0",
       "AVG PTS": "0.71"
@@ -2806,8 +2806,8 @@
       "PPA": "3",
       "SH": "0",
       "SHA": "0",
-      "PEN": "7",
-      "PIM": "14",
+      "PEN": "8",
+      "PIM": "16",
       "GW": "1",
       "FG": "1",
       "AVG PTS": "1.25"
@@ -2867,15 +2867,15 @@
     "jersey": "35",
     "stats": {
       "GP": "7",
-      "MIN": "216:52",
+      "MIN": "267:52",
       "W": "2",
-      "L": "2",
+      "L": "3",
       "T": "0",
-      "SOG": "101",
-      "GA": "10",
-      "SV": "91",
-      "GAA": "2.35",
-      "SV %": ".901",
+      "SOG": "139",
+      "GA": "16",
+      "SV": "123",
+      "GAA": "3.05",
+      "SV %": ".885",
       "SO": "1"
     }
   },
