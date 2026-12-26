@@ -1,209 +1,130 @@
-# Central Wisconsin Prep Sports Weekly — week of Dec 12–Dec 18, 2026
+# Central Wisconsin Prep Sports Weekly — week of Dec 19–Dec 25, 2026
 
 The week in central Wisconsin high school sports, from the [WPR scoreboard](https://sports.wausaupilotandreview.com/).
 
-## Boys Basketball — 58 games
+## Boys Basketball — 31 games
 
-**Saturday, December 12**
+**Saturday, December 19**
 
-- [Mosinee 85, Little Chute 90](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-12-mosinee-at-little-chute) — The Indians dropped a tight one to Little Chute 90-85 on Saturday, Dec 12.
-- [Gresham 49, Tri-County 84](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-12-gresham-at-tri-county) — The Penguins routed Gresham 84-49 to improve to 5-2 on Saturday, Dec 12.
-- [Green Bay Preble 74, D.C. Everest 65](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-12-green-bay-preble-at-dc-everest) — The Evergreens lost to Green Bay Preble 74-65 and slipped to 3-3 on Saturday, Dec 12.
-- [Waunakee 61, SPASH 64](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-12-waunakee-at-spash) — The Panthers edged Waunakee 64-61 to improve to 3-0 on Saturday, Dec 12.
+- [Mellen 58, Turtle Lake 73](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-19-mellen-at-turtle-lake) — The Granite Diggers lost to Turtle Lake 73-58 on Saturday, Dec 19.
+- [Oneida Nation 52, Menominee Nation 81](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-19-oneida-nation-at-menominee-nation) — The Eagles wrapped the regular season with a 81-52 blowout of Oneida Nation on Saturday, Dec 19.
+- [Eau Claire North 88, Wausau East 75](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-19-eau-claire-north-at-wausau-east) — The Huskies closed the regular season with a 88-75 win over Wausau East on Saturday, Dec 19.
+- [SPASH 69, Fort Atkinson 63](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-19-spash-at-fort-atkinson) — The Panthers squeaked past Fort Atkinson 69-63 in the regular-season finale on Saturday, Dec 19.
+- [Alma Center Lincoln 57, Whitehall 64](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-19-alma-center-lincoln-at-whitehall) — The Hornets lost to Whitehall 64-57 on Saturday, Dec 19.
 
-**Monday, December 14**
+**Monday, December 21**
 
-- [Lakeland 65, Wittenberg-Birnamwood 55](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-14-lakeland-at-wittenberg-birnamwood) — The Thunderbirds capped the regular season with a 65-55 win over Wittenberg-Birnamwood on Monday, Dec 14.
-- [Weyauwega-Fremont 52, Pacelli 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-14-weyauwega-fremont-at-pacelli) — The Cardinals edged Weyauwega-Fremont 54-52 to improve to 6-1 on Monday, Dec 14.
-- [Weston 79, Port Edwards 70](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-14-weston-at-port-edwards) — The Blackhawks lost to Weston 79-70 and slipped to 2-4 on Monday, Dec 14.
-- [Bowler 80, Wausaukee 47](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-14-bowler-at-wausaukee) — The Panthers routed Wausaukee 80-47 to improve to 3-3 on Monday, Dec 14.
-- [Washburn 51, South Shore 62](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-14-washburn-at-south-shore) — The Cardinals beat Washburn 62-51 to improve to 3-2 on Monday, Dec 14.
+- [Marion 28, Gillett 40](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-marion-at-gillett) — The Mustangs lost to Gillett 40-28 on Monday, Dec 21.
+- [Amherst 46, Clintonville 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-amherst-at-clintonville) — The Falcons lost to Clintonville 54-46 on Monday, Dec 21.
+- [White Lake 21, Wild Rose 69](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-white-lake-at-wild-rose) — The Wildcats closed out the regular season strong with a 69-21 drubbing of White Lake on Monday, Dec 21.
+- [Tri-County 42, Tigerton 73](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-tri-county-at-tigerton) — The Penguins fell to Tigerton 73-42 on Monday, Dec 21.
+- [Cornell 50, Gilman 85](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-cornell-at-gilman) — The Pirates routed Cornell 85-50 to improve to 3-3 on Monday, Dec 21.
+- [Shell Lake 67, Saint Croix Central 57](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-shell-lake-at-saint-croix-central) — The Lakers finished the regular season by beating Saint Croix Central 67-57 on Monday, Dec 21.
+- [Merrill 61, Wisconsin Rapids Lincoln 73](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-merrill-at-wisconsin-rapids) — The Red Raiders capped the regular season with a 73-61 win over Merrill on Monday, Dec 21.
+- [Ashland 75, Lakeland 67](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-ashland-at-lakeland) — The Thunderbirds finished the regular season with a 75-67 setback to Ashland on Monday, Dec 21.
+- [Bruce 44, South Shore 57](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-21-bruce-at-south-shore) — The Cardinals closed the regular season with a 57-44 win over Bruce on Monday, Dec 21.
 
-**Tuesday, December 15**
+**Tuesday, December 22**
 
-- [Weyauwega-Fremont 40, Rosholt 71](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-weyauwega-fremont-at-rosholt) — The Hornets routed Weyauwega-Fremont 71-40 to improve to 4-2 on Tuesday, Dec 15.
-- [Chippewa Falls 77, Wisconsin Rapids Lincoln 85](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-chippewa-falls-at-wisconsin-rapids) — The Red Raiders beat Chippewa Falls 85-77 to improve to 2-4 on Tuesday, Dec 15.
-- [Almond-Bancroft 49, Northland Lutheran 74](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-almond-bancroft-at-northland-lutheran) — The Eagles fell to Northland Lutheran 74-49 on Tuesday, Dec 15.
-- [Bowler 75, Wolf River Lutheran 36](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-bowler-at-wolf-river-lutheran) — The Panthers wrapped the regular season with a 75-36 blowout of Wolf River Lutheran on Tuesday, Dec 15.
-- [Tomahawk 59, Faith Christian Academy (Wausau) 50](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-tomahawk-at-faith-christian-academy-wausau) — The Hatchets finished the regular season by beating Faith Christian Academy (Wausau) 59-50 on Tuesday, Dec 15.
-- [Wausau West 70, Waupaca 36](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-wausau-west-at-waupaca) — The Warriors routed Waupaca 70-36 to improve to 4-2 on Tuesday, Dec 15.
-- [Colby 77, Black River Falls 91](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-colby-at-black-river-falls) — The Tigers beat Colby 91-77 to improve to 3-1 on Tuesday, Dec 15.
-- [Nekoosa 52, Spencer 35](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-nekoosa-at-spencer) — The Rockets lost to Nekoosa 52-35 and slipped to 1-5 on Tuesday, Dec 15.
-- [Iola-Scandinavia 58, Pacelli 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-iola-scandinavia-at-pacelli) — The Thunderbirds edged Pacelli 58-54 to improve to 3-2 on Tuesday, Dec 15.
-- [Greenwood 67, Pittsville 76](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-greenwood-at-pittsville) — The Panthers beat Greenwood 76-67 to improve to 1-5 on Tuesday, Dec 15.
-- [NEWCHAA 81, Marion 36](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-newchaa-at-marion) — The Mustangs fell to NEWCHAA 81-36 and slipped to 2-3 on Tuesday, Dec 15.
-- [Loyal 40, Thorp 49](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-loyal-at-thorp) — The Cardinals beat Loyal 49-40 to improve to 5-2 in Cloverbelt action on Tuesday, Dec 15.
-- [Cochrane-Fountain City 52, Neillsville 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-cochrane-fountain-city-at-neillsville) — The Warriors edged Cochrane-Fountain City 54-52 to improve to 3-1 on Tuesday, Dec 15.
-- [Eau Claire North 50, Marshfield 72](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-eau-claire-north-at-marshfield) — The Tigers routed Eau Claire North 72-50 to improve to 3-2 on Tuesday, Dec 15.
-- [Auburndale 46, Edgar 59](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-auburndale-at-edgar) — The Wildcats beat Auburndale 59-46 to improve to 3-2 overall (2-1 Marawood) on Tuesday, Dec 15.
-- [Marathon 88, Newman Catholic 23](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-marathon-at-newman-catholic) — The Raiders routed Newman Catholic 88-23 to improve to 3-1 overall (2-1 Marawood) on Tuesday, Dec 15.
-- [Stratford 30, Assumption 45](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-stratford-at-assumption) — The Wolves beat Stratford 45-30 to improve to 3-3 overall (1-1 Marawood) on Tuesday, Dec 15.
-- [Chequamegon 29, Abbotsford 77](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-chequamegon-at-abbotsford) — The Falcons routed Chequamegon 77-29 to improve to 1-4 overall (1-2 Marawood) on Tuesday, Dec 15.
-- [River Falls 70, Eau Claire Memorial 69](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-river-falls-at-eau-claire-memorial) — The Wildcats edged Eau Claire Memorial 70-69 to improve to 2-3 on Tuesday, Dec 15.
-- [Rice Lake 69, Barron 47](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-rice-lake-at-barron) — The Warriors put a bow on the regular season by routing Barron 69-47 on Tuesday, Dec 15.
-- [Rib Lake 57, Prentice 63](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-rib-lake-at-prentice) — The Buccaneers edged Rib Lake 63-57 to improve to 6-0 overall (4-0 Marawood) on Tuesday, Dec 15.
-- [Birchwood/Winter 51, Flambeau 79](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-birchwood-winter-at-flambeau) — The Falcons routed Birchwood/Winter 79-51 to improve to 2-4 on Tuesday, Dec 15.
-- [Somerset 40, Menomonie 70](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-15-somerset-at-menomonie) — The Mustangs routed Somerset 70-40 to improve to 3-2 on Tuesday, Dec 15.
+- [Tomah 67, Black River Falls 58](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-tomah-at-black-river-falls) — The Tigers dropped the regular-season finale to Tomah 67-58 on Tuesday, Dec 22.
+- [Blair-Taylor 63, Spencer 61](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-blair-taylor-at-spencer) — The Rockets dropped the regular-season finale to Blair-Taylor 63-61 on Tuesday, Dec 22.
+- [Mosinee 75, Brillion 61](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-mosinee-at-brillion) — The Indians closed the regular season with a 75-61 win over Brillion on Tuesday, Dec 22.
+- [Pittsville 29, Loyal 69](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-pittsville-at-loyal) — The Greyhounds wrapped the regular season with a 69-29 blowout of Pittsville on Tuesday, Dec 22.
+- [Rosholt 45, Iola-Scandinavia 59](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-rosholt-at-iola-scandinavia) — The Thunderbirds finished the regular season by beating Rosholt 59-45 on Tuesday, Dec 22.
+- [Clintonville 34, Wittenberg-Birnamwood 48](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-clintonville-at-wittenberg-birnamwood) — The Chargers closed the regular season with a 48-34 win over Clintonville on Tuesday, Dec 22.
+- [St. Paul Johnson 54, River Falls 62](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-st-paul-johnson-at-river-falls) — The Wildcats finished the regular season by beating St. Paul Johnson 62-54 on Tuesday, Dec 22.
+- [Glenwood City 61, Owen-Withee 71](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-glenwood-city-at-owen-withee) — The Blackhawks closed the regular season with a 71-61 win over Glenwood City on Tuesday, Dec 22.
+- [New Auburn 76, Gilman 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-new-auburn-at-gilman) — The Pirates closed the regular season on a sour note, falling 76-54 to New Auburn on Tuesday, Dec 22.
+- [Athens 53, Prentice 77](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-athens-at-prentice) — The Buccaneers closed out the regular season strong with a 77-53 drubbing of Athens on Tuesday, Dec 22.
+- [Edgar 49, Assumption 45](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-edgar-at-assumption) — The Wildcats held off Assumption 49-45 on Tuesday, Dec 22 to close the regular season.
+- [Auburndale 39, Marathon 72](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-auburndale-at-marathon) — The Raiders closed out the regular season strong with a 72-39 drubbing of Auburndale on Tuesday, Dec 22.
+- [Stratford 59, Newman Catholic 38](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-stratford-at-newman-catholic) — The Tigers put a bow on the regular season by routing Newman Catholic 59-38 on Tuesday, Dec 22.
+- [Thorp 69, Colby 57](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-thorp-at-colby) — The Cardinals finished the regular season by beating Colby 69-57 on Tuesday, Dec 22.
+- [Hudson 61, Chippewa Falls 39](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-hudson-at-chippewa-falls) — The Raiders ended the regular season on a high note, blasting Chippewa Falls 61-39 on Tuesday, Dec 22.
+- [Rice Lake 46, Menomonie 68](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-rice-lake-at-menomonie) — The Mustangs put a bow on the regular season by routing Rice Lake 68-46 on Tuesday, Dec 22.
+- [Three Lakes 79, Tomahawk 40](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-22-three-lakes-at-tomahawk) — The Hatchets limped to the playoffs after a 79-40 loss to Three Lakes on Tuesday, Dec 22.
 
-**Thursday, December 17**
+**Power Rankings top 5:** 1. Columbus Catholic (4-0) · 2. Shell Lake (4-0) · 3. Prentice (8-0) · 4. SPASH (5-0) · 5. Washburn (3-1)
 
-- [West Salem 81, Black River Falls 53](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-west-salem-at-black-river-falls) — The Tigers stumbled into the postseason with a 81-53 loss to West Salem on Thursday, Dec 17.
-- [Colby 60, Spencer 68](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-colby-at-spencer) — The Rockets closed the regular season with a 68-60 win over Colby on Thursday, Dec 17.
-- [Pittsville 53, Rosholt 64](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-pittsville-at-rosholt) — The Hornets finished the regular season by beating Pittsville 64-53 on Thursday, Dec 17.
-- [Wittenberg-Birnamwood 38, Iola-Scandinavia 53](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-wittenberg-birnamwood-at-iola-scandinavia) — The Thunderbirds capped the regular season with a 53-38 win over Wittenberg-Birnamwood on Thursday, Dec 17.
-- [Marion 31, Tigerton 89](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-marion-at-tigerton) — The Mustangs fell to Tigerton 89-31 on Thursday, Dec 17.
-- [Port Edwards 47, Tri-County 92](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-port-edwards-at-tri-county) — The Penguins closed out the regular season strong with a 92-47 drubbing of Port Edwards on Thursday, Dec 17.
-- [Greenwood 41, Loyal 82](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-greenwood-at-loyal) — The Greyhounds ended the regular season on a high note, blasting Greenwood 82-41 on Thursday, Dec 17.
-- [Neillsville 60, Owen-Withee 63](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-neillsville-at-owen-withee) — The Blackhawks squeaked past Neillsville 63-60 in the regular-season finale on Thursday, Dec 17.
-- [Columbus Catholic 91, Gilman 50](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-columbus-catholic-at-gilman) — The Dons closed out the regular season strong with a 91-50 drubbing of Gilman on Thursday, Dec 17.
-- [Washburn 61, Birchwood/Winter 49](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-washburn-at-birchwood-winter) — The Castle Guards capped the regular season with a 61-49 win over Birchwood/Winter on Thursday, Dec 17.
-- [Stanley-Boyd 55, Thorp 43](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-stanley-boyd-at-thorp) — The Cardinals closed the regular season with a 55-43 loss to Stanley-Boyd on Thursday, Dec 17.
-- [Mellen 76, Lac Courte Oreilles 25](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-mellen-at-lac-courte-oreilles) — The Granite Diggers ended the regular season on a high note, blasting Lac Courte Oreilles 76-25 on Thursday, Dec 17.
-- [South Shore 76, Butternut 36](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-17-south-shore-at-butternut) — The Cardinals ended the regular season on a high note, blasting Butternut 76-36 on Thursday, Dec 17.
+## Girls Basketball — 31 games
 
-**Friday, December 18**
+**Saturday, December 19**
 
-- [Weyauwega-Fremont 58, Manawa 74](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-weyauwega-fremont-at-manawa) — The Warhawks lost to Manawa 74-58 on Friday, Dec 18.
-- [Wisconsin Rapids Lincoln 63, Wausau East 68](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-wisconsin-rapids-at-wausau-east) — The Lumberjacks squeaked past Wisconsin Rapids Lincoln 68-63 in the regular-season finale on Friday, Dec 18.
-- [Wausau West 55, SPASH 71](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-wausau-west-at-spash) — The Panthers capped the regular season with a 71-55 win over Wausau West on Friday, Dec 18.
-- [Marshfield 83, D.C. Everest 63](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-marshfield-at-dc-everest) — The Tigers put a bow on the regular season by routing D.C. Everest 83-63 on Friday, Dec 18.
-- [Abbotsford 28, Athens 72](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-abbotsford-at-athens) — The Bluejays closed out the regular season strong with a 72-28 drubbing of Abbotsford on Friday, Dec 18.
-- [Edgar 43, Stratford 54](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-edgar-at-stratford) — The Tigers closed the regular season with a 54-43 win over Edgar on Friday, Dec 18.
-- [Assumption 37, Marathon 81](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-assumption-at-marathon) — The Raiders ended the regular season on a high note, blasting Assumption 81-37 on Friday, Dec 18.
-- [Mosinee 73, Medford 66](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-mosinee-at-medford) — The Indians capped the regular season with a 73-66 win over Medford on Friday, Dec 18.
-- [River Falls 71, Chippewa Falls 55](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-river-falls-at-chippewa-falls) — The Wildcats closed the regular season with a 71-55 win over Chippewa Falls on Friday, Dec 18.
-- [Hudson 71, Menomonie 77](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-hudson-at-menomonie) — The Mustangs held off Hudson 77-71 on Friday, Dec 18 to close the regular season.
-- [Prentice 76, Chequamegon 11](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-prentice-at-chequamegon) — The Buccaneers wrapped the regular season with a 76-11 blowout of Chequamegon on Friday, Dec 18.
-- [Frederic 68, Flambeau 44](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-frederic-at-flambeau) — The Falcons stumbled into the postseason with a 68-44 loss to Frederic on Friday, Dec 18.
-- [Shell Lake 78, Chetek-Weyerhaeuser 64](https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_basketball-2026-12-18-shell-lake-at-chetek-weyerhaeuser) — The Lakers finished the regular season by beating Chetek-Weyerhaeuser 78-64 on Friday, Dec 18.
+- [Oneida Nation 40, Menominee Nation 60](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-19-oneida-nation-at-menominee-nation) — The Eagles closed out the regular season strong with a 60-40 drubbing of Oneida Nation on Saturday, Dec 19.
+- [Edgewood 57, SPASH 53](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-19-edgewood-at-spash) — The Panthers dropped a tight one to Edgewood 57-53 and slipped to 6-1 on Saturday, Dec 19.
+- [D.C. Everest 46, La Crosse Central 50](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-19-dc-everest-at-la-crosse-central) — The Evergreens dropped a tight one to La Crosse Central 50-46 on Saturday, Dec 19.
 
-**Power Rankings top 5:** 1. Columbus Catholic (4-0) · 2. Shell Lake (3-0) · 3. SPASH (4-0) · 4. Prentice (7-0) · 5. Washburn (3-1)
+**Monday, December 21**
 
-## Girls Basketball — 51 games
+- [Bruce 46, South Shore 37](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-bruce-at-south-shore) — The Red Raiders finished the regular season by beating South Shore 46-37 on Monday, Dec 21.
+- [Thorp 41, Flambeau 48](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-thorp-at-flambeau) — The Falcons finished the regular season by beating Thorp 48-41 on Monday, Dec 21.
+- [Colby 56, Marathon 80](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-colby-at-marathon) — The Raiders wrapped the regular season with a 80-56 blowout of Colby on Monday, Dec 21.
+- [New Richmond 89, Somerset 45](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-new-richmond-at-somerset) — The Tigers closed out the regular season strong with a 89-45 drubbing of Somerset on Monday, Dec 21.
+- [Prentice 38, Three Lakes/Phelps 62](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-prentice-at-three-lakes-phelps) — The Buccaneers fell to Three Lakes/Phelps 62-38 on Monday, Dec 21.
+- [Hurley 49, Ironwood 33](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-hurley-at-ironwood) — The NorthStars finished the regular season by beating Ironwood 49-33 on Monday, Dec 21.
+- [Northland Pines 56, Phillips 48](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-northland-pines-at-phillips) — The Eagles finished the regular season by beating Phillips 56-48 on Monday, Dec 21.
+- [Regis 84, River Falls 51](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-regis-at-river-falls) — The Wildcats limped to the playoffs after a 84-51 loss to Regis on Monday, Dec 21.
+- [Marion 48, Gillett 58](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-21-marion-at-gillett) — The Mustangs lost to Gillett 58-48 on Monday, Dec 21.
 
-**Saturday, December 12**
+**Tuesday, December 22**
 
-- [Saint Croix Central 39, Rice Lake 56](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-12-saint-croix-central-at-rice-lake) — The Warriors beat Saint Croix Central 56-39 to improve to 6-1 on Saturday, Dec 12.
-- [Coleman 48, Newman Catholic 70](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-12-coleman-at-newman-catholic) — The Cardinals routed Coleman 70-48 to improve to 3-4 on Saturday, Dec 12.
-- [New Richmond 69, Superior 62](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-12-new-richmond-at-superior) — The Tigers capped the regular season with a 69-62 win over Superior on Saturday, Dec 12.
+- [Tomah 81, Black River Falls 56](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-tomah-at-black-river-falls) — The Tigers limped to the playoffs after a 81-56 loss to Tomah on Tuesday, Dec 22.
+- [Rosholt 14, Iola-Scandinavia 81](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-rosholt-at-iola-scandinavia) — The Thunderbirds wrapped the regular season with a 81-14 blowout of Rosholt on Tuesday, Dec 22.
+- [New Auburn 35, Gilman 52](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-new-auburn-at-gilman) — The Pirates finished the regular season by beating New Auburn 52-35 on Tuesday, Dec 22.
+- [Newman Catholic 58, Wabeno/Laona 65](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-newman-catholic-at-wabeno-laona) — The Cardinals lost to Wabeno/Laona 65-58 on Tuesday, Dec 22.
+- [Three Lakes/Phelps 50, Tomahawk 37](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-three-lakes-phelps-at-tomahawk) — The Hatchets closed the regular season with a 50-37 loss to Three Lakes/Phelps on Tuesday, Dec 22.
+- [Wausau East 32, New London 49](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-wausau-east-at-new-london) — The Lumberjacks lost to New London 49-32 on Tuesday, Dec 22.
+- [Weyauwega-Fremont 50, Nekoosa 30](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-weyauwega-fremont-at-nekoosa) — The Warhawks put a bow on the regular season by routing Nekoosa 50-30 on Tuesday, Dec 22.
+- [Ashland 39, Chequamegon 81](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-ashland-at-chequamegon) — The Screaming Eagles closed out the regular season strong with a 81-39 drubbing of Ashland on Tuesday, Dec 22.
+- [Shiocton 58, Wild Rose 44](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-shiocton-at-wild-rose) — The Wildcats dropped the regular-season finale to Shiocton 58-44 on Tuesday, Dec 22.
+- [Superior 43, Northwestern 68](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-superior-at-northwestern) — The Spartans fell to Northwestern 68-43 on Tuesday, Dec 22.
+- [Waupaca 9, Denmark 71](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-waupaca-at-denmark) — The Comets fell to Denmark 71-9 on Tuesday, Dec 22.
+- [SPASH 82, Wausau West 22](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-spash-at-wausau-west) — The Panthers ended the regular season on a high note, blasting Wausau West 82-22 on Tuesday, Dec 22.
+- [Holmen 30, D.C. Everest 50](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-holmen-at-dc-everest) — The Evergreens ended the regular season on a high note, blasting Holmen 50-30 on Tuesday, Dec 22.
+- [Marshfield 62, Medford 58](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-marshfield-at-medford) — The Tigers held off Medford 62-58 on Tuesday, Dec 22 to close the regular season.
+- [La Crosse Central 53, Wisconsin Rapids Lincoln 34](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-la-crosse-central-at-wisconsin-rapids) — The Red Raiders finished the regular season with a 53-34 setback to La Crosse Central on Tuesday, Dec 22.
+- [Assumption 47, Athens 51](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-assumption-at-athens) — The Bluejays held off Assumption 51-47 on Tuesday, Dec 22 to close the regular season.
+- [Spencer 29, Edgar 59](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-spencer-at-edgar) — The Wildcats closed out the regular season strong with a 59-29 drubbing of Spencer on Tuesday, Dec 22.
+- [Menomonie 43, Rice Lake 85](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-menomonie-at-rice-lake) — The Warriors put a bow on the regular season by routing Menomonie 85-43 on Tuesday, Dec 22.
+- [Columbus Catholic 60, Auburndale 43](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-22-columbus-catholic-at-auburndale) — The Dons finished the regular season by beating Auburndale 60-43 on Tuesday, Dec 22.
 
-**Monday, December 14**
+**Power Rankings top 5:** 1. Neillsville (8-0) · 2. Columbus Catholic (7-1) · 3. Hudson (5-1) · 4. Hurley (6-2) · 5. Rice Lake (8-1)
 
-- [Pittsville 60, Black River Falls 64](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-pittsville-at-black-river-falls) — The Tigers squeaked past Pittsville 64-60 in the regular-season finale on Monday, Dec 14.
-- [Chippewa Falls 45, Wisconsin Rapids Lincoln 23](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-chippewa-falls-at-wisconsin-rapids) — The Cardinals wrapped the regular season with a 45-23 blowout of Wisconsin Rapids Lincoln on Monday, Dec 14.
-- [Newman Catholic 60, Northland Lutheran 22](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-newman-catholic-at-northland-lutheran) — The Cardinals routed Northland Lutheran 60-22 to improve to 4-4 on Monday, Dec 14.
-- [Prentice 25, Wabeno/Laona 80](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-prentice-at-wabeno-laona) — The Buccaneers fell to Wabeno/Laona 80-25 on Monday, Dec 14.
-- [Chequamegon 76, Drummond 23](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-chequamegon-at-drummond) — The Screaming Eagles routed Drummond 76-23 to improve to 2-4 on Monday, Dec 14.
-- [Mosinee 58, SPASH 69](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-mosinee-at-spash) — The Panthers beat Mosinee 69-58 to improve to 5-0 on Monday, Dec 14.
-- [Edgar 63, Athens 29](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-edgar-at-athens) — The Wildcats routed Athens 63-29 to improve to 4-4 overall (4-2 Marawood) on Monday, Dec 14.
-- [Washburn 33, South Shore 36](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-14-washburn-at-south-shore) — The Cardinals held off Washburn 36-33 on Monday, Dec 14 to close the regular season.
+## Boys Hockey — 17 games
 
-**Tuesday, December 15**
+**Saturday, December 19**
 
-- [Birchwood/Winter 61, Flambeau 49](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-birchwood-winter-at-flambeau) — The Falcons lost to Birchwood/Winter 61-49 and slipped to 0-6 on Tuesday, Dec 15.
-- [Colby 13, Neillsville 97](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-colby-at-neillsville) — The Warriors ended the regular season on a high note, blasting Colby 97-13 on Tuesday, Dec 15.
-- [Bonduel 54, Iola-Scandinavia 42](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-bonduel-at-iola-scandinavia) — The Thunderbirds lost to Bonduel 54-42 and slipped to 3-5 on Tuesday, Dec 15.
-- [Menominee Nation 48, Wittenberg-Birnamwood 68](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-menominee-nation-at-wittenberg-birnamwood) — The Chargers routed Menominee Nation 68-48 to improve to 6-2 on Tuesday, Dec 15.
-- [Port Edwards 41, Rosholt 39](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-port-edwards-at-rosholt) — The Blackhawks held off Rosholt 41-39 on Tuesday, Dec 15 to close the regular season.
-- [NEWCHAA 34, Marion 55](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-newchaa-at-marion) — The Mustangs ended the regular season on a high note, blasting NEWCHAA 55-34 on Tuesday, Dec 15.
-- [Waupaca 34, Ripon 49](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-waupaca-at-ripon) — The Comets lost to Ripon 49-34 on Tuesday, Dec 15.
-- [Loyal 47, Owen-Withee 28](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-loyal-at-owen-withee) — The Greyhounds closed the regular season with a 47-28 win over Owen-Withee on Tuesday, Dec 15.
-- [Greenwood 20, Gilman 57](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-greenwood-at-gilman) — The Pirates put a bow on the regular season by routing Greenwood 57-20 on Tuesday, Dec 15.
-- [Thorp 18, Fall Creek 65](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-thorp-at-fall-creek) — The Cardinals fell to Fall Creek 65-18 on Tuesday, Dec 15.
-- [Antigo 25, Wausau East 33](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-antigo-at-wausau-east) — The Lumberjacks beat Antigo 33-25 to improve to 3-3 on Tuesday, Dec 15.
-- [Wausau West 55, Tomahawk 43](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-wausau-west-at-tomahawk) — The Warriors finished the regular season by beating Tomahawk 55-43 on Tuesday, Dec 15.
-- [Medford 49, D.C. Everest 57](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-medford-at-dc-everest) — The Evergreens beat Medford 57-49 to improve to 4-3 on Tuesday, Dec 15.
-- [Marshfield 68, Eau Claire North 38](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-marshfield-at-eau-claire-north) — The Tigers routed Eau Claire North 68-38 to improve to 4-4 on Tuesday, Dec 15.
-- [Marathon 42, Stratford 35](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-marathon-at-stratford) — The Raiders capped the regular season with a 42-35 win over Stratford on Tuesday, Dec 15.
-- [Eau Claire Memorial 81, River Falls 19](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-eau-claire-memorial-at-river-falls) — The Old Abes wrapped the regular season with a 81-19 blowout of River Falls on Tuesday, Dec 15.
-- [Como Park 43, Hudson 90](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-como-park-at-hudson) — The Raiders ended the regular season on a high note, blasting Como Park 90-43 on Tuesday, Dec 15.
-- [Proctor High School 102, Superior 33](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-proctor-high-school-at-superior) — The Spartans closed the regular season on a sour note, falling 102-33 to Proctor High School on Tuesday, Dec 15.
-- [Florence 64, Northland Pines 53](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-15-florence-at-northland-pines) — The Eagles dropped the regular-season finale to Florence 64-53 on Tuesday, Dec 15.
+- [Bears Coop 6, Lakeland 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-bears-coop-at-lakeland) — The Thunderbirds closed the regular season on a sour note, falling 6-0 to Bears Coop on Saturday, Dec 19. Goalie Charlie Morris stopped 37 of 43 shots (.860).
+- [Viroqua Co-op 2, Menomonie 9](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-viroqua-co-op-at-menomonie) — The Mustangs routed Viroqua Co-op 9-2 to improve to 3-5 on Saturday, Dec 19. D Jaxon Giertz (JR) racked up 4 points (2G, 2A).
+- [Tomahawk 6, Merrill 5](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-tomahawk-at-merrill) — The Hatchets edged Merrill 6-5 to improve to 6-2 overall (4-0 Great Northern) on Saturday, Dec 19. Goalie Hudson Seymour (A) (JR) stopped 47 of 52 shots (.904).
+- [New Richmond 1, Chaska 3](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-new-richmond-at-chaska) — The Tigers lost to Chaska 3-1 on Saturday, Dec 19. Goalie Drake Bowman (A) (SR) stopped 21 of 23 shots (.913).
+- [Wisconsin Rapids Lincoln 3, Antigo 2](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-wisconsin-rapids-at-antigo) — The Red Raiders edged Antigo 3-2 to improve to 6-4 on Saturday, Dec 19. Goalie Gavin Clendenning stopped 42 of 44 shots (.955).
+- [Eau Claire Memorial 0, SPASH 5](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-19-eau-claire-memorial-at-spash) — The Panthers routed Eau Claire Memorial 5-0 to improve to 8-0 on Saturday, Dec 19. Goalie Calvin McKnight (JR) stopped all 29 shots for the shutout.
 
-**Thursday, December 17**
+**Monday, December 21**
 
-- [Washburn 46, Birchwood/Winter 74](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-washburn-at-birchwood-winter) — The Castle Guards fell to Birchwood/Winter 74-46 on Thursday, Dec 17.
-- [Stratford 35, Bonduel 40](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-stratford-at-bonduel) — The Tigers dropped a tight one to Bonduel 40-35 on Thursday, Dec 17.
-- [Shiocton 74, Almond-Bancroft 38](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-shiocton-at-almond-bancroft) — The Eagles closed the regular season on a sour note, falling 74-38 to Shiocton on Thursday, Dec 17.
-- [New Auburn 34, Greenwood 31](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-new-auburn-at-greenwood) — The Indians closed the regular season with a 34-31 loss to New Auburn on Thursday, Dec 17.
-- [SPASH 61, Madison La Follette 56](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-spash-at-madison-la-follette) — The Panthers edged Madison La Follette 61-56 on Thursday, Dec 17 to cap the regular season.
-- [Rib Lake 50, Athens 37](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-rib-lake-at-athens) — The Redmen finished the regular season by beating Athens 50-37 on Thursday, Dec 17.
-- [Assumption 20, Auburndale 49](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-assumption-at-auburndale) — The Eagles closed out the regular season strong with a 49-20 drubbing of Assumption on Thursday, Dec 17.
-- [Phillips 52, Chequamegon 39](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-17-phillips-at-chequamegon) — The Loggers capped the regular season with a 52-39 win over Chequamegon on Thursday, Dec 17.
+- [Marquette 4, D.C. Everest 5](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-21-marquette-at-dc-everest) — The Evergreens edged Marquette 5-4 to improve to 1-7 on Monday, Dec 21. Goalie Jaxson Wolff stopped 53 of 57 shots (.930).
+- [Wisconsin Rapids Lincoln 3, Shawano/Bonduel 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-21-wisconsin-rapids-at-shawano-bonduel) — The Red Raiders finished the regular season by beating Shawano/Bonduel 3-0 on Monday, Dec 21. Goalie Gavin Clendenning stopped all 21 shots for the shutout.
+- [Chippewa Falls 6, Baldwin-Woodville/Saint Croix Central 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-21-chippewa-falls-at-baldwin-woodville-saint-croix-central) — The Cardinals wrapped the regular season with a 6-0 blowout of Baldwin-Woodville/Saint Croix Central on Monday, Dec 21. F Matt Frenette racked up 3 points (1G, 2A).
 
-**Friday, December 18**
+**Tuesday, December 22**
 
-- [Frederic 32, Flambeau 47](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-frederic-at-flambeau) — The Falcons closed the regular season with a 47-32 win over Frederic on Friday, Dec 18.
-- [Owen-Withee 53, Spencer 19](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-owen-withee-at-spencer) — The Blackhawks closed out the regular season strong with a 53-19 drubbing of Spencer on Friday, Dec 18.
-- [Columbus Catholic 71, Colby 19](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-columbus-catholic-at-colby) — The Dons ended the regular season on a high note, blasting Colby 71-19 on Friday, Dec 18.
-- [Wittenberg-Birnamwood 57, Iola-Scandinavia 28](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-wittenberg-birnamwood-at-iola-scandinavia) — The Chargers closed out the regular season strong with a 57-28 drubbing of Iola-Scandinavia on Friday, Dec 18.
-- [White Lake 18, Bowler 38](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-white-lake-at-bowler) — The Panthers put a bow on the regular season by routing White Lake 38-18 on Friday, Dec 18.
-- [Marinette 67, Waupaca 17](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-marinette-at-waupaca) — The Comets stumbled into the postseason with a 67-17 loss to Marinette on Friday, Dec 18.
-- [Elk Mound 67, Thorp 30](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-elk-mound-at-thorp) — The Cardinals stumbled into the postseason with a 67-30 loss to Elk Mound on Friday, Dec 18.
-- [Wausau East 30, Wisconsin Rapids Lincoln 36](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-wausau-east-at-wisconsin-rapids) — The Red Raiders edged Wausau East 36-30 on Friday, Dec 18 to cap the regular season.
-- [D.C. Everest 35, Marshfield 31](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-dc-everest-at-marshfield) — The Evergreens edged Marshfield 35-31 on Friday, Dec 18 to cap the regular season.
-- [Newman Catholic 29, Edgar 57](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-newman-catholic-at-edgar) — The Wildcats closed out the regular season strong with a 57-29 drubbing of Newman Catholic on Friday, Dec 18.
-- [Merrill 74, Tomahawk 66](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-merrill-at-tomahawk) — The Bluejays closed the regular season with a 74-66 win over Tomahawk on Friday, Dec 18.
-- [Eau Claire North 20, Rice Lake 75](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-eau-claire-north-at-rice-lake) — The Warriors wrapped the regular season with a 75-20 blowout of Eau Claire North on Friday, Dec 18.
-- [Weyauwega-Fremont 32, Manawa 45](https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_basketball-2026-12-18-weyauwega-fremont-at-manawa) — The Warhawks lost to Manawa 45-32 on Friday, Dec 18.
+- [Tomah/Sparta 6, D.C. Everest 2](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-tomah-sparta-at-dc-everest) — The Evergreens dropped the regular-season finale to Tomah/Sparta 6-2 on Tuesday, Dec 22. Goalie Jaxson Wolff stopped 36 of 42 shots (.857).
+- [Menomonie 5, Black River Falls 2](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-menomonie-at-black-river-falls) — The Mustangs capped the regular season with a 5-2 win over Black River Falls on Tuesday, Dec 22. Goalie Ed Dowd (SR) stopped 36 of 38 shots (.947).
+- [Northland Pines 2, Marshfield 1](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-northland-pines-at-marshfield) — The Eagles squeaked past Marshfield 2-1 in the regular-season finale on Tuesday, Dec 22.
+- [SPASH 4, Neenah Co-op 1](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-spash-at-neenah-co-op) — The Panthers finished the regular season by beating Neenah Co-op 4-1 on Tuesday, Dec 22. Goalie Calvin McKnight (JR) stopped 20 of 21 shots (.952).
+- [Tomahawk 5, Medford 1](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-tomahawk-at-medford) — The Hatchets capped the regular season with a 5-1 win over Medford on Tuesday, Dec 22. F Cole Peterson (JR) racked up 3 points (1G, 2A).
+- [Shawano/Bonduel 5, Antigo 4](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-shawano-bonduel-at-antigo) — The Red Robins finished the regular season with a 5-4 setback to Shawano/Bonduel on Tuesday, Dec 22. Goalie Austin Martinson (SO) stopped 37 of 42 shots (.881).
+- [Northern Edge 3, New Richmond 9](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-northern-edge-at-new-richmond) — The Tigers wrapped the regular season with a 9-3 blowout of Northern Edge on Tuesday, Dec 22. F Garrett Firle (SO) racked up 3 points (3G, 0A).
+- [Waupaca 3, Waupun 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-22-waupaca-at-waupun) — The Comets lost to Waupun 6-3 on Tuesday, Dec 22.
 
-**Power Rankings top 5:** 1. Neillsville (8-0) · 2. SPASH (6-0) · 3. Columbus Catholic (6-1) · 4. Hudson (4-1) · 5. Pacelli (4-0)
+**Power Rankings top 5:** 1. Superior (3-0) · 2. SPASH (9-0) · 3. Hudson (4-0) · 4. Marshfield (6-1) · 5. Merrill (7-1)
 
-## Boys Hockey — 23 games
+## Girls Hockey — 1 game
 
-**Saturday, December 12**
+**Tuesday, December 22**
 
-- [Northland Pines 7, Rice Lake 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-12-northland-pines-at-rice-lake) — The Eagles routed Rice Lake 7-0 to improve to 5-1 on Saturday, Dec 12. Chayce Jellen racked up 4 points (2G, 2A).
-- [Neenah Co-op 7, Eau Claire North 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-12-neenah-co-op-at-eau-claire-north) — The Huskies fell to Neenah Co-op 7-0 and slipped to 1-4 on Saturday, Dec 12. Goalie Carter Duss (SR) stopped 51 of 58 shots (.879).
-- [Merrill 13, D.C. Everest 4](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-12-merrill-at-dc-everest) — The Bluejays routed D.C. Everest 13-4 to improve to 6-0 on Saturday, Dec 12. Goalie Aiden Hotchkiss (SR) stopped 28 of 32 shots (.875).
-- [Stoughton Co-op 3, Black River Falls 4](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-12-stoughton-co-op-at-black-river-falls) — The Tigers edged Stoughton Co-op 4-3 to improve to 2-4 on Saturday, Dec 12.
-
-**Tuesday, December 15**
-
-- [Chippewa Falls 2, Hudson 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-chippewa-falls-at-hudson) — The Raiders capped the regular season with a 6-2 win over Chippewa Falls on Tuesday, Dec 15. Goalie Taylor Smith (JR) stopped 26 of 29 shots (.897).
-- [D.C. Everest 0, Mosinee 15](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-dc-everest-at-mosinee) — The Indians routed D.C. Everest 15-0 to improve to 3-1 on Tuesday, Dec 15. Goalie Rylan Kahon (SR) stopped all 20 shots for the shutout.
-- [Viroqua Co-op 3, Black River Falls 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-viroqua-co-op-at-black-river-falls) — The Tigers beat Viroqua Co-op 6-3 to improve to 3-4 on Tuesday, Dec 15.
-- [Marshfield 8, Chequamegon Co-op 3](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-marshfield-at-chequamegon-co-op) — The Tigers routed Chequamegon Co-op 8-3 to improve to 5-0 on Tuesday, Dec 15. Goalie Neil Mullins (SR) stopped 21 of 24 shots (.875).
-- [Eau Claire North 3, Wisconsin Rapids Lincoln 2](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-eau-claire-north-at-wisconsin-rapids) — The Huskies edged Wisconsin Rapids Lincoln 3-2 to improve to 2-4 on Tuesday, Dec 15. Goalie Carter Duss (SR) stopped 23 of 25 shots (.920).
-- [Waupaca 1, Tomahawk 7](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-waupaca-at-tomahawk) — The Hatchets routed Waupaca 7-1 to improve to 4-2 overall (3-0 Great Northern) on Tuesday, Dec 15. F Breck Stromberg (SO) racked up 5 points (2G, 3A).
-- [Northland Pines 4, Medford 2](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-northland-pines-at-medford) — The Eagles beat Medford 4-2 to improve to 6-1 overall (4-0 Great Northern) on Tuesday, Dec 15. Bodie Bakken racked up 2 points (1G, 1A).
-- [Amery Co-op 2, River Falls 7](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-amery-co-op-at-river-falls) — The Wildcats put a bow on the regular season by routing Amery Co-op 7-2 on Tuesday, Dec 15. Goalie Rhys Hoeft (JR) stopped 23 of 24 shots (.958).
-- [Menomonie 4, Altoona Co-op 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-15-menomonie-at-altoona-co-op) — The Mustangs lost to Altoona Co-op 6-4 on Tuesday, Dec 15. F Brekkin Cody (JR) racked up 2 points (1G, 1A).
-
-**Thursday, December 17**
-
-- [Wausau West 1, SPASH 8](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-wausau-west-at-spash) — The Panthers ended the regular season on a high note, blasting Wausau West 8-1 on Thursday, Dec 17. Goalie Calvin McKnight (JR) stopped 21 of 22 shots (.955).
-- [Marshfield 8, D.C. Everest 3](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-marshfield-at-dc-everest) — The Tigers ended the regular season on a high note, blasting D.C. Everest 8-3 on Thursday, Dec 17. F Wyatt Fischer (JR) racked up 6 points (4G, 2A).
-- [West Salem/Bangor 3, Black River Falls 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-west-salem-bangor-at-black-river-falls) — The Tigers finished the regular season by beating West Salem/Bangor 6-3 on Thursday, Dec 17.
-- [Wisconsin Rapids Lincoln 8, Waupaca 1](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-wisconsin-rapids-at-waupaca) — The Red Raiders ended the regular season on a high note, blasting Waupaca 8-1 on Thursday, Dec 17.
-- [Altoona Co-op 4, Mosinee 1](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-altoona-co-op-at-mosinee) — The Indians dropped the regular-season finale to Altoona Co-op 4-1 on Thursday, Dec 17.
-- [Medford 6, Barron Co-op 3](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-medford-at-barron-co-op) — The Raiders capped the regular season with a 6-3 win over Barron Co-op on Thursday, Dec 17. Goalie Cashton Reis (SO) stopped 30 of 33 shots (.909).
-- [Merrill 7, Northland Pines 6](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-merrill-at-northland-pines) — The Bluejays held off Northland Pines 7-6 on Thursday, Dec 17 to close the regular season.
-- [New Richmond 6, Eau Claire North 0](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-new-richmond-at-eau-claire-north) — The Tigers closed out the regular season strong with a 6-0 drubbing of Eau Claire North on Thursday, Dec 17. F Brooks Posel (JR) racked up 3 points (1G, 2A).
-- [Amery Co-op 1, Chippewa Falls 9](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-17-amery-co-op-at-chippewa-falls) — The Cardinals closed out the regular season strong with a 9-1 drubbing of Amery Co-op on Thursday, Dec 17.
-
-**Friday, December 18**
-
-- [West Bend West Co-op 1, Tomahawk 3](https://sports.wausaupilotandreview.com/#/boys_hockey/game/boys_hockey-2026-12-18-west-bend-west-co-op-at-tomahawk) — The Hatchets finished the regular season by beating West Bend West Co-op 3-1 on Friday, Dec 18. Goalie Hudson Seymour (A) (JR) stopped 29 of 30 shots (.967).
-
-**Power Rankings top 5:** 1. Superior (3-0) · 2. SPASH (7-0) · 3. Hudson (4-0) · 4. Merrill (7-0) · 5. Marshfield (6-0)
-
-## Girls Hockey — 6 games
-
-**Saturday, December 12**
-
-- [Sauk Prairie Co-op 0, Northland Pines 3](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-12-sauk-prairie-co-op-at-northland-pines) — The Eagles beat Sauk Prairie Co-op 3-0 to improve to 4-2 on Saturday, Dec 12. Lilly Tomlanovich racked up 2 points (1G, 1A).
-- [Hudson 5, Central Wisconsin Storm 2](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-12-hudson-at-central-wisconsin-storm) — The Raiders finished the regular season by beating Central Wisconsin Storm 5-2 on Saturday, Dec 12. Goalie Paige Kowalsky stopped 26 of 28 shots (.929).
-- [Stoughton Co-op 12, Medford 0](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-12-stoughton-co-op-at-medford) — The Raiders fell to Stoughton Co-op 12-0 and slipped to 0-5 on Saturday, Dec 12. Goalie Chloe Pipkorn stopped 30 of 42 shots (.714).
-
-**Tuesday, December 15**
-
-- [Xavier Co-op 2, Central Wisconsin Storm 1](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-15-xavier-co-op-at-central-wisconsin-storm) — The Storm dropped a tight one to Xavier Co-op 2-1 and slipped to 3-5 on Tuesday, Dec 15. Goalie Taylor Simonson stopped 21 of 23 shots (.913).
-- [Northland Pines 9, Medford 0](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-15-northland-pines-at-medford) — The Eagles put a bow on the regular season by routing Medford 9-0 on Tuesday, Dec 15. Lilly Beitler racked up 3 points (1G, 2A).
-
-**Thursday, December 17**
-
-- [Central Wisconsin Storm 4, Chippewa Falls Co-op 1](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-17-central-wisconsin-storm-at-chippewa-falls-co-op) — The Storm capped the regular season with a 4-1 win over Chippewa Falls Co-op on Thursday, Dec 17. Goalie Taylor Simonson stopped 30 of 31 shots (.968).
+- [Black River Falls 2, Central Wisconsin Storm 1](https://sports.wausaupilotandreview.com/#/girls_hockey/game/girls_hockey-2026-12-22-black-river-falls-at-central-wisconsin-storm) — The Tigers held off Central Wisconsin Storm 2-1 on Tuesday, Dec 22 to close the regular season. Goalie Jessi Berg stopped 34 of 35 shots (.971).
 
 ---
 
