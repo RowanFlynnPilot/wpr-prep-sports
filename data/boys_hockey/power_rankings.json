@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-28T00:09:28.773748-06:00",
+  "generated_at": "2026-12-28T10:27:50.358257-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -119,7 +119,7 @@
       "sos": 0.3903,
       "avg_margin_capped": 2.11,
       "score": 62.55,
-      "movement": 2
+      "movement": 0
     },
     {
       "rank": 10,
@@ -145,7 +145,7 @@
       "sos": 0.5229,
       "avg_margin_capped": 0.45,
       "score": 57.39,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 12,
@@ -158,7 +158,7 @@
       "sos": 0.6602,
       "avg_margin_capped": 0.25,
       "score": 56.23,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 13,
@@ -171,7 +171,7 @@
       "sos": 0.2778,
       "avg_margin_capped": 1.83,
       "score": 53.47,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 14,
@@ -184,7 +184,7 @@
       "sos": 0.6597,
       "avg_margin_capped": -0.44,
       "score": 52.26,
-      "movement": -5
+      "movement": 0
     },
     {
       "rank": 15,
@@ -223,7 +223,7 @@
       "sos": 0.5779,
       "avg_margin_capped": 0.0,
       "score": 42.73,
-      "movement": null
+      "movement": 0
     },
     {
       "rank": 18,
@@ -249,7 +249,7 @@
       "sos": 0.8294,
       "avg_margin_capped": -3.67,
       "score": 36.81,
-      "movement": 1
+      "movement": 0
     },
     {
       "rank": 20,
@@ -262,7 +262,7 @@
       "sos": 0.5827,
       "avg_margin_capped": -2.89,
       "score": 34.56,
-      "movement": -3
+      "movement": 0
     },
     {
       "rank": 21,
@@ -275,7 +275,7 @@
       "sos": 0.5455,
       "avg_margin_capped": -1.83,
       "score": 33.67,
-      "movement": -2
+      "movement": 0
     },
     {
       "rank": 22,
@@ -288,7 +288,7 @@
       "sos": 0.7778,
       "avg_margin_capped": -5.0,
       "score": 27.22,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 23,
@@ -301,7 +301,7 @@
       "sos": 0.7222,
       "avg_margin_capped": -4.5,
       "score": 26.53,
-      "movement": -1
+      "movement": 0
     },
     {
       "rank": 24,
@@ -314,7 +314,7 @@
       "sos": 0.5198,
       "avg_margin_capped": -4.5,
       "score": 19.44,
-      "movement": -1
+      "movement": 0
     }
   ]
 }
