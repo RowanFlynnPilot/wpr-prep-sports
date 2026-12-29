@@ -1,20 +1,20 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-28T10:25:35.299190-06:00",
+  "generated_at": "2026-12-28T19:07:46.317984-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
       "rank": 1,
       "school_id": "neillsville",
       "school_name": "Neillsville",
-      "wins": 8,
+      "wins": 9,
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
       "sos": 0.5945,
-      "avg_margin_capped": 19.88,
-      "score": 83.25,
+      "avg_margin_capped": 20.44,
+      "score": 83.53,
       "movement": 0
     },
     {
@@ -155,9 +155,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.75,
-      "sos": 0.5563,
+      "sos": 0.554,
       "avg_margin_capped": 13.0,
-      "score": 68.47,
+      "score": 68.39,
       "movement": 0
     },
     {
@@ -246,9 +246,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.7778,
-      "sos": 0.3107,
+      "sos": 0.3077,
       "avg_margin_capped": 10.0,
-      "score": 59.49,
+      "score": 59.38,
       "movement": 0
     },
     {
@@ -298,9 +298,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.3213,
+      "sos": 0.3193,
       "avg_margin_capped": 8.56,
-      "score": 54.69,
+      "score": 54.62,
       "movement": 0
     },
     {
@@ -493,9 +493,9 @@
       "losses": 6,
       "ties": 0,
       "win_pct": 0.4,
-      "sos": 0.4865,
+      "sos": 0.484,
       "avg_margin_capped": -2.9,
-      "score": 44.08,
+      "score": 43.99,
       "movement": 0
     },
     {
@@ -558,9 +558,9 @@
       "losses": 6,
       "ties": 0,
       "win_pct": 0.4,
-      "sos": 0.429,
+      "sos": 0.4267,
       "avg_margin_capped": -7.2,
-      "score": 39.91,
+      "score": 39.84,
       "movement": 0
     },
     {
@@ -630,19 +630,6 @@
     },
     {
       "rank": 49,
-      "school_id": "chequamegon",
-      "school_name": "Chequamegon",
-      "wins": 3,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 0.375,
-      "sos": 0.3673,
-      "avg_margin_capped": -3.88,
-      "score": 38.42,
-      "movement": 0
-    },
-    {
-      "rank": 50,
       "school_id": "colby",
       "school_name": "Colby",
       "wins": 3,
@@ -652,7 +639,20 @@
       "sos": 0.4749,
       "avg_margin_capped": -8.11,
       "score": 38.4,
-      "movement": 0
+      "movement": 1
+    },
+    {
+      "rank": 50,
+      "school_id": "chequamegon",
+      "school_name": "Chequamegon",
+      "wins": 3,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.375,
+      "sos": 0.3644,
+      "avg_margin_capped": -3.88,
+      "score": 38.31,
+      "movement": -1
     },
     {
       "rank": 51,
@@ -724,12 +724,12 @@
       "school_id": "phillips",
       "school_name": "Phillips",
       "wins": 1,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "win_pct": 0.1429,
+      "win_pct": 0.125,
       "sos": 0.5616,
-      "avg_margin_capped": -13.29,
-      "score": 31.23,
+      "avg_margin_capped": -12.0,
+      "score": 31.16,
       "movement": 0
     },
     {

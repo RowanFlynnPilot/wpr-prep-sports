@@ -6,6 +6,18 @@
     "division": null,
     "rows": [
       {
+        "school_id": "marshfield",
+        "name": "Marshfield",
+        "conference_wins": 2,
+        "conference_losses": 0,
+        "conference_ties": 0,
+        "overall_wins": 5,
+        "overall_losses": 2,
+        "overall_ties": 0,
+        "points_for": 518,
+        "points_against": 420
+      },
+      {
         "school_id": "spash",
         "name": "SPASH",
         "conference_wins": 2,
@@ -16,18 +28,6 @@
         "overall_ties": 0,
         "points_for": 354,
         "points_against": 289
-      },
-      {
-        "school_id": "marshfield",
-        "name": "Marshfield",
-        "conference_wins": 2,
-        "conference_losses": 0,
-        "conference_ties": 0,
-        "overall_wins": 4,
-        "overall_losses": 2,
-        "overall_ties": 0,
-        "points_for": 444,
-        "points_against": 364
       },
       {
         "school_id": "wausau-west",
@@ -60,10 +60,10 @@
         "conference_losses": 2,
         "conference_ties": 0,
         "overall_wins": 3,
-        "overall_losses": 4,
+        "overall_losses": 5,
         "overall_ties": 0,
-        "points_for": 476,
-        "points_against": 526
+        "points_for": 540,
+        "points_against": 592
       },
       {
         "school_id": "wisconsin-rapids",
