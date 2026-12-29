@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-29T02:11:52.417807-06:00",
+  "generated_at": "2026-12-29T10:35:06.884632-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -45,19 +45,6 @@
     },
     {
       "rank": 4,
-      "school_id": "spash",
-      "school_name": "SPASH",
-      "wins": 5,
-      "losses": 0,
-      "ties": 0,
-      "win_pct": 1.0,
-      "sos": 0.5,
-      "avg_margin_capped": 10.6,
-      "score": 75.3,
-      "movement": 0
-    },
-    {
-      "rank": 5,
       "school_id": "washburn",
       "school_name": "Washburn",
       "wins": 3,
@@ -67,10 +54,10 @@
       "sos": 0.7143,
       "avg_margin_capped": 11.0,
       "score": 73.0,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 6,
+      "rank": 5,
       "school_id": "marathon",
       "school_name": "Marathon",
       "wins": 5,
@@ -80,10 +67,10 @@
       "sos": 0.5423,
       "avg_margin_capped": 13.17,
       "score": 71.4,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 7,
+      "rank": 6,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 3,
@@ -93,10 +80,10 @@
       "sos": 0.6286,
       "avg_margin_capped": 8.0,
       "score": 68.5,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 8,
+      "rank": 7,
       "school_id": "hurley",
       "school_name": "Hurley",
       "wins": 5,
@@ -106,7 +93,20 @@
       "sos": 0.5,
       "avg_margin_capped": 9.5,
       "score": 68.08,
-      "movement": 0
+      "movement": 1
+    },
+    {
+      "rank": 8,
+      "school_id": "spash",
+      "school_name": "SPASH",
+      "wins": 5,
+      "losses": 1,
+      "ties": 0,
+      "win_pct": 0.8333,
+      "sos": 0.5,
+      "avg_margin_capped": 7.83,
+      "score": 67.25,
+      "movement": -4
     },
     {
       "rank": 9,
@@ -201,19 +201,6 @@
     },
     {
       "rank": 16,
-      "school_id": "wausau-west",
-      "school_name": "Wausau West",
-      "wins": 4,
-      "losses": 3,
-      "ties": 0,
-      "win_pct": 0.5714,
-      "sos": 0.6083,
-      "avg_margin_capped": 5.29,
-      "score": 59.29,
-      "movement": 1
-    },
-    {
-      "rank": 17,
       "school_id": "neillsville",
       "school_name": "Neillsville",
       "wins": 4,
@@ -223,10 +210,10 @@
       "sos": 0.5446,
       "avg_margin_capped": 1.83,
       "score": 59.15,
-      "movement": 9
+      "movement": 10
     },
     {
-      "rank": 18,
+      "rank": 17,
       "school_id": "hudson",
       "school_name": "Hudson",
       "wins": 2,
@@ -236,10 +223,10 @@
       "sos": 0.375,
       "avg_margin_capped": 13.67,
       "score": 59.12,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 19,
+      "rank": 18,
       "school_id": "auburndale",
       "school_name": "Auburndale",
       "wins": 5,
@@ -249,10 +236,10 @@
       "sos": 0.3574,
       "avg_margin_capped": 11.0,
       "score": 59.08,
-      "movement": -4
+      "movement": -3
     },
     {
-      "rank": 20,
+      "rank": 19,
       "school_id": "iola-scandinavia",
       "school_name": "Iola-Scandinavia",
       "wins": 5,
@@ -262,10 +249,10 @@
       "sos": 0.4397,
       "avg_margin_capped": 5.0,
       "score": 58.96,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 21,
+      "rank": 20,
       "school_id": "rib-lake",
       "school_name": "Rib Lake",
       "wins": 2,
@@ -275,10 +262,10 @@
       "sos": 0.7917,
       "avg_margin_capped": 5.2,
       "score": 58.81,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 22,
+      "rank": 21,
       "school_id": "owen-withee",
       "school_name": "Owen-Withee",
       "wins": 6,
@@ -288,10 +275,10 @@
       "sos": 0.3236,
       "avg_margin_capped": 9.25,
       "score": 58.45,
-      "movement": 1
+      "movement": 2
     },
     {
-      "rank": 23,
+      "rank": 22,
       "school_id": "tri-county",
       "school_name": "Tri-County",
       "wins": 6,
@@ -301,7 +288,20 @@
       "sos": 0.467,
       "avg_margin_capped": 5.67,
       "score": 58.34,
-      "movement": -1
+      "movement": 0
+    },
+    {
+      "rank": 23,
+      "school_id": "wausau-west",
+      "school_name": "Wausau West",
+      "wins": 4,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.5714,
+      "sos": 0.575,
+      "avg_margin_capped": 5.29,
+      "score": 58.13,
+      "movement": -6
     },
     {
       "rank": 24,
@@ -487,19 +487,6 @@
     },
     {
       "rank": 38,
-      "school_id": "wausau-east",
-      "school_name": "Wausau East",
-      "wins": 3,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 0.4286,
-      "sos": 0.4883,
-      "avg_margin_capped": -5.71,
-      "score": 43.88,
-      "movement": 2
-    },
-    {
-      "rank": 39,
       "school_id": "black-river-falls",
       "school_name": "Black River Falls",
       "wins": 3,
@@ -509,10 +496,10 @@
       "sos": 0.4167,
       "avg_margin_capped": -1.0,
       "score": 43.73,
-      "movement": 11
+      "movement": 12
     },
     {
-      "rank": 40,
+      "rank": 39,
       "school_id": "assumption",
       "school_name": "Assumption",
       "wins": 3,
@@ -522,10 +509,10 @@
       "sos": 0.4602,
       "avg_margin_capped": 0.0,
       "score": 43.61,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "school_id": "dc-everest",
       "school_name": "D.C. Everest",
       "wins": 3,
@@ -535,10 +522,10 @@
       "sos": 0.5417,
       "avg_margin_capped": -6.0,
       "score": 43.46,
-      "movement": -4
+      "movement": -3
     },
     {
-      "rank": 42,
+      "rank": 41,
       "school_id": "antigo",
       "school_name": "Antigo",
       "wins": 2,
@@ -548,10 +535,10 @@
       "sos": 0.4143,
       "avg_margin_capped": 0.2,
       "score": 43.1,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 43,
+      "rank": 42,
       "school_id": "gilman",
       "school_name": "Gilman",
       "wins": 3,
@@ -561,10 +548,10 @@
       "sos": 0.4405,
       "avg_margin_capped": -4.14,
       "score": 42.99,
-      "movement": 0
+      "movement": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "school_id": "alma-center-lincoln",
       "school_name": "Alma Center Lincoln",
       "wins": 2,
@@ -574,7 +561,20 @@
       "sos": 0.2857,
       "avg_margin_capped": 0.75,
       "score": 42.88,
-      "movement": -2
+      "movement": -1
+    },
+    {
+      "rank": 44,
+      "school_id": "wausau-east",
+      "school_name": "Wausau East",
+      "wins": 3,
+      "losses": 4,
+      "ties": 0,
+      "win_pct": 0.4286,
+      "sos": 0.455,
+      "avg_margin_capped": -5.71,
+      "score": 42.71,
+      "movement": -4
     },
     {
       "rank": 45,
