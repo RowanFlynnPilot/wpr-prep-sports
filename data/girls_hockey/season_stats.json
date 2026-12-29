@@ -2888,7 +2888,7 @@
     "position": null,
     "jersey": "14",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2914,7 +2914,7 @@
     "position": null,
     "jersey": "26",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -2940,7 +2940,7 @@
     "position": null,
     "jersey": "22",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3018,7 +3018,7 @@
     "position": null,
     "jersey": "21",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3044,7 +3044,7 @@
     "position": null,
     "jersey": "25",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -3070,7 +3070,7 @@
     "position": null,
     "jersey": "28",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -3084,7 +3084,7 @@
       "PIM": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.12"
+      "AVG PTS": "0.11"
     }
   },
   {
@@ -3122,7 +3122,7 @@
     "position": null,
     "jersey": "11",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -3136,7 +3136,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.12"
+      "AVG PTS": "0.11"
     }
   },
   {
@@ -3148,7 +3148,7 @@
     "position": null,
     "jersey": "12",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3158,11 +3158,11 @@
       "PPA": "0",
       "SH": "1",
       "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
+      "PEN": "1",
+      "PIM": "2",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -3174,7 +3174,7 @@
     "position": null,
     "jersey": "4",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -3188,7 +3188,7 @@
       "PIM": "10",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -3247,38 +3247,12 @@
     "school_id": "northland-pines",
     "sport": "girls_hockey",
     "category": "Hockey Skater",
-    "player_name": "Brynleigh Rude",
-    "player_year": null,
-    "position": null,
-    "jersey": "17",
-    "stats": {
-      "GP": "8",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.25"
-    }
-  },
-  {
-    "school_id": "northland-pines",
-    "sport": "girls_hockey",
-    "category": "Hockey Skater",
     "player_name": "Larken Paff",
     "player_year": null,
     "position": null,
     "jersey": "2",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "1",
       "PTS": "3",
@@ -3292,7 +3266,7 @@
       "PIM": "4",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -3304,7 +3278,7 @@
     "position": null,
     "jersey": "15",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "1",
       "PTS": "3",
@@ -3318,7 +3292,33 @@
       "PIM": "23",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.33"
+    }
+  },
+  {
+    "school_id": "northland-pines",
+    "sport": "girls_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Brynleigh Rude",
+    "player_year": null,
+    "position": null,
+    "jersey": "17",
+    "stats": {
+      "GP": "9",
+      "G": "2",
+      "A": "1",
+      "PTS": "3",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "5",
+      "PIM": "10",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -3330,7 +3330,7 @@
     "position": null,
     "jersey": "3",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -3344,7 +3344,7 @@
       "PIM": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -3356,7 +3356,7 @@
     "position": null,
     "jersey": "6",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -3366,11 +3366,11 @@
       "PPA": "1",
       "SH": "1",
       "SHA": "0",
-      "PEN": "10",
-      "PIM": "20",
+      "PEN": "11",
+      "PIM": "22",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -3382,7 +3382,7 @@
     "position": null,
     "jersey": "8",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "3",
       "A": "1",
       "PTS": "4",
@@ -3396,7 +3396,7 @@
       "PIM": "4",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.57"
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -3408,7 +3408,7 @@
     "position": null,
     "jersey": "18",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "3",
       "PTS": "5",
@@ -3422,7 +3422,7 @@
       "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.62"
+      "AVG PTS": "0.56"
     }
   },
   {
@@ -3434,7 +3434,7 @@
     "position": null,
     "jersey": "32",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "4",
       "PTS": "5",
@@ -3444,11 +3444,11 @@
       "PPA": "2",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
+      "PEN": "4",
+      "PIM": "8",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.62"
+      "AVG PTS": "0.56"
     }
   },
   {
@@ -3460,7 +3460,7 @@
     "position": null,
     "jersey": "5",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "4",
       "A": "2",
       "PTS": "6",
@@ -3474,7 +3474,7 @@
       "PIM": "4",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.75"
+      "AVG PTS": "0.67"
     }
   },
   {
@@ -3486,7 +3486,7 @@
     "position": null,
     "jersey": "10",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "5",
       "A": "2",
       "PTS": "7",
@@ -3500,7 +3500,7 @@
       "PIM": "6",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.88"
+      "AVG PTS": "0.78"
     }
   },
   {
@@ -3534,16 +3534,16 @@
     "position": null,
     "jersey": "1",
     "stats": {
-      "GP": "8",
-      "MIN": "366:55",
+      "GP": "9",
+      "MIN": "417:55",
       "W": "4",
-      "L": "2",
+      "L": "3",
       "T": "1",
-      "SOG": "266",
-      "GA": "15",
-      "SV": "251",
-      "GAA": "2.08",
-      "SV %": ".944",
+      "SOG": "296",
+      "GA": "18",
+      "SV": "278",
+      "GAA": "2.20",
+      "SV %": ".939",
       "SO": "0"
     }
   },
@@ -3556,7 +3556,7 @@
     "position": null,
     "jersey": "35",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "MIN": "41:14",
       "W": "1",
       "L": "0",
