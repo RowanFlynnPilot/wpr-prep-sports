@@ -1,7 +1,7 @@
 {
   "sport": "girls_basketball",
   "season": "2026-27",
-  "generated_at": "2026-12-30T05:55:14.182810-06:00",
+  "generated_at": "2026-12-30T13:36:55.299110-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -12,9 +12,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.5993,
+      "sos": 0.6064,
       "avg_margin_capped": 20.44,
-      "score": 83.7,
+      "score": 83.95,
       "movement": 0
     },
     {
@@ -25,9 +25,9 @@
       "losses": 1,
       "ties": 0,
       "win_pct": 0.875,
-      "sos": 0.6219,
+      "sos": 0.629,
       "avg_margin_capped": 18.0,
-      "score": 78.27,
+      "score": 78.52,
       "movement": 0
     },
     {
@@ -77,9 +77,9 @@
       "losses": 1,
       "ties": 0,
       "win_pct": 0.8571,
-      "sos": 0.4849,
+      "sos": 0.4869,
       "avg_margin_capped": 14.71,
-      "score": 71.12,
+      "score": 71.18,
       "movement": 2
     },
     {
@@ -97,6 +97,19 @@
     },
     {
       "rank": 8,
+      "school_id": "auburndale",
+      "school_name": "Auburndale",
+      "wins": 8,
+      "losses": 2,
+      "ties": 0,
+      "win_pct": 0.8,
+      "sos": 0.5314,
+      "avg_margin_capped": 13.3,
+      "score": 69.75,
+      "movement": 4
+    },
+    {
+      "rank": 9,
       "school_id": "spash",
       "school_name": "SPASH",
       "wins": 7,
@@ -106,10 +119,10 @@
       "sos": 0.5905,
       "avg_margin_capped": 9.78,
       "score": 69.17,
-      "movement": -2
+      "movement": -3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "school_id": "shell-lake",
       "school_name": "Shell Lake",
       "wins": 3,
@@ -119,20 +132,7 @@
       "sos": 0.5,
       "avg_margin_capped": 17.5,
       "score": 68.75,
-      "movement": 2
-    },
-    {
-      "rank": 10,
-      "school_id": "auburndale",
-      "school_name": "Auburndale",
-      "wins": 6,
-      "losses": 2,
-      "ties": 0,
-      "win_pct": 0.75,
-      "sos": 0.5488,
-      "avg_margin_capped": 13.0,
-      "score": 68.21,
-      "movement": 2
+      "movement": 1
     },
     {
       "rank": 11,
@@ -168,9 +168,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.7778,
-      "sos": 0.4246,
+      "sos": 0.4127,
       "avg_margin_capped": 14.0,
-      "score": 65.47,
+      "score": 65.06,
       "movement": 2
     },
     {
@@ -272,9 +272,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.6,
-      "sos": 0.4542,
+      "sos": 0.4501,
       "avg_margin_capped": 7.0,
-      "score": 55.9,
+      "score": 55.75,
       "movement": 1
     },
     {
@@ -311,9 +311,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.6,
-      "sos": 0.4477,
+      "sos": 0.4492,
       "avg_margin_capped": 5.2,
-      "score": 54.77,
+      "score": 54.82,
       "movement": 0
     },
     {
@@ -402,9 +402,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.5556,
-      "sos": 0.4121,
+      "sos": 0.4075,
       "avg_margin_capped": 1.33,
-      "score": 49.81,
+      "score": 49.65,
       "movement": 1
     },
     {
@@ -464,12 +464,12 @@
       "school_id": "amherst",
       "school_name": "Amherst",
       "wins": 3,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "win_pct": 0.5,
-      "sos": 0.2944,
-      "avg_margin_capped": 4.0,
-      "score": 44.81,
+      "win_pct": 0.4286,
+      "sos": 0.3956,
+      "avg_margin_capped": -0.14,
+      "score": 43.42,
       "movement": -1
     },
     {
@@ -477,12 +477,12 @@
       "school_id": "newman-catholic",
       "school_name": "Newman Catholic",
       "wins": 4,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "win_pct": 0.4,
-      "sos": 0.4982,
-      "avg_margin_capped": -2.9,
-      "score": 44.49,
+      "win_pct": 0.3636,
+      "sos": 0.5054,
+      "avg_margin_capped": -2.82,
+      "score": 43.32,
       "movement": 1
     },
     {
@@ -493,9 +493,9 @@
       "losses": 6,
       "ties": 0,
       "win_pct": 0.4,
-      "sos": 0.4202,
+      "sos": 0.41,
       "avg_margin_capped": 0.5,
-      "score": 43.46,
+      "score": 43.1,
       "movement": -1
     },
     {
@@ -571,9 +571,9 @@
       "losses": 8,
       "ties": 0,
       "win_pct": 0.2,
-      "sos": 0.5963,
+      "sos": 0.6026,
       "avg_margin_capped": -5.4,
-      "score": 38.67,
+      "score": 38.89,
       "movement": 3
     },
     {
@@ -662,9 +662,9 @@
       "losses": 6,
       "ties": 0,
       "win_pct": 0.3333,
-      "sos": 0.3644,
+      "sos": 0.3727,
       "avg_margin_capped": -5.33,
-      "score": 35.92,
+      "score": 36.21,
       "movement": -2
     },
     {
@@ -740,9 +740,9 @@
       "losses": 7,
       "ties": 0,
       "win_pct": 0.125,
-      "sos": 0.5486,
+      "sos": 0.5508,
       "avg_margin_capped": -12.0,
-      "score": 30.7,
+      "score": 30.78,
       "movement": -1
     },
     {
@@ -760,19 +760,6 @@
     },
     {
       "rank": 59,
-      "school_id": "tri-county",
-      "school_name": "Tri-County",
-      "wins": 0,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.75,
-      "avg_margin_capped": -25.0,
-      "score": 26.25,
-      "movement": 1
-    },
-    {
-      "rank": 60,
       "school_id": "merrill",
       "school_name": "Merrill",
       "wins": 1,
@@ -782,7 +769,20 @@
       "sos": 0.529,
       "avg_margin_capped": -19.22,
       "score": 25.85,
-      "movement": -1
+      "movement": 0
+    },
+    {
+      "rank": 60,
+      "school_id": "tri-county",
+      "school_name": "Tri-County",
+      "wins": 0,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.0,
+      "sos": 0.7262,
+      "avg_margin_capped": -25.0,
+      "score": 25.42,
+      "movement": 0
     },
     {
       "rank": 61,
@@ -818,9 +818,9 @@
       "losses": 9,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.5071,
+      "sos": 0.4952,
       "avg_margin_capped": -20.0,
-      "score": 20.25,
+      "score": 19.83,
       "movement": 0
     },
     {
@@ -870,9 +870,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.4167,
+      "sos": 0.4076,
       "avg_margin_capped": -25.0,
-      "score": 14.58,
+      "score": 14.27,
       "movement": -1
     }
   ]

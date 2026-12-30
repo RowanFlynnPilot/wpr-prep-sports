@@ -8,7 +8,7 @@
     "position": "D",
     "jersey": "6",
     "stats": {
-      "GP": "6",
+      "GP": "5",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -35,7 +35,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -62,7 +62,7 @@
     "position": "F|D",
     "jersey": "15",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -89,7 +89,7 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -116,7 +116,7 @@
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "11",
+      "GP": "10",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -143,7 +143,7 @@
     "position": "D",
     "jersey": "20",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -170,7 +170,7 @@
     "position": "F",
     "jersey": "28",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -224,12 +224,66 @@
     "position": "D",
     "jersey": "12",
     "stats": {
-      "GP": "11",
+      "GP": "10",
       "G": "0",
       "A": "1",
       "PTS": "1",
       "SOG": "0",
       "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.10"
+    }
+  },
+  {
+    "school_id": "wausau-west",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Kylor Kauzlaric",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "25",
+    "stats": {
+      "GP": "11",
+      "G": "0",
+      "A": "1",
+      "PTS": "1",
+      "SOG": "1",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "4",
+      "PIM": "8",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.09"
+    }
+  },
+  {
+    "school_id": "wausau-west",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Jack Graveen",
+    "player_year": "FR",
+    "position": "D",
+    "jersey": "27",
+    "stats": {
+      "GP": "11",
+      "G": "1",
+      "A": "0",
+      "PTS": "1",
+      "SOG": "1",
+      "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
       "SH": "0",
@@ -246,66 +300,12 @@
     "school_id": "wausau-west",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Kylor Kauzlaric",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "25",
-    "stats": {
-      "GP": "12",
-      "G": "0",
-      "A": "1",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "4",
-      "PIM": "8",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.08"
-    }
-  },
-  {
-    "school_id": "wausau-west",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Jack Graveen",
-    "player_year": "FR",
-    "position": "D",
-    "jersey": "27",
-    "stats": {
-      "GP": "12",
-      "G": "1",
-      "A": "0",
-      "PTS": "1",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.08"
-    }
-  },
-  {
-    "school_id": "wausau-west",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Grayson Welsh",
     "player_year": "JR",
     "position": "F",
     "jersey": "17",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "2",
       "A": "0",
       "PTS": "2",
@@ -320,7 +320,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.17"
+      "AVG PTS": "0.18"
     }
   },
   {
@@ -332,7 +332,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "3",
       "PTS": "3",
@@ -347,7 +347,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.27"
     }
   },
   {
@@ -359,7 +359,7 @@
     "position": "D",
     "jersey": "11",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -374,7 +374,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.36"
     }
   },
   {
@@ -386,7 +386,7 @@
     "position": "D",
     "jersey": "10",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "0",
       "A": "4",
       "PTS": "4",
@@ -401,7 +401,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.36"
     }
   },
   {
@@ -413,7 +413,7 @@
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "2",
       "A": "4",
       "PTS": "6",
@@ -428,7 +428,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.55"
     }
   },
   {
@@ -440,7 +440,7 @@
     "position": "F",
     "jersey": "4",
     "stats": {
-      "GP": "11",
+      "GP": "10",
       "G": "3",
       "A": "3",
       "PTS": "6",
@@ -455,7 +455,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.55"
+      "AVG PTS": "0.60"
     }
   },
   {
@@ -467,7 +467,7 @@
     "position": "F",
     "jersey": "2",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "7",
       "A": "0",
       "PTS": "7",
@@ -482,7 +482,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.58"
+      "AVG PTS": "0.64"
     }
   },
   {
@@ -494,7 +494,7 @@
     "position": "D",
     "jersey": "19",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "1",
       "A": "6",
       "PTS": "7",
@@ -509,7 +509,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.58"
+      "AVG PTS": "0.64"
     }
   },
   {
@@ -521,7 +521,7 @@
     "position": "F",
     "jersey": "18",
     "stats": {
-      "GP": "11",
+      "GP": "10",
       "G": "3",
       "A": "7",
       "PTS": "10",
@@ -536,7 +536,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "2",
-      "AVG PTS": "0.91"
+      "AVG PTS": "1.00"
     }
   },
   {
@@ -548,7 +548,7 @@
     "position": "F",
     "jersey": "5",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "6",
       "A": "7",
       "PTS": "13",
@@ -563,7 +563,7 @@
       "+ / -": "0",
       "GW": "3",
       "FG": "2",
-      "AVG PTS": "1.08"
+      "AVG PTS": "1.18"
     }
   },
   {
@@ -575,7 +575,7 @@
     "position": "F",
     "jersey": "9",
     "stats": {
-      "GP": "12",
+      "GP": "11",
       "G": "10",
       "A": "12",
       "PTS": "22",
@@ -590,7 +590,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "2",
-      "AVG PTS": "1.83"
+      "AVG PTS": "2.00"
     }
   },
   {
@@ -602,16 +602,16 @@
     "position": "G",
     "jersey": "30",
     "stats": {
-      "GP": "12",
-      "MIN": "68:00",
+      "GP": "11",
+      "MIN": "51:00",
       "W": "0",
       "L": "1",
       "T": "0",
-      "SOG": "40",
-      "GA": "7",
+      "SOG": "39",
+      "GA": "6",
       "SV": "33",
-      "GAA": "5.25",
-      "SV %": ".825",
+      "GAA": "6.00",
+      "SV %": ".846",
       "SO": "0"
     }
   },
@@ -624,7 +624,7 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "13",
+      "GP": "12",
       "MIN": "561:00",
       "W": "6",
       "L": "5",
@@ -11870,8 +11870,8 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "7",
-      "PIM": "25",
+      "PEN": "6",
+      "PIM": "23",
       "+ / -": "0",
       "GW": "1",
       "FG": "0",

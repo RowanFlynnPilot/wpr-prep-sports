@@ -1,7 +1,7 @@
 {
   "sport": "boys_hockey",
   "season": "2026-27",
-  "generated_at": "2026-12-30T05:57:35.529824-06:00",
+  "generated_at": "2026-12-30T13:40:24.044726-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -38,9 +38,9 @@
       "losses": 0,
       "ties": 0,
       "win_pct": 1.0,
-      "sos": 0.4702,
+      "sos": 0.5,
       "avg_margin_capped": 4.25,
-      "score": 79.58,
+      "score": 80.62,
       "movement": 0
     },
     {
@@ -103,9 +103,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.6094,
+      "sos": 0.6273,
       "avg_margin_capped": 1.56,
-      "score": 64.39,
+      "score": 65.01,
       "movement": -2
     },
     {
@@ -116,9 +116,9 @@
       "losses": 2,
       "ties": 0,
       "win_pct": 0.7778,
-      "sos": 0.3887,
+      "sos": 0.4244,
       "avg_margin_capped": 2.11,
-      "score": 62.49,
+      "score": 63.74,
       "movement": 0
     },
     {
@@ -142,9 +142,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.4993,
+      "sos": 0.5142,
       "avg_margin_capped": 0.83,
-      "score": 58.73,
+      "score": 59.25,
       "movement": 0
     },
     {
@@ -155,9 +155,9 @@
       "losses": 4,
       "ties": 0,
       "win_pct": 0.6364,
-      "sos": 0.4497,
+      "sos": 0.4809,
       "avg_margin_capped": 0.91,
-      "score": 55.97,
+      "score": 57.06,
       "movement": -2
     },
     {
@@ -175,6 +175,19 @@
     },
     {
       "rank": 14,
+      "school_id": "new-richmond",
+      "school_name": "New Richmond",
+      "wins": 5,
+      "losses": 4,
+      "ties": 0,
+      "win_pct": 0.5556,
+      "sos": 0.4,
+      "avg_margin_capped": 1.22,
+      "score": 51.78,
+      "movement": 1
+    },
+    {
+      "rank": 15,
       "school_id": "menomonie",
       "school_name": "Menomonie",
       "wins": 5,
@@ -184,20 +197,7 @@
       "sos": 0.5333,
       "avg_margin_capped": 0.1,
       "score": 51.42,
-      "movement": 2
-    },
-    {
-      "rank": 15,
-      "school_id": "new-richmond",
-      "school_name": "New Richmond",
-      "wins": 5,
-      "losses": 4,
-      "ties": 0,
-      "win_pct": 0.5556,
-      "sos": 0.3777,
-      "avg_margin_capped": 1.22,
-      "score": 51.0,
-      "movement": 0
+      "movement": 1
     },
     {
       "rank": 16,
@@ -227,6 +227,32 @@
     },
     {
       "rank": 18,
+      "school_id": "eau-claire-north",
+      "school_name": "Eau Claire North",
+      "wins": 3,
+      "losses": 5,
+      "ties": 0,
+      "win_pct": 0.375,
+      "sos": 0.5778,
+      "avg_margin_capped": -2.38,
+      "score": 41.78,
+      "movement": 0
+    },
+    {
+      "rank": 19,
+      "school_id": "rhinelander",
+      "school_name": "Rhinelander",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "win_pct": 0.25,
+      "sos": 0.7071,
+      "avg_margin_capped": -3.25,
+      "score": 39.12,
+      "movement": 3
+    },
+    {
+      "rank": 20,
       "school_id": "dc-everest",
       "school_name": "D.C. Everest",
       "wins": 1,
@@ -236,23 +262,10 @@
       "sos": 0.8294,
       "avg_margin_capped": -3.5,
       "score": 36.78,
-      "movement": 1
-    },
-    {
-      "rank": 19,
-      "school_id": "eau-claire-north",
-      "school_name": "Eau Claire North",
-      "wins": 2,
-      "losses": 5,
-      "ties": 0,
-      "win_pct": 0.2857,
-      "sos": 0.5778,
-      "avg_margin_capped": -3.0,
-      "score": 36.65,
       "movement": -1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "school_id": "medford",
       "school_name": "Medford",
       "wins": 2,
@@ -262,10 +275,10 @@
       "sos": 0.5591,
       "avg_margin_capped": -2.89,
       "score": 33.74,
-      "movement": 0
+      "movement": -1
     },
     {
-      "rank": 21,
+      "rank": 22,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 1,
@@ -275,20 +288,7 @@
       "sos": 0.5084,
       "avg_margin_capped": -1.83,
       "score": 32.38,
-      "movement": 0
-    },
-    {
-      "rank": 22,
-      "school_id": "rhinelander",
-      "school_name": "Rhinelander",
-      "wins": 0,
-      "losses": 3,
-      "ties": 0,
-      "win_pct": 0.0,
-      "sos": 0.7071,
-      "avg_margin_capped": -5.0,
-      "score": 24.75,
-      "movement": 0
+      "movement": -1
     },
     {
       "rank": 23,
@@ -311,9 +311,9 @@
       "losses": 5,
       "ties": 0,
       "win_pct": 0.0,
-      "sos": 0.5298,
+      "sos": 0.5521,
       "avg_margin_capped": -4.6,
-      "score": 19.54,
+      "score": 20.32,
       "movement": 0
     }
   ]
