@@ -1338,7 +1338,7 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1392,7 +1392,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1419,7 +1419,7 @@
     "position": "D",
     "jersey": "27",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1446,7 +1446,7 @@
     "position": "F",
     "jersey": "18",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1473,7 +1473,7 @@
     "position": "F",
     "jersey": "23",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1554,7 +1554,7 @@
     "position": "D",
     "jersey": "5",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1608,7 +1608,7 @@
     "position": "D",
     "jersey": "34",
     "stats": {
-      "GP": "1",
+      "GP": "2",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -1689,7 +1689,7 @@
     "position": "F",
     "jersey": "17",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -1704,7 +1704,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.12"
+      "AVG PTS": "0.11"
     }
   },
   {
@@ -1716,7 +1716,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "0",
       "PTS": "2",
@@ -1731,7 +1731,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -1743,7 +1743,7 @@
     "position": "F",
     "jersey": "15",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "3",
       "PTS": "3",
@@ -1758,7 +1758,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.38"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -1770,12 +1770,12 @@
     "position": "D",
     "jersey": "9",
     "stats": {
-      "GP": "8",
-      "G": "0",
+      "GP": "9",
+      "G": "1",
       "A": "3",
-      "PTS": "3",
-      "SOG": "0",
-      "SOG %": "0.0",
+      "PTS": "4",
+      "SOG": "1",
+      "SOG %": "100.0",
       "PPG": "0",
       "PPA": "1",
       "SH": "0",
@@ -1783,9 +1783,9 @@
       "PEN": "3",
       "PIM": "6",
       "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.38"
+      "GW": "1",
+      "FG": "1",
+      "AVG PTS": "0.44"
     }
   },
   {
@@ -1797,7 +1797,7 @@
     "position": "F",
     "jersey": "12",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "3",
       "A": "2",
       "PTS": "5",
@@ -1807,12 +1807,12 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
+      "PEN": "5",
+      "PIM": "10",
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.62"
+      "AVG PTS": "0.56"
     }
   },
   {
@@ -1824,11 +1824,11 @@
     "position": "F",
     "jersey": "21",
     "stats": {
-      "GP": "8",
-      "G": "2",
-      "A": "3",
-      "PTS": "5",
-      "SOG": "2",
+      "GP": "9",
+      "G": "3",
+      "A": "4",
+      "PTS": "7",
+      "SOG": "3",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -1839,7 +1839,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.62"
+      "AVG PTS": "0.78"
     }
   },
   {
@@ -1851,7 +1851,7 @@
     "position": "D",
     "jersey": "8",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "2",
       "A": "5",
       "PTS": "7",
@@ -1866,61 +1866,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.88"
-    }
-  },
-  {
-    "school_id": "marshfield",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Cashton Anderson",
-    "player_year": "SR",
-    "position": "D",
-    "jersey": "10",
-    "stats": {
-      "GP": "8",
-      "G": "5",
-      "A": "3",
-      "PTS": "8",
-      "SOG": "5",
-      "SOG %": "100.0",
-      "PPG": "5",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
-      "+ / -": "0",
-      "GW": "2",
-      "FG": "0",
-      "AVG PTS": "1.00"
-    }
-  },
-  {
-    "school_id": "marshfield",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Landen Trubee",
-    "player_year": "SR",
-    "position": "F",
-    "jersey": "2",
-    "stats": {
-      "GP": "8",
-      "G": "1",
-      "A": "8",
-      "PTS": "9",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "3",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "1.12"
+      "AVG PTS": "0.78"
     }
   },
   {
@@ -1932,7 +1878,7 @@
     "position": "F",
     "jersey": "28",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "7",
       "A": "2",
       "PTS": "9",
@@ -1947,7 +1893,61 @@
       "+ / -": "0",
       "GW": "2",
       "FG": "0",
-      "AVG PTS": "1.12"
+      "AVG PTS": "1.00"
+    }
+  },
+  {
+    "school_id": "marshfield",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Cashton Anderson",
+    "player_year": "SR",
+    "position": "D",
+    "jersey": "10",
+    "stats": {
+      "GP": "9",
+      "G": "5",
+      "A": "5",
+      "PTS": "10",
+      "SOG": "5",
+      "SOG %": "100.0",
+      "PPG": "5",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "+ / -": "0",
+      "GW": "2",
+      "FG": "0",
+      "AVG PTS": "1.11"
+    }
+  },
+  {
+    "school_id": "marshfield",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Landen Trubee",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "2",
+    "stats": {
+      "GP": "9",
+      "G": "2",
+      "A": "8",
+      "PTS": "10",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "3",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.11"
     }
   },
   {
@@ -1959,7 +1959,7 @@
     "position": "F",
     "jersey": "13",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "4",
       "A": "9",
       "PTS": "13",
@@ -1974,7 +1974,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "1.62"
+      "AVG PTS": "1.44"
     }
   },
   {
@@ -1986,7 +1986,7 @@
     "position": "D",
     "jersey": "6",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "4",
       "A": "13",
       "PTS": "17",
@@ -2001,7 +2001,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "2",
-      "AVG PTS": "2.12"
+      "AVG PTS": "1.89"
     }
   },
   {
@@ -2013,11 +2013,11 @@
     "position": "F",
     "jersey": "11",
     "stats": {
-      "GP": "8",
-      "G": "25",
+      "GP": "9",
+      "G": "26",
       "A": "13",
-      "PTS": "38",
-      "SOG": "25",
+      "PTS": "39",
+      "SOG": "26",
       "SOG %": "100.0",
       "PPG": "4",
       "PPA": "7",
@@ -2028,7 +2028,7 @@
       "+ / -": "0",
       "GW": "2",
       "FG": "4",
-      "AVG PTS": "4.75"
+      "AVG PTS": "4.33"
     }
   },
   {
@@ -2040,7 +2040,7 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -2062,17 +2062,17 @@
     "position": "G",
     "jersey": "33",
     "stats": {
-      "GP": "8",
-      "MIN": "412:53",
-      "W": "7",
+      "GP": "9",
+      "MIN": "463:53",
+      "W": "8",
       "L": "1",
       "T": "0",
-      "SOG": "167",
+      "SOG": "185",
       "GA": "24",
-      "SV": "143",
-      "GAA": "2.96",
-      "SV %": ".856",
-      "SO": "1"
+      "SV": "161",
+      "GAA": "2.64",
+      "SV %": ".870",
+      "SO": "2"
     }
   },
   {
@@ -5539,33 +5539,6 @@
     "school_id": "medford",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Max Losiewicz",
-    "player_year": "SO",
-    "position": "F",
-    "jersey": "12",
-    "stats": {
-      "GP": "11",
-      "G": "3",
-      "A": "1",
-      "PTS": "4",
-      "SOG": "3",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "1",
-      "FG": "0",
-      "AVG PTS": "0.36"
-    }
-  },
-  {
-    "school_id": "medford",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Dawson Rappe",
     "player_year": "SO",
     "position": "D",
@@ -5581,10 +5554,37 @@
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "10",
-      "PIM": "20",
+      "PEN": "11",
+      "PIM": "22",
       "+ / -": "0",
       "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.45"
+    }
+  },
+  {
+    "school_id": "medford",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Max Losiewicz",
+    "player_year": "SO",
+    "position": "F",
+    "jersey": "12",
+    "stats": {
+      "GP": "11",
+      "G": "3",
+      "A": "2",
+      "PTS": "5",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "1",
       "FG": "0",
       "AVG PTS": "0.45"
     }
@@ -5653,10 +5653,10 @@
     "jersey": "22",
     "stats": {
       "GP": "9",
-      "G": "4",
+      "G": "5",
       "A": "4",
-      "PTS": "8",
-      "SOG": "4",
+      "PTS": "9",
+      "SOG": "5",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "1",
@@ -5667,7 +5667,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.89"
+      "AVG PTS": "1.00"
     }
   },
   {
@@ -5716,8 +5716,8 @@
       "PPA": "0",
       "SH": "1",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "4",
+      "PIM": "8",
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
@@ -5761,15 +5761,15 @@
     "jersey": "29",
     "stats": {
       "GP": "11",
-      "MIN": "512:08",
+      "MIN": "563:08",
       "W": "3",
-      "L": "7",
+      "L": "8",
       "T": "0",
-      "SOG": "367",
-      "GA": "60",
-      "SV": "307",
-      "GAA": "7.03",
-      "SV %": ".837",
+      "SOG": "407",
+      "GA": "69",
+      "SV": "338",
+      "GAA": "7.35",
+      "SV %": ".830",
       "SO": "0"
     }
   },
@@ -8194,7 +8194,7 @@
     "position": "D",
     "jersey": "11",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -8221,7 +8221,7 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -8236,61 +8236,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.10"
-    }
-  },
-  {
-    "school_id": "eau-claire-memorial",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Kaden Kruschke",
-    "player_year": "JR",
-    "position": "D",
-    "jersey": "2",
-    "stats": {
-      "GP": "10",
-      "G": "0",
-      "A": "2",
-      "PTS": "2",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.20"
-    }
-  },
-  {
-    "school_id": "eau-claire-memorial",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Carson  Halseth",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "37",
-    "stats": {
-      "GP": "10",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "1",
-      "SHA": "0",
-      "PEN": "10",
-      "PIM": "23",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.09"
     }
   },
   {
@@ -8302,7 +8248,7 @@
     "position": "F",
     "jersey": "6",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "2",
       "A": "0",
       "PTS": "2",
@@ -8312,66 +8258,12 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "4",
-      "PIM": "19",
+      "PEN": "5",
+      "PIM": "21",
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.20"
-    }
-  },
-  {
-    "school_id": "eau-claire-memorial",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Miles Olson",
-    "player_year": "SO",
-    "position": "D",
-    "jersey": "10",
-    "stats": {
-      "GP": "10",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.20"
-    }
-  },
-  {
-    "school_id": "eau-claire-memorial",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Levi Schofield",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "15",
-    "stats": {
-      "GP": "10",
-      "G": "1",
-      "A": "1",
-      "PTS": "2",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.18"
     }
   },
   {
@@ -8383,11 +8275,11 @@
     "position": "F",
     "jersey": "23",
     "stats": {
-      "GP": "10",
-      "G": "3",
+      "GP": "11",
+      "G": "4",
       "A": "0",
-      "PTS": "3",
-      "SOG": "3",
+      "PTS": "4",
+      "SOG": "4",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -8397,8 +8289,62 @@
       "PIM": "2",
       "+ / -": "0",
       "GW": "1",
-      "FG": "1",
-      "AVG PTS": "0.30"
+      "FG": "2",
+      "AVG PTS": "0.36"
+    }
+  },
+  {
+    "school_id": "eau-claire-memorial",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Kaden Kruschke",
+    "player_year": "JR",
+    "position": "D",
+    "jersey": "2",
+    "stats": {
+      "GP": "11",
+      "G": "0",
+      "A": "4",
+      "PTS": "4",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.36"
+    }
+  },
+  {
+    "school_id": "eau-claire-memorial",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Carson  Halseth",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "37",
+    "stats": {
+      "GP": "11",
+      "G": "1",
+      "A": "3",
+      "PTS": "4",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "1",
+      "SHA": "0",
+      "PEN": "10",
+      "PIM": "23",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.36"
     }
   },
   {
@@ -8410,10 +8356,10 @@
     "position": "D",
     "jersey": "9",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "1",
-      "A": "2",
-      "PTS": "3",
+      "A": "3",
+      "PTS": "4",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -8425,19 +8371,19 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.30"
+      "AVG PTS": "0.36"
     }
   },
   {
     "school_id": "eau-claire-memorial",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Bryce Moseler",
+    "player_name": "Miles Olson",
     "player_year": "SO",
     "position": "D",
-    "jersey": "5",
+    "jersey": "10",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "2",
       "A": "2",
       "PTS": "4",
@@ -8447,39 +8393,39 @@
       "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
+      "PEN": "3",
+      "PIM": "9",
       "+ / -": "0",
-      "GW": "1",
-      "FG": "2",
-      "AVG PTS": "0.40"
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.36"
     }
   },
   {
     "school_id": "eau-claire-memorial",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Bjorn Lindahl",
-    "player_year": "SO",
+    "player_name": "Levi Schofield",
+    "player_year": "JR",
     "position": "F",
-    "jersey": "18",
+    "jersey": "15",
     "stats": {
-      "GP": "10",
-      "G": "0",
-      "A": "5",
-      "PTS": "5",
-      "SOG": "0",
-      "SOG %": "0.0",
+      "GP": "11",
+      "G": "1",
+      "A": "3",
+      "PTS": "4",
+      "SOG": "1",
+      "SOG %": "100.0",
       "PPG": "0",
-      "PPA": "0",
+      "PPA": "1",
       "SH": "0",
       "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
+      "PEN": "0",
+      "PIM": "0",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.36"
     }
   },
   {
@@ -8513,15 +8459,69 @@
     "school_id": "eau-claire-memorial",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
+    "player_name": "Bryce Moseler",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "5",
+    "stats": {
+      "GP": "11",
+      "G": "3",
+      "A": "3",
+      "PTS": "6",
+      "SOG": "3",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "2",
+      "PIM": "4",
+      "+ / -": "0",
+      "GW": "1",
+      "FG": "2",
+      "AVG PTS": "0.55"
+    }
+  },
+  {
+    "school_id": "eau-claire-memorial",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Bjorn Lindahl",
+    "player_year": "SO",
+    "position": "F",
+    "jersey": "18",
+    "stats": {
+      "GP": "11",
+      "G": "1",
+      "A": "5",
+      "PTS": "6",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.55"
+    }
+  },
+  {
+    "school_id": "eau-claire-memorial",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
     "player_name": "Lucas Arndorfer",
     "player_year": null,
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "2",
-      "A": "3",
-      "PTS": "5",
+      "A": "4",
+      "PTS": "6",
       "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
@@ -8533,7 +8533,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.55"
     }
   },
   {
@@ -8545,14 +8545,14 @@
     "position": "D",
     "jersey": "4",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "2",
-      "A": "4",
-      "PTS": "6",
+      "A": "5",
+      "PTS": "7",
       "SOG": "2",
       "SOG %": "100.0",
       "PPG": "0",
-      "PPA": "1",
+      "PPA": "2",
       "SH": "0",
       "SHA": "1",
       "PEN": "1",
@@ -8560,7 +8560,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.60"
+      "AVG PTS": "0.64"
     }
   },
   {
@@ -8572,14 +8572,14 @@
     "position": "F",
     "jersey": "17",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "5",
-      "A": "3",
-      "PTS": "8",
+      "A": "4",
+      "PTS": "9",
       "SOG": "5",
       "SOG %": "100.0",
       "PPG": "2",
-      "PPA": "0",
+      "PPA": "1",
       "SH": "0",
       "SHA": "0",
       "PEN": "3",
@@ -8587,7 +8587,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.80"
+      "AVG PTS": "0.82"
     }
   },
   {
@@ -8626,22 +8626,22 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "10",
-      "G": "3",
+      "GP": "11",
+      "G": "5",
       "A": "6",
-      "PTS": "9",
-      "SOG": "3",
+      "PTS": "11",
+      "SOG": "5",
       "SOG %": "100.0",
-      "PPG": "2",
+      "PPG": "3",
       "PPA": "2",
       "SH": "0",
       "SHA": "0",
-      "PEN": "7",
-      "PIM": "14",
+      "PEN": "9",
+      "PIM": "18",
       "+ / -": "0",
-      "GW": "0",
+      "GW": "1",
       "FG": "2",
-      "AVG PTS": "0.90"
+      "AVG PTS": "1.00"
     }
   },
   {
@@ -8653,11 +8653,11 @@
     "position": "F|D",
     "jersey": "20",
     "stats": {
-      "GP": "10",
-      "G": "5",
-      "A": "8",
-      "PTS": "13",
-      "SOG": "5",
+      "GP": "11",
+      "G": "6",
+      "A": "9",
+      "PTS": "15",
+      "SOG": "6",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "3",
@@ -8668,7 +8668,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "1.30"
+      "AVG PTS": "1.36"
     }
   },
   {
@@ -8702,7 +8702,7 @@
     "position": "G",
     "jersey": "30",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "MIN": "0:00",
       "W": "0",
       "L": "0",
@@ -8724,16 +8724,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "10",
-      "MIN": "512:49",
-      "W": "6",
+      "GP": "11",
+      "MIN": "563:49",
+      "W": "7",
       "L": "4",
       "T": "0",
-      "SOG": "315",
-      "GA": "22",
-      "SV": "293",
-      "GAA": "2.19",
-      "SV %": ".930",
+      "SOG": "345",
+      "GA": "25",
+      "SV": "320",
+      "GAA": "2.26",
+      "SV %": ".928",
       "SO": "1"
     }
   },
@@ -13418,7 +13418,7 @@
     "position": "F",
     "jersey": "20",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -13472,7 +13472,7 @@
     "position": "D",
     "jersey": "14",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "0",
       "A": "0",
       "PTS": "0",
@@ -13499,7 +13499,7 @@
     "position": "D",
     "jersey": "2",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "0",
       "A": "2",
       "PTS": "2",
@@ -13514,7 +13514,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.18"
     }
   },
   {
@@ -13526,7 +13526,7 @@
     "position": "D",
     "jersey": "9",
     "stats": {
-      "GP": "8",
+      "GP": "9",
       "G": "0",
       "A": "2",
       "PTS": "2",
@@ -13541,7 +13541,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.22"
     }
   },
   {
@@ -13553,7 +13553,7 @@
     "position": "D",
     "jersey": "11",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "1",
       "A": "1",
       "PTS": "2",
@@ -13568,7 +13568,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.18"
     }
   },
   {
@@ -13580,7 +13580,7 @@
     "position": "D",
     "jersey": "22",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "1",
       "A": "3",
       "PTS": "4",
@@ -13595,7 +13595,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.36"
     }
   },
   {
@@ -13607,11 +13607,11 @@
     "position": "F",
     "jersey": "24",
     "stats": {
-      "GP": "10",
-      "G": "2",
+      "GP": "11",
+      "G": "3",
       "A": "2",
-      "PTS": "4",
-      "SOG": "2",
+      "PTS": "5",
+      "SOG": "3",
       "SOG %": "100.0",
       "PPG": "0",
       "PPA": "0",
@@ -13622,7 +13622,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.45"
     }
   },
   {
@@ -13634,7 +13634,7 @@
     "position": "F",
     "jersey": "10",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "3",
       "A": "5",
       "PTS": "8",
@@ -13649,7 +13649,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "1",
-      "AVG PTS": "0.80"
+      "AVG PTS": "0.73"
     }
   },
   {
@@ -13661,76 +13661,22 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "10",
-      "G": "4",
+      "GP": "11",
+      "G": "5",
       "A": "4",
-      "PTS": "8",
-      "SOG": "4",
+      "PTS": "9",
+      "SOG": "5",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "0",
       "SH": "0",
       "SHA": "0",
-      "PEN": "3",
-      "PIM": "6",
+      "PEN": "4",
+      "PIM": "8",
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.80"
-    }
-  },
-  {
-    "school_id": "menomonie",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Easton King",
-    "player_year": "FR",
-    "position": "F",
-    "jersey": "17",
-    "stats": {
-      "GP": "10",
-      "G": "1",
-      "A": "7",
-      "PTS": "8",
-      "SOG": "1",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "3",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.80"
-    }
-  },
-  {
-    "school_id": "menomonie",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Ryder Anderson",
-    "player_year": "SR",
-    "position": "F",
-    "jersey": "19",
-    "stats": {
-      "GP": "10",
-      "G": "4",
-      "A": "5",
-      "PTS": "9",
-      "SOG": "4",
-      "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "2",
-      "PIM": "4",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "1",
-      "AVG PTS": "0.90"
+      "AVG PTS": "0.82"
     }
   },
   {
@@ -13742,7 +13688,7 @@
     "position": "F",
     "jersey": "3",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "5",
       "A": "4",
       "PTS": "9",
@@ -13757,7 +13703,88 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "0.90"
+      "AVG PTS": "0.82"
+    }
+  },
+  {
+    "school_id": "menomonie",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Easton King",
+    "player_year": "FR",
+    "position": "F",
+    "jersey": "17",
+    "stats": {
+      "GP": "11",
+      "G": "1",
+      "A": "8",
+      "PTS": "9",
+      "SOG": "1",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "3",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "0.82"
+    }
+  },
+  {
+    "school_id": "menomonie",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Ryder Anderson",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "19",
+    "stats": {
+      "GP": "11",
+      "G": "4",
+      "A": "7",
+      "PTS": "11",
+      "SOG": "4",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "3",
+      "PIM": "6",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "1.00"
+    }
+  },
+  {
+    "school_id": "menomonie",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Kellen Turner",
+    "player_year": "JR",
+    "position": "F",
+    "jersey": "21",
+    "stats": {
+      "GP": "11",
+      "G": "6",
+      "A": "5",
+      "PTS": "11",
+      "SOG": "6",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "8",
+      "PIM": "19",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
+      "AVG PTS": "1.00"
     }
   },
   {
@@ -13769,11 +13796,11 @@
     "position": "F",
     "jersey": "12",
     "stats": {
-      "GP": "10",
-      "G": "5",
+      "GP": "11",
+      "G": "6",
       "A": "5",
-      "PTS": "10",
-      "SOG": "5",
+      "PTS": "11",
+      "SOG": "6",
       "SOG %": "100.0",
       "PPG": "2",
       "PPA": "0",
@@ -13791,39 +13818,12 @@
     "school_id": "menomonie",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Kellen Turner",
-    "player_year": "JR",
-    "position": "F",
-    "jersey": "21",
-    "stats": {
-      "GP": "10",
-      "G": "6",
-      "A": "5",
-      "PTS": "11",
-      "SOG": "6",
-      "SOG %": "100.0",
-      "PPG": "0",
-      "PPA": "1",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "7",
-      "PIM": "17",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "1.10"
-    }
-  },
-  {
-    "school_id": "menomonie",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
     "player_name": "Jaxon Giertz",
     "player_year": "JR",
     "position": "D",
     "jersey": "5",
     "stats": {
-      "GP": "7",
+      "GP": "8",
       "G": "5",
       "A": "7",
       "PTS": "12",
@@ -13838,7 +13838,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "1.71"
+      "AVG PTS": "1.50"
     }
   },
   {
@@ -13850,10 +13850,10 @@
     "position": "F",
     "jersey": "6",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "G": "8",
-      "A": "8",
-      "PTS": "16",
+      "A": "9",
+      "PTS": "17",
       "SOG": "8",
       "SOG %": "100.0",
       "PPG": "3",
@@ -13865,7 +13865,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "2",
-      "AVG PTS": "1.60"
+      "AVG PTS": "1.55"
     }
   },
   {
@@ -13877,16 +13877,16 @@
     "position": "G",
     "jersey": "30",
     "stats": {
-      "GP": "10",
+      "GP": "11",
       "MIN": "136:00",
       "W": "0",
       "L": "2",
       "T": "0",
-      "SOG": "90",
-      "GA": "15",
-      "SV": "75",
-      "GAA": "5.62",
-      "SV %": ".833",
+      "SOG": "103",
+      "GA": "18",
+      "SV": "85",
+      "GAA": "6.75",
+      "SV %": ".825",
       "SO": "0"
     }
   },
@@ -13899,16 +13899,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "10",
-      "MIN": "374:00",
+      "GP": "11",
+      "MIN": "425:00",
       "W": "5",
-      "L": "3",
+      "L": "4",
       "T": "0",
-      "SOG": "212",
-      "GA": "32",
-      "SV": "180",
-      "GAA": "4.36",
-      "SV %": ".849",
+      "SOG": "220",
+      "GA": "37",
+      "SV": "183",
+      "GAA": "4.44",
+      "SV %": ".832",
       "SO": "0"
     }
   }
