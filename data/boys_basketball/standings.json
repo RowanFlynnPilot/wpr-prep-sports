@@ -268,10 +268,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 6,
-        "overall_losses": 0,
+        "overall_losses": 1,
         "overall_ties": 0,
-        "points_for": 531,
-        "points_against": 336
+        "points_for": 587,
+        "points_against": 403
       },
       {
         "school_id": "thorp",
@@ -360,10 +360,10 @@
         "conference_losses": 0,
         "conference_ties": 0,
         "overall_wins": 5,
-        "overall_losses": 3,
+        "overall_losses": 4,
         "overall_ties": 0,
-        "points_for": 663,
-        "points_against": 576
+        "points_for": 718,
+        "points_against": 643
       },
       {
         "school_id": "rhinelander",
@@ -426,6 +426,18 @@
         "points_against": 318
       },
       {
+        "school_id": "tomahawk",
+        "name": "Tomahawk",
+        "conference_wins": 0,
+        "conference_losses": 3,
+        "conference_ties": 0,
+        "overall_wins": 2,
+        "overall_losses": 7,
+        "overall_ties": 0,
+        "points_for": 361,
+        "points_against": 571
+      },
+      {
         "school_id": "lakeland",
         "name": "Lakeland",
         "conference_wins": 0,
@@ -436,18 +448,6 @@
         "overall_ties": 0,
         "points_for": 446,
         "points_against": 488
-      },
-      {
-        "school_id": "tomahawk",
-        "name": "Tomahawk",
-        "conference_wins": 0,
-        "conference_losses": 3,
-        "conference_ties": 0,
-        "overall_wins": 1,
-        "overall_losses": 7,
-        "overall_ties": 0,
-        "points_for": 302,
-        "points_against": 527
       }
     ]
   }
