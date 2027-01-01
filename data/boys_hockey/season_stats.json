@@ -9563,7 +9563,7 @@
     "position": "F",
     "jersey": "5",
     "stats": {
-      "GP": "5",
+      "GP": "6",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -9578,7 +9578,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.20"
+      "AVG PTS": "0.17"
     }
   },
   {
@@ -9590,7 +9590,7 @@
     "position": "D",
     "jersey": "24",
     "stats": {
-      "GP": "4",
+      "GP": "5",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -9605,7 +9605,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.25"
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -9617,7 +9617,7 @@
     "position": "F",
     "jersey": "23",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -9632,7 +9632,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.17"
+      "AVG PTS": "0.14"
     }
   },
   {
@@ -9644,7 +9644,7 @@
     "position": "F",
     "jersey": "8",
     "stats": {
-      "GP": "2",
+      "GP": "3",
       "G": "0",
       "A": "1",
       "PTS": "1",
@@ -9659,7 +9659,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.50"
+      "AVG PTS": "0.33"
     }
   },
   {
@@ -9671,7 +9671,7 @@
     "position": "F",
     "jersey": "14",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "1",
       "A": "0",
       "PTS": "1",
@@ -9686,34 +9686,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.17"
-    }
-  },
-  {
-    "school_id": "hudson",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Adler Hutera",
-    "player_year": "SO",
-    "position": "D",
-    "jersey": "10",
-    "stats": {
-      "GP": "5",
-      "G": "0",
-      "A": "2",
-      "PTS": "2",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.40"
+      "AVG PTS": "0.14"
     }
   },
   {
@@ -9725,7 +9698,7 @@
     "position": "F",
     "jersey": "28",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "2",
       "A": "0",
       "PTS": "2",
@@ -9740,34 +9713,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.22"
-    }
-  },
-  {
-    "school_id": "hudson",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Preston Smith",
-    "player_year": "JR",
-    "position": "D",
-    "jersey": "2",
-    "stats": {
-      "GP": "9",
-      "G": "0",
-      "A": "3",
-      "PTS": "3",
-      "SOG": "0",
-      "SOG %": "0.0",
-      "PPG": "0",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "1",
-      "PEN": "1",
-      "PIM": "2",
-      "+ / -": "0",
-      "GW": "0",
-      "FG": "0",
-      "AVG PTS": "0.33"
+      "AVG PTS": "0.20"
     }
   },
   {
@@ -9779,7 +9725,7 @@
     "position": "F",
     "jersey": "16",
     "stats": {
-      "GP": "6",
+      "GP": "7",
       "G": "3",
       "A": "0",
       "PTS": "3",
@@ -9794,6 +9740,33 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
+      "AVG PTS": "0.43"
+    }
+  },
+  {
+    "school_id": "hudson",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Adler Hutera",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "10",
+    "stats": {
+      "GP": "6",
+      "G": "0",
+      "A": "3",
+      "PTS": "3",
+      "SOG": "0",
+      "SOG %": "0.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "0",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "0",
       "AVG PTS": "0.50"
     }
   },
@@ -9801,12 +9774,12 @@
     "school_id": "hudson",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "George Steele",
-    "player_year": "SO",
+    "player_name": "Preston Smith",
+    "player_year": "JR",
     "position": "D",
-    "jersey": "13",
+    "jersey": "2",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
       "A": "3",
       "PTS": "4",
@@ -9816,12 +9789,12 @@
       "PPA": "0",
       "SH": "0",
       "SHA": "1",
-      "PEN": "5",
-      "PIM": "10",
+      "PEN": "1",
+      "PIM": "2",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.44"
+      "AVG PTS": "0.40"
     }
   },
   {
@@ -9833,7 +9806,7 @@
     "position": "F",
     "jersey": "7",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "3",
       "A": "1",
       "PTS": "4",
@@ -9848,7 +9821,34 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.44"
+      "AVG PTS": "0.40"
+    }
+  },
+  {
+    "school_id": "hudson",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "George Steele",
+    "player_year": "SO",
+    "position": "D",
+    "jersey": "13",
+    "stats": {
+      "GP": "10",
+      "G": "2",
+      "A": "3",
+      "PTS": "5",
+      "SOG": "2",
+      "SOG %": "100.0",
+      "PPG": "0",
+      "PPA": "0",
+      "SH": "0",
+      "SHA": "1",
+      "PEN": "5",
+      "PIM": "10",
+      "+ / -": "0",
+      "GW": "0",
+      "FG": "1",
+      "AVG PTS": "0.50"
     }
   },
   {
@@ -9860,7 +9860,7 @@
     "position": "D",
     "jersey": "17",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "0",
       "A": "7",
       "PTS": "7",
@@ -9875,7 +9875,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "0.78"
+      "AVG PTS": "0.70"
     }
   },
   {
@@ -9887,7 +9887,7 @@
     "position": "F",
     "jersey": "12",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "2",
       "A": "6",
       "PTS": "8",
@@ -9902,34 +9902,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "0.89"
-    }
-  },
-  {
-    "school_id": "hudson",
-    "sport": "boys_hockey",
-    "category": "Hockey Skater",
-    "player_name": "Isaiah Bailey",
-    "player_year": "SO",
-    "position": "F",
-    "jersey": "4",
-    "stats": {
-      "GP": "9",
-      "G": "3",
-      "A": "5",
-      "PTS": "8",
-      "SOG": "3",
-      "SOG %": "100.0",
-      "PPG": "2",
-      "PPA": "0",
-      "SH": "0",
-      "SHA": "0",
-      "PEN": "0",
-      "PIM": "0",
-      "+ / -": "0",
-      "GW": "1",
-      "FG": "0",
-      "AVG PTS": "0.89"
+      "AVG PTS": "0.80"
     }
   },
   {
@@ -9941,7 +9914,7 @@
     "position": "D",
     "jersey": "6",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
       "A": "9",
       "PTS": "10",
@@ -9951,39 +9924,39 @@
       "PPA": "2",
       "SH": "0",
       "SHA": "1",
-      "PEN": "5",
-      "PIM": "10",
+      "PEN": "6",
+      "PIM": "12",
       "+ / -": "0",
       "GW": "0",
       "FG": "0",
-      "AVG PTS": "1.11"
+      "AVG PTS": "1.00"
     }
   },
   {
     "school_id": "hudson",
     "sport": "boys_hockey",
     "category": "Hockey Skater",
-    "player_name": "Henry Kullman",
-    "player_year": "SR",
+    "player_name": "Isaiah Bailey",
+    "player_year": "SO",
     "position": "F",
-    "jersey": "19",
+    "jersey": "4",
     "stats": {
-      "GP": "9",
-      "G": "6",
+      "GP": "10",
+      "G": "3",
       "A": "7",
-      "PTS": "13",
-      "SOG": "6",
+      "PTS": "10",
+      "SOG": "3",
       "SOG %": "100.0",
-      "PPG": "1",
-      "PPA": "1",
+      "PPG": "2",
+      "PPA": "0",
       "SH": "0",
-      "SHA": "2",
-      "PEN": "1",
-      "PIM": "2",
+      "SHA": "0",
+      "PEN": "0",
+      "PIM": "0",
       "+ / -": "0",
-      "GW": "2",
-      "FG": "2",
-      "AVG PTS": "1.44"
+      "GW": "1",
+      "FG": "0",
+      "AVG PTS": "1.00"
     }
   },
   {
@@ -9995,7 +9968,7 @@
     "position": "F",
     "jersey": "11",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "4",
       "A": "9",
       "PTS": "13",
@@ -10010,7 +9983,34 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "1.44"
+      "AVG PTS": "1.30"
+    }
+  },
+  {
+    "school_id": "hudson",
+    "sport": "boys_hockey",
+    "category": "Hockey Skater",
+    "player_name": "Henry Kullman",
+    "player_year": "SR",
+    "position": "F",
+    "jersey": "19",
+    "stats": {
+      "GP": "10",
+      "G": "7",
+      "A": "7",
+      "PTS": "14",
+      "SOG": "7",
+      "SOG %": "100.0",
+      "PPG": "1",
+      "PPA": "1",
+      "SH": "0",
+      "SHA": "2",
+      "PEN": "1",
+      "PIM": "2",
+      "+ / -": "0",
+      "GW": "2",
+      "FG": "2",
+      "AVG PTS": "1.40"
     }
   },
   {
@@ -10022,7 +10022,7 @@
     "position": "F",
     "jersey": "22",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "10",
       "A": "6",
       "PTS": "16",
@@ -10037,7 +10037,7 @@
       "+ / -": "0",
       "GW": "2",
       "FG": "1",
-      "AVG PTS": "1.78"
+      "AVG PTS": "1.60"
     }
   },
   {
@@ -10049,10 +10049,10 @@
     "position": "D",
     "jersey": "9",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "1",
-      "A": "17",
-      "PTS": "18",
+      "A": "18",
+      "PTS": "19",
       "SOG": "1",
       "SOG %": "100.0",
       "PPG": "0",
@@ -10064,7 +10064,7 @@
       "+ / -": "0",
       "GW": "0",
       "FG": "1",
-      "AVG PTS": "2.00"
+      "AVG PTS": "1.90"
     }
   },
   {
@@ -10076,11 +10076,11 @@
     "position": "F",
     "jersey": "21",
     "stats": {
-      "GP": "9",
-      "G": "10",
+      "GP": "10",
+      "G": "11",
       "A": "9",
-      "PTS": "19",
-      "SOG": "10",
+      "PTS": "20",
+      "SOG": "11",
       "SOG %": "100.0",
       "PPG": "1",
       "PPA": "5",
@@ -10091,7 +10091,7 @@
       "+ / -": "0",
       "GW": "1",
       "FG": "0",
-      "AVG PTS": "2.11"
+      "AVG PTS": "2.00"
     }
   },
   {
@@ -10103,22 +10103,22 @@
     "position": "F",
     "jersey": "15",
     "stats": {
-      "GP": "9",
+      "GP": "10",
       "G": "9",
-      "A": "12",
-      "PTS": "21",
+      "A": "14",
+      "PTS": "23",
       "SOG": "9",
       "SOG %": "100.0",
       "PPG": "4",
       "PPA": "2",
       "SH": "2",
       "SHA": "0",
-      "PEN": "9",
-      "PIM": "18",
+      "PEN": "10",
+      "PIM": "20",
       "+ / -": "0",
       "GW": "1",
       "FG": "2",
-      "AVG PTS": "2.33"
+      "AVG PTS": "2.30"
     }
   },
   {
@@ -10130,16 +10130,16 @@
     "position": "G",
     "jersey": "1",
     "stats": {
-      "GP": "9",
-      "MIN": "407:05",
+      "GP": "10",
+      "MIN": "461:10",
       "W": "7",
-      "L": "1",
+      "L": "2",
       "T": "0",
-      "SOG": "162",
-      "GA": "18",
-      "SV": "144",
-      "GAA": "2.26",
-      "SV %": ".889",
+      "SOG": "199",
+      "GA": "23",
+      "SV": "176",
+      "GAA": "2.54",
+      "SV %": ".884",
       "SO": "2"
     }
   },
