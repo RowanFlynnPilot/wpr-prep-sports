@@ -1224,24 +1224,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:girls_basketball-2026-12-28-washburn-at-bayfield@sports.wausaupilotandr
- eview.com
-DTSTAMP:20250801T000000Z
-DTSTART:20261228T193000Z
-DTEND:20261228T210000Z
-SUMMARY:Washburn at Bayfield · Girls Basketball
-LOCATION:Ashland High School
-DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
- om/#/girls_basketball/game/girls_basketball-2026-12-28-washburn-at-bayfiel
- d\nTimes come from WIAA school schedules and can change\; this calendar up
- dates when they do.\nCentral Wisconsin Prep Sports · Wausau Pilot & Revie
- w
-URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
- asketball-2026-12-28-washburn-at-bayfield
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:boys_basketball-2026-12-28-washburn-at-bayfield@sports.wausaupilotandre
  view.com
 DTSTAMP:20250801T000000Z
@@ -1256,6 +1238,21 @@ DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
 URL:https://sports.wausaupilotandreview.com/#/boys_basketball/game/boys_bas
  ketball-2026-12-28-washburn-at-bayfield
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:girls_basketball-2026-12-28-washburn-at-bayfield@sports.wausaupilotandr
+ eview.com
+DTSTAMP:20250801T000000Z
+DTSTART:20261229T010000Z
+DTEND:20261229T023000Z
+SUMMARY:W 47-39 · Washburn at Bayfield · Girls Basketball
+LOCATION:Ashland High School
+DESCRIPTION:Scores\, stats and recap: https://sports.wausaupilotandreview.c
+ om/#/girls_basketball/game/girls_basketball-2026-12-28-washburn-at-bayfiel
+ d\nCentral Wisconsin Prep Sports · Wausau Pilot & Review
+URL:https://sports.wausaupilotandreview.com/#/girls_basketball/game/girls_b
+ asketball-2026-12-28-washburn-at-bayfield
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

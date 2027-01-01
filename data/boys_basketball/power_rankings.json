@@ -1,7 +1,7 @@
 {
   "sport": "boys_basketball",
   "season": "2026-27",
-  "generated_at": "2027-01-01T06:40:22.854616-06:00",
+  "generated_at": "2027-01-01T14:57:49.274153-06:00",
   "method": "WPR Power Index v1: 40% W%, 35% SOS, 25% margin (capped per sport)",
   "rankings": [
     {
@@ -246,9 +246,9 @@
       "losses": 3,
       "ties": 0,
       "win_pct": 0.6667,
-      "sos": 0.4447,
+      "sos": 0.4408,
       "avg_margin_capped": 5.67,
-      "score": 57.57,
+      "score": 57.43,
       "movement": 3
     },
     {
@@ -708,19 +708,6 @@
     },
     {
       "rank": 55,
-      "school_id": "marion",
-      "school_name": "Marion",
-      "wins": 2,
-      "losses": 6,
-      "ties": 0,
-      "win_pct": 0.25,
-      "sos": 0.4444,
-      "avg_margin_capped": -10.38,
-      "score": 32.87,
-      "movement": -11
-    },
-    {
-      "rank": 56,
       "school_id": "colby",
       "school_name": "Colby",
       "wins": 1,
@@ -730,10 +717,10 @@
       "sos": 0.4833,
       "avg_margin_capped": -7.33,
       "score": 32.42,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 57,
+      "rank": 56,
       "school_id": "merrill",
       "school_name": "Merrill",
       "wins": 1,
@@ -743,10 +730,10 @@
       "sos": 0.4921,
       "avg_margin_capped": -11.6,
       "score": 31.92,
-      "movement": -1
+      "movement": 0
     },
     {
-      "rank": 58,
+      "rank": 57,
       "school_id": "waupaca",
       "school_name": "Waupaca",
       "wins": 1,
@@ -756,7 +743,20 @@
       "sos": 0.5714,
       "avg_margin_capped": -14.5,
       "score": 31.92,
-      "movement": 0
+      "movement": 1
+    },
+    {
+      "rank": 58,
+      "school_id": "marion",
+      "school_name": "Marion",
+      "wins": 2,
+      "losses": 7,
+      "ties": 0,
+      "win_pct": 0.2222,
+      "sos": 0.4444,
+      "avg_margin_capped": -12.0,
+      "score": 30.94,
+      "movement": -14
     },
     {
       "rank": 59,
@@ -857,9 +857,9 @@
       "losses": 7,
       "ties": 0,
       "win_pct": 0.2222,
-      "sos": 0.3184,
+      "sos": 0.3138,
       "avg_margin_capped": -16.56,
-      "score": 24.25,
+      "score": 24.09,
       "movement": 0
     },
     {
